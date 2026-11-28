@@ -57,7 +57,7 @@ export default function FreeConsultationPage() {
       <section aria-label="Customer review" className="border-b border-warm-gray-200 bg-cream py-8 sm:py-10">
         <div className="container-luxe grid gap-5 lg:grid-cols-[240px_1fr] lg:gap-12 items-center">
           <a href={BUSINESS.google.mapsUrl} target="_blank" rel="noopener noreferrer" className="block underline-offset-4 hover:underline">
-            <span aria-hidden="true" className="block text-xl tracking-[0.2em] text-[#876623]">★★★★★</span>
+            <span aria-hidden="true" className="block text-xl tracking-[0.2em] text-gold-ink">★★★★★</span>
             <span className="mt-2 block font-semibold">{BUSINESS.google.rating.toFixed(1)} on Google · {BUSINESS.google.reviewCount} reviews</span>
             <span className="mt-1 block text-sm text-warm-gray-700">Read our customer reviews ↗</span>
           </a>
@@ -70,7 +70,7 @@ export default function FreeConsultationPage() {
 
       <section className="container-luxe py-12 sm:py-16">
         <div className="max-w-2xl">
-          <p className="text-sm font-semibold text-[#876623] uppercase tracking-widest">From the first question to the final fit</p>
+          <p className="text-sm font-semibold text-gold-ink uppercase tracking-widest">From the first question to the final fit</p>
           <h2 className="mt-3 font-serif text-3xl sm:text-4xl leading-tight">You don’t have to figure it out alone.</h2>
         </div>
         <ol className="mt-8 grid gap-8 md:grid-cols-3">
@@ -78,7 +78,7 @@ export default function FreeConsultationPage() {
             ["01", "Start with a conversation", "Leave your name and number. We’ll call or text within 24 hours to discuss your windows and arrange a free visit."],
             ["02", "See the options in your home", "Compare samples where they’ll actually live. We help you balance privacy, light, style, and budget—and measure for the right fit."],
             ["03", "Let us handle installation", "When you’re ready to order, we take care of professional installation, backed by our lifetime installation guarantee."],
-          ].map(([num, title, body]) => <li key={num} className="border-t border-warm-gray-300 pt-5"><span className="text-sm font-semibold text-[#876623]">{num}</span><h3 className="mt-3 font-serif text-2xl">{title}</h3><p className="mt-3 text-base leading-relaxed text-warm-gray-700">{body}</p></li>)}
+          ].map(([num, title, body]) => <li key={num} className="border-t border-warm-gray-300 pt-5"><span className="text-sm font-semibold text-gold-ink">{num}</span><h3 className="mt-3 font-serif text-2xl">{title}</h3><p className="mt-3 text-base leading-relaxed text-warm-gray-700">{body}</p></li>)}
         </ol>
       </section>
 
@@ -94,7 +94,7 @@ export default function FreeConsultationPage() {
             <h2 className="font-serif text-3xl sm:text-4xl leading-tight">Your windows. Your priorities.<br />A solution that fits.</h2>
             <p className="mt-5 text-base leading-relaxed text-warm-gray-700">Bare windows in a new home? Too much glare in the afternoon? A room that needs more privacy? Tell us what you want to improve. We’ll help you narrow down the options.</p>
             <ul className="mt-5 space-y-3 text-base">
-              {["Blinds, shades, shutters & draperies", "Motorized options for easy everyday control", "One window, one room, or your whole home"].map(text => <li key={text} className="flex gap-3"><span aria-hidden="true" className="text-[#876623]">✓</span>{text}</li>)}
+              {["Blinds, shades, shutters & draperies", "Motorized options for easy everyday control", "One window, one room, or your whole home"].map(text => <li key={text} className="flex gap-3"><span aria-hidden="true" className="text-gold-ink">✓</span>{text}</li>)}
             </ul>
             <div className="mt-7 flex items-center gap-4 border-t border-warm-gray-300 pt-6">
               <Image src="/images/mark-photo.webp" alt="Mark Abplanalp, owner of Luxe Window Works" width={72} height={72} className="h-[72px] w-[72px] shrink-0 rounded-full object-cover" />

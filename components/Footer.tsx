@@ -15,7 +15,7 @@ export default function Footer() {
               <span className="font-serif text-2xl font-bold text-white">
                 Luxe Window Works
               </span>
-              <span className="block text-xs text-warm-gray-500 tracking-widest uppercase mt-0.5">
+              <span className="block text-xs text-warm-gray-400 tracking-widest uppercase mt-0.5">
                 Hunter Douglas
               </span>
             </Link>
@@ -78,7 +78,7 @@ export default function Footer() {
                   </Link>
                 </li>
               ))}
-              <li className="pt-2 text-xs font-semibold uppercase tracking-wider text-warm-gray-500">
+              <li className="pt-2 text-xs font-semibold uppercase tracking-wider text-warm-gray-400">
                 Seattle Eastside
               </li>
               {SERVICE_AREAS.filter((area) => area.state === "WA").map((area) => (
@@ -91,7 +91,7 @@ export default function Footer() {
                   </Link>
                 </li>
               ))}
-              <li className="pt-2 text-xs font-semibold uppercase tracking-wider text-warm-gray-500">
+              <li className="pt-2 text-xs font-semibold uppercase tracking-wider text-warm-gray-400">
                 Utah
               </li>
               {SERVICE_AREAS.filter((area) => area.state === "UT").map((area) => (
@@ -122,7 +122,7 @@ export default function Footer() {
             </ul>
 
             <div className="mt-6 pt-6 border-t border-warm-gray-800">
-              <p className="text-xs text-warm-gray-500 mb-3 uppercase tracking-wider">Reviews</p>
+              <p className="text-xs text-warm-gray-400 mb-3 uppercase tracking-wider">Reviews</p>
               <div className="flex flex-col gap-2">
                 <a
                   href={BUSINESS.google.mapsUrl}
@@ -161,7 +161,7 @@ export default function Footer() {
             </div>
 
             <div className="mt-6 pt-6 border-t border-warm-gray-800">
-              <p className="text-xs text-warm-gray-500 mb-2">Brands We Carry</p>
+              <p className="text-xs text-warm-gray-400 mb-2">Brands We Carry</p>
               <div className="flex flex-wrap gap-x-4 gap-y-2 text-sm text-warm-gray-400">
                 {BUSINESS.brands.map((brand) => (
                   <span key={brand}>{brand}</span>
@@ -174,22 +174,25 @@ export default function Footer() {
 
       {/* Bottom bar */}
       <div className="border-t border-warm-gray-800">
-        <div className="container-luxe py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-warm-gray-500">
+        <div className="container-luxe py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-warm-gray-400">
           <p>&copy; {new Date().getFullYear()} Luxe Window Works. All rights reserved.</p>
           <p>
             Website by{" "}
             <a
-              href="https://kodecite.ai"
+              href="https://www.kodecite.com"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-gold transition-colors"
             >
-              KodeCite
+              Kodecite
             </a>
           </p>
-          <div className="flex items-center gap-4">
+          <div className="flex flex-wrap items-center justify-center gap-4">
             <Link href="/about" className="hover:text-gold transition-colors">
               About
+            </Link>
+            <Link href="/contact" className="hover:text-gold transition-colors">
+              Contact
             </Link>
             <Link href="/glossary" className="hover:text-gold transition-colors">
               Glossary

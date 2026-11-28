@@ -23,7 +23,7 @@ export default function UtahReviewsStrip() {
   return (
     <section aria-labelledby="utah-hd-google-reviews" className="bg-cream/50 py-14 md:py-20">
       <div className="container-luxe max-w-4xl">
-        <p className="text-xs uppercase tracking-[.18em] text-gold-dark">Google Reviews</p>
+        <p className="text-xs uppercase tracking-[.18em] text-gold-ink">Google Reviews</p>
         <h2 id="utah-hd-google-reviews" className="mt-4 font-serif text-3xl text-charcoal sm:text-4xl">
           Rated {BUSINESS.google.rating.toFixed(1)} on Google.
         </h2>
@@ -48,7 +48,7 @@ export default function UtahReviewsStrip() {
             href={BUSINESS.google.mapsUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="font-semibold text-charcoal underline underline-offset-4 decoration-gold hover:text-gold-dark"
+            className="font-semibold text-charcoal underline underline-offset-4 decoration-gold hover:text-gold-ink"
           >
             Read all {BUSINESS.google.reviewCount} reviews on Google
           </a>

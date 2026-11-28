@@ -4,9 +4,8 @@ import { JsonLd } from "@/components/JsonLd";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import Link from "next/link";
 import { BUSINESS } from "@/lib/constants";
-import { OWNER_STUB } from "@/lib/schema";
-import { cityRef } from "@/lib/cities";
 import { CARRIED_BRANDS } from "@/lib/brands";
+import { buildPageGraph } from "@/lib/schema";
 
 const PAGE_URL = `${BUSINESS.url}/about`;
 
@@ -33,61 +32,8 @@ export const metadata: Metadata = {
   },
 };
 
-const personSchema = {
-  ...OWNER_STUB,
-  jobTitle: "Owner & Window Treatment Specialist",
-  description:
-    "Luxe Window Works brings 24 years in custom window treatments to product selection, measuring and installation, serving homeowners in North Idaho, on Seattle's Eastside, and in the Salt Lake area from consultation through finished installation, to the same standard in every market.",
-  url: PAGE_URL,
-  image: `${BUSINESS.url}/images/mark-photo.webp`,
-  telephone: BUSINESS.phoneE164,
-  email: BUSINESS.email,
-  address: {
-    "@type": "PostalAddress",
-    addressLocality: BUSINESS.address.city,
-    addressRegion: BUSINESS.address.state,
-    postalCode: BUSINESS.address.zip,
-    addressCountry: "US",
-  },
-  worksFor: { "@id": `${BUSINESS.url}/#business` },
-  sameAs: ["https://www.linkedin.com/in/mark-abplanalp-46a272371/"],
-  hasOccupation: {
-    "@type": "Occupation",
-    name: "Window Treatment Specialist",
-    startDate: "2002",
-    occupationLocation: cityRef("Post Falls"),
-    skills:
-      "Custom window treatment design, plantation shutter installation, motorized shade systems, cellular shades, solar shades, roller shades, fenestration consulting, UV mitigation, commercial window treatments, exterior solar shades, outdoor aluminum shutters, lockable shutter configurations",
-  },
-  knowsAbout: [
-    "Custom window treatments",
-    "Plantation shutters",
-    "Cellular shades",
-    "Motorized window treatments",
-    "Solar shades",
-    "Roller shades",
-    "Window treatment installation",
-    "Energy efficient window coverings",
-    "Fenestration design",
-    "Commercial window treatments",
-    "UV mitigation",
-    "Heat reduction window coverings",
-    "Exterior solar shades",
-    "Outdoor aluminum shutters",
-    "Lockable Weatherwell Elite shutter configurations",
-    "Covered patio shade and privacy",
-    "Hunter Douglas window treatments",
-    "PowerView automation",
-    "TWO shutters, shades and automation",
-    "Alta Window Fashions",
-    "Norman Window Fashions",
-    "Lafayette Interior Fashions",
-    "Corradi USA exterior shading systems",
-  ],
-};
-
 const webpageSchema = {
-  "@type": "WebPage",
+  "@type": "AboutPage",
   "@id": `${PAGE_URL}#webpage`,
   url: PAGE_URL,
   name: "About Mark Abplanalp | 24 Years in Window Treatments",
@@ -119,12 +65,7 @@ const breadcrumbSchema = {
 export default function AboutPage() {
   return (
     <>
-      <JsonLd
-        data={{
-          "@context": "https://schema.org",
-          "@graph": [personSchema, webpageSchema, breadcrumbSchema],
-        }}
-      />
+      <JsonLd data={buildPageGraph([webpageSchema, breadcrumbSchema])} />
       <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "About" }]} />
       {/* A div, not <main>: the layout already provides the single <main>
           landmark, and nesting a second one is invalid and confuses the
@@ -146,7 +87,7 @@ export default function AboutPage() {
               />
             </div>
             <div className="space-y-6 text-warm-gray-700 leading-relaxed">
-              <p className="text-sm uppercase tracking-widest text-gold-dark font-medium">
+              <p className="text-sm uppercase tracking-widest text-gold-ink font-medium">
                 Why Luxe Window Works
               </p>
               <h1 className="font-serif text-4xl md:text-5xl text-charcoal leading-tight">
@@ -155,11 +96,11 @@ export default function AboutPage() {
               <p>
                 Luxe Window Works measures, sources, and installs custom window
                 treatments in{" "}
-                <Link href="/areas" className="text-gold-dark hover:text-charcoal transition-colors">North Idaho</Link>,{" "}
+                <Link href="/areas" className="text-gold-ink hover:text-charcoal transition-colors">North Idaho</Link>,{" "}
                 on{" "}
-                <Link href="/eastside" className="text-gold-dark hover:text-charcoal transition-colors">Seattle&apos;s Eastside</Link>,{" "}
+                <Link href="/eastside" className="text-gold-ink hover:text-charcoal transition-colors">Seattle&apos;s Eastside</Link>,{" "}
                 in{" "}
-                <Link href="/areas/salt-lake-city" className="text-gold-dark hover:text-charcoal transition-colors">Salt Lake City</Link>,
+                <Link href="/areas/salt-lake-city" className="text-gold-ink hover:text-charcoal transition-colors">Salt Lake City</Link>,
                 and in surrounding communities.
                 Consultations are free and done at your house, because the right
                 recommendation depends on the light, the view, and the actual
@@ -168,7 +109,7 @@ export default function AboutPage() {
               <div>
                 <Link
                   href="/book"
-                  className="inline-flex items-center justify-center bg-gold text-white px-8 py-4 rounded-full font-semibold hover:bg-gold-dark transition-colors"
+                  className="inline-flex items-center justify-center bg-gold text-charcoal px-8 py-4 rounded-full font-semibold hover:bg-gold-dark transition-colors"
                 >
                   Book a Free Consultation
                 </Link>
@@ -224,19 +165,19 @@ export default function AboutPage() {
               </p>
               <p>
                 That&apos;s what makes the product choice matter: which{" "}
-                <Link href="/products/cellular-shades" className="text-gold-dark hover:text-charcoal transition-colors">cellular shade</Link>{" "}
+                <Link href="/products/cellular-shades" className="text-gold-ink hover:text-charcoal transition-colors">cellular shade</Link>{" "}
                 actually holds heat, where a{" "}
-                <Link href="/products/solar-shades" className="text-gold-dark hover:text-charcoal transition-colors">solar shade</Link>{" "}
+                <Link href="/products/solar-shades" className="text-gold-ink hover:text-charcoal transition-colors">solar shade</Link>{" "}
                 is worth the cost, and which rooms need light control rather
                 than insulation.
               </p>
               <p>
                 We carry every category —{" "}
-                <Link href="/products/blinds" className="text-gold-dark hover:text-charcoal transition-colors">blinds</Link>,
+                <Link href="/products/blinds" className="text-gold-ink hover:text-charcoal transition-colors">blinds</Link>,
                 cellular shades, solar and exterior solar shades, roller,
                 banded, and roman shades,{" "}
-                <Link href="/products/shutters" className="text-gold-dark hover:text-charcoal transition-colors">shutters</Link>, and{" "}
-                <Link href="/products/motorization" className="text-gold-dark hover:text-charcoal transition-colors">motorization</Link>{" "}
+                <Link href="/products/shutters" className="text-gold-ink hover:text-charcoal transition-colors">shutters</Link>, and{" "}
+                <Link href="/products/motorization" className="text-gold-ink hover:text-charcoal transition-colors">motorization</Link>{" "}
                 — from Hunter Douglas, Alta, Norman, Lafayette, Corradi USA, and The Window
                 Outfitters. That matters because a company carrying one line has
                 to recommend that line for every window in the house.
@@ -266,13 +207,13 @@ export default function AboutPage() {
               <div className="space-y-6 text-warm-gray-700 leading-relaxed">
                 <p>
                   Your living space doesn’t have to end at the patio door.{" "}
-                  <Link href="/products/two" className="text-gold-dark hover:text-charcoal transition-colors">TWO’s outdoor shades and aluminum shutters</Link>{" "}
+                  <Link href="/products/two" className="text-gold-ink hover:text-charcoal transition-colors">TWO’s outdoor shades and aluminum shutters</Link>{" "}
                   help turn covered patios and decks into more comfortable, private
                   spaces—giving you more opportunities to relax, entertain, and enjoy the view.
                 </p>
                 <p>
                   For homeowners who spend winters elsewhere, lockable{" "}
-                  <Link href="/products/aluminum-shutters" className="text-gold-dark hover:text-charcoal transition-colors">Weatherwell Elite aluminum shutters</Link>{" "}
+                  <Link href="/products/aluminum-shutters" className="text-gold-ink hover:text-charcoal transition-colors">Weatherwell Elite aluminum shutters</Link>{" "}
                   can also add a layer of security while you’re away. We’ll help you
                   choose the right configuration for your space, balancing shade,
                   airflow, privacy, and protection.
@@ -317,7 +258,7 @@ export default function AboutPage() {
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
                 href="/book"
-                className="bg-gold text-white px-8 py-4 rounded-full font-semibold hover:bg-gold-dark transition-colors"
+                className="bg-gold text-charcoal px-8 py-4 rounded-full font-semibold hover:bg-gold-dark transition-colors"
               >
                 Book a Free Consultation
               </Link>

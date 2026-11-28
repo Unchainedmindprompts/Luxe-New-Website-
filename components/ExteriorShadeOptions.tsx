@@ -7,7 +7,7 @@ export function ExteriorShadeOptions() {
   return (
     <section id="exterior-options" aria-labelledby="exterior-options-heading" className="scroll-mt-28 py-16 md:py-20 bg-cream/50">
       <div className="container-luxe max-w-5xl">
-        <p className="text-gold font-medium text-sm uppercase tracking-widest">Compare your options</p>
+        <p className="text-gold-ink font-medium text-sm uppercase tracking-widest">Compare your options</p>
         <h2 id="exterior-options-heading" className="mt-4 font-serif text-2xl sm:text-3xl text-charcoal">Exterior shade options for your space</h2>
         <p className="mt-5 max-w-3xl text-lg text-warm-gray-600 leading-relaxed">We help you choose the fabric and system around the opening, the sun, and how you want to use the space. Each project receives its own quote.</p>
         <div className="mt-8 grid gap-6 md:grid-cols-2">

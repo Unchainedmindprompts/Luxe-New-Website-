@@ -12,18 +12,6 @@ try {
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  eslint: {
-    // Not run during `next build`. It is run by `npm run lint`, which is part
-    // of `npm run check`.
-    //
-    // The previous comment here claimed lint ran "separately in CI". No CI
-    // existed, and the lint script itself was `next lint`, which Next 16
-    // removed — so ESLint had never executed at all. Both are fixed; this stays
-    // false only until a CI workflow enforces `npm run check` on push, which is
-    // deliberately out of scope for this phase.
-    ignoreDuringBuilds: true,
-  },
-
   experimental: {
     // Inline critical CSS and defer non-critical styles to eliminate render-blocking
     optimizeCss: true,
@@ -49,12 +37,28 @@ const nextConfig = {
     return [
       {
         // Static images in /public/images — serve with 1-year immutable cache
-        // so CDN edges and browsers don't re-fetch on every visit/PageSpeed run
         source: "/images/:path*",
         headers: [
           {
             key: "Cache-Control",
             value: "public, max-age=31536000, immutable",
+          },
+        ],
+      },
+      {
+        // Ensure prerendered HTML routes always advertise Vary: Accept + Link discovery headers at CDN edge
+        source:
+          "/((?!api|_next/static|_next/image|images|favicon\\.ico|icon\\.png|apple-icon\\.png|logo\\.png|robots\\.txt|sitemap\\.xml|llms\\.txt|llms-full\\.txt|agent\\.json|agents\\.json).*)",
+        headers: [
+          {
+            key: "Vary",
+            value:
+              "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept",
+          },
+          {
+            key: "Link",
+            value:
+              '<https://www.luxewindowworks.com/llms.txt>; rel="llms-txt", <https://www.luxewindowworks.com/.well-known/agent.json>; rel="service-desc"',
           },
         ],
       },
@@ -65,6 +69,10 @@ const nextConfig = {
     return [
       {
         source: "/.well-known/agent.json",
+        destination: "/agent.json",
+      },
+      {
+        source: "/agents.json",
         destination: "/agent.json",
       },
     ];

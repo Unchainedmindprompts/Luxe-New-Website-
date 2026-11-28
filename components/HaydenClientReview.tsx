@@ -24,7 +24,7 @@ export default function HaydenClientReview() {
           <p className="mt-5 font-semibold text-charcoal">CASUDI Caroline Di Diego</p>
           <p className="text-sm text-warm-gray-600">Hayden client · Google review excerpt</p>
           <details className="mt-5">
-            <summary className="cursor-pointer text-charcoal underline underline-offset-4 decoration-gold hover:text-gold-dark">
+            <summary className="cursor-pointer text-charcoal underline underline-offset-4 decoration-gold hover:text-gold-ink">
               Read full review<span className="sr-only"> from CASUDI Caroline Di Diego</span>
             </summary>
             <blockquote className="mt-4 space-y-4 text-warm-gray-600 leading-relaxed">
@@ -32,7 +32,7 @@ export default function HaydenClientReview() {
             </blockquote>
           </details>
         </article>
-        <a href={BUSINESS.google.mapsUrl} target="_blank" rel="noopener noreferrer" className="inline-block mt-6 text-charcoal underline underline-offset-4 decoration-gold hover:text-gold-dark">
+        <a href={BUSINESS.google.mapsUrl} target="_blank" rel="noopener noreferrer" className="inline-block mt-6 text-charcoal underline underline-offset-4 decoration-gold hover:text-gold-ink">
           View Luxe Window Works on Google
         </a>
       </div>

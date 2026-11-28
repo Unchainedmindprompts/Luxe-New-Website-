@@ -9,13 +9,12 @@ export const metadata: Metadata = {
     canonical: "https://www.luxewindowworks.com",
   },
 };
+import { JsonLd } from "@/components/JsonLd";
 import { TrackedCta } from "@/components/TrackedCta";
 import { CONVERSION_EVENTS } from "@/lib/conversion-events";
-import { BUSINESS, SERVICE_AREAS, REVIEWS } from "@/lib/constants";
-import { cityRef, kootenaiCountyRef, northIdahoRef } from "@/lib/cities";
+import { BUSINESS, REVIEWS, SERVICE_AREAS } from "@/lib/constants";
 import HunterDouglasFeature from "@/components/HunterDouglasFeature";
-import { TWO_URL } from "@/lib/two";
-import { BUSINESS_STUB, OWNER_STUB, productServiceRef } from "@/lib/schema";
+import { buildPageGraph } from "@/lib/schema";
 
 function StarIcon() {
   return (
@@ -25,174 +24,7 @@ function StarIcon() {
   );
 }
 
-const hunterDouglasServiceRef = { "@id": `${BUSINESS.url}/products/hunter-douglas#service` };
-
-const BASE = "https://www.luxewindowworks.com";
-
-const businessNode = {
-  ...BUSINESS_STUB,
-  legalName: "Luxe Window Works LLC",
-  description:
-    "Custom window treatments by in-home consultation — 24 years consulting, designing, and installing, backed by our Lifetime Installation Guarantee. Headquartered in Post Falls, ID, serving North Idaho, Seattle's Eastside, and the Salt Lake area.",
-  url: BASE,
-  telephone: BUSINESS.phoneE164,
-  email: BUSINESS.email,
-  priceRange: "$$",
-  foundingDate: "2025",
-  publicAccess: false,
-  image: {
-    "@type": "ImageObject",
-    url: `${BASE}/images/luxe-completed-installation.webp`,
-    contentUrl: `${BASE}/images/luxe-completed-installation.webp`,
-    width: 2048,
-    height: 1152,
-  },
-  logo: {
-    "@type": "ImageObject",
-    "@id": `${BASE}/#logo`,
-    url: `${BASE}/images/luxe-logo.webp`,
-    contentUrl: `${BASE}/images/luxe-logo.webp`,
-    width: 925,
-    height: 388,
-    caption: "Luxe Window Works",
-  },
-  founder: { "@id": `${BASE}/#owner` },
-  knowsAbout: [
-    "Custom window treatments",
-    "Plantation shutters",
-    "Cellular honeycomb shades",
-    "Solar shades and exterior solar screens",
-    "Roller, Roman, and banded shades",
-    "Motorized window treatments",
-    "Hunter Douglas window treatments and PowerView automation",
-    "Alta Window Fashions",
-    "Norman Window Fashions",
-    "Lafayette Interior Fashions",
-    "Corradi USA exterior shading systems",
-    "The Window Outfitters (TWO USA) shutters and outdoor shades",
-  ],
-  makesOffer: {
-    "@type": "Offer",
-    "@id": `${BASE}/#free-consultation-offer`,
-    name: "Free In-Home Window Treatment Consultation",
-    price: "0",
-    priceCurrency: "USD",
-    url: `${BASE}/book`,
-  },
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: BUSINESS.address.street,
-    addressLocality: BUSINESS.address.city,
-    addressRegion: BUSINESS.address.state,
-    postalCode: BUSINESS.address.zip,
-    addressCountry: "US",
-  },
-  geo: {
-    "@type": "GeoCoordinates",
-    latitude: BUSINESS.geo.lat,
-    longitude: BUSINESS.geo.lng,
-  },
-  areaServed: [
-    northIdahoRef(),
-    kootenaiCountyRef(),
-    ...SERVICE_AREAS.map((area) => cityRef(area.name)),
-  ],
-  openingHoursSpecification: [
-    {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-      opens: "09:00",
-      closes: "17:00",
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: "Saturday",
-      opens: "10:00",
-      closes: "14:00",
-    },
-  ],
-  sameAs: [
-    "https://www.bing.com/maps/search?name=Luxe+Window+Works+LLC&trfc=&mepi=139%7E%7EEmbedded%7ELargeMapLink&FORM=MPSRPL&style=r&q=Luxe+Window+Works+LLC&ss=id.ypid%3AYN6F9E5AD2DAFE5C39&ppois=47.73643493652344_-116.87911987304688_Luxe+Window+Works+LLC&cp=47.736435%7E-116.879120&lvl=15",
-    "https://maps.apple.com/place?place-id=I907802082955E66F&address=2972+N+Pavo+Ln%2C+Post+Falls%2C+ID++83854%2C+United+States&coordinate=47.736435%2C-116.879122&name=Luxe+Window+Works&_provider=9902",
-    "https://www.yelp.com/biz/luxe-window-works-post-falls",
-    "https://www.bbb.org/us/id/post-falls/profile/blinds/luxe-window-works-llc-1296-1000188314",
-    "https://www.yellowpages.com/post-falls-id/mip/luxe-window-works-llc-579719675",
-    "https://www.youtube.com/@LuxeWindowWorks7",
-    "https://www.tiktok.com/@luxewindowworks77",
-    "https://www.instagram.com/luxewindowworks",
-    "https://www.facebook.com/profile.php?id=61573190815920",
-    "https://www.houzz.com/pro/webuser-472935533/luxe-window-works-llc",
-    "https://nextdoor.com/page/luxe-window-works-llc-post-falls-id/",
-    BUSINESS.google.mapsUrl,
-  ],
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: BUSINESS.google.rating.toFixed(1),
-    reviewCount: String(BUSINESS.google.reviewCount),
-    bestRating: "5",
-    worstRating: "1",
-  },
-  hasOfferCatalog: {
-    "@type": "OfferCatalog",
-    // Identity added, entity unchanged. This catalog already existed and
-    // already enumerated everything Luxe sells; it just had no @id, so nothing
-    // could point at it. Articles now use it as their canonical subject rather
-    // than each minting an anonymous Thing named "Custom Window Coverings".
-    // No new entity is introduced — an existing one becomes referenceable.
-    "@id": `${BASE}/#window-treatments`,
-    name: "Window Treatments",
-    // Product services and the TWO catalog retain their canonical identities.
-    itemListElement: [
-      { "@type": "Offer", url: `${BUSINESS.url}/products/hunter-douglas`, itemOffered: hunterDouglasServiceRef },
-      { "@id": `${TWO_URL}#catalog` },
-      {
-        "@type": "OfferCatalog",
-        name: "Blinds",
-        itemListElement: [
-          { "@type": "Offer", itemOffered: productServiceRef("blinds") },
-        ],
-      },
-      {
-        "@type": "OfferCatalog",
-        name: "Shades",
-        itemListElement: [
-          { "@type": "Offer", itemOffered: productServiceRef("cellular-shades") },
-          { "@type": "Offer", itemOffered: productServiceRef("solar-shades") },
-          { "@type": "Offer", itemOffered: productServiceRef("roller-shades") },
-          { "@type": "Offer", itemOffered: productServiceRef("banded-shades") },
-          { "@type": "Offer", itemOffered: productServiceRef("roman-shades") },
-          { "@type": "Offer", itemOffered: productServiceRef("exterior-solar-shades") },
-        ],
-      },
-      {
-        "@type": "OfferCatalog",
-        name: "Shutters",
-        itemListElement: [
-          { "@type": "Offer", itemOffered: productServiceRef("shutters") },
-          { "@type": "Offer", itemOffered: productServiceRef("aluminum-shutters") },
-        ],
-      },
-      {
-        "@type": "OfferCatalog",
-        name: "Motorization",
-        itemListElement: [
-          { "@type": "Offer", itemOffered: productServiceRef("motorization") },
-        ],
-      },
-    ],
-  },
-};
-
-const websiteNode = {
-  "@type": "WebSite",
-  "@id": `${BASE}/#website`,
-  url: BASE,
-  name: BUSINESS.name,
-  description:
-    "Custom window treatments — blinds, shades, shutters, and motorized systems. Free in-home consultation in North Idaho, on Seattle's Eastside, and in the Salt Lake area.",
-  publisher: { "@id": `${BASE}/#business` },
-  inLanguage: "en-US",
-};
+const BASE = BUSINESS.url;
 
 const webpageNode = {
   "@type": "WebPage",
@@ -204,6 +36,7 @@ const webpageNode = {
   isPartOf: { "@id": `${BASE}/#website` },
   about: { "@id": `${BASE}/#window-treatments` },
   mainEntity: { "@id": `${BASE}/#business` },
+  hasPart: { "@id": `${BASE}/#faq` },
   primaryImageOfPage: {
     "@type": "ImageObject",
     url: `${BASE}/share-image?v=20260924`,
@@ -245,16 +78,7 @@ const faqPageNode = {
   })),
 };
 
-const homepageGraph = {
-  "@context": "https://schema.org",
-  "@graph": [
-    businessNode,
-    OWNER_STUB,
-    websiteNode,
-    webpageNode,
-    faqPageNode,
-  ],
-};
+const homepageGraph = buildPageGraph([webpageNode, faqPageNode]);
 
 const PROBLEM_PATHS = [
   {
@@ -311,10 +135,7 @@ const PROCESS_STEPS = [
 export default function HomePage() {
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(homepageGraph) }}
-      />
+      <JsonLd data={homepageGraph} />
 
       {/* Full-width hero featuring an actual Luxe installation. */}
       <section aria-labelledby="hero-title" className="bg-charcoal pt-16 md:pt-20">
@@ -425,7 +246,7 @@ export default function HomePage() {
           <blockquote className="font-serif text-2xl md:text-3xl text-charcoal leading-snug italic">
             &ldquo;His design recommendation proved to be perfect.&rdquo;
           </blockquote>
-          <p className="mt-5 text-sm text-warm-gray-500 font-medium tracking-wide">
+          <p className="mt-5 text-sm text-warm-gray-600 font-medium tracking-wide">
             — Brad G.
           </p>
           <p className="mt-6 text-warm-gray-600 leading-relaxed">
@@ -467,13 +288,13 @@ export default function HomePage() {
                   />
                 </div>
                 <div className="p-6 flex flex-col flex-1">
-                <h3 className="font-serif text-lg font-semibold text-charcoal group-hover:text-gold transition-colors leading-snug">
+                <h3 className="font-serif text-lg font-semibold text-charcoal group-hover:text-gold-ink transition-colors leading-snug">
                   {path.title}
                 </h3>
-                <p className="mt-3 text-sm text-warm-gray-500 leading-relaxed flex-1">
+                <p className="mt-3 text-sm text-warm-gray-600 leading-relaxed flex-1">
                   {path.body}
                 </p>
-                <span className="inline-flex items-center gap-1 mt-5 text-sm font-medium text-charcoal group-hover:text-gold transition-colors">
+                <span className="inline-flex items-center gap-1 mt-5 text-sm font-medium text-charcoal group-hover:text-gold-ink transition-colors">
                   See what works
                   <svg
                     className="w-4 h-4 group-hover:translate-x-1 transition-transform"
@@ -529,7 +350,7 @@ export default function HomePage() {
                 </div>
                 <div className="p-8 flex flex-col flex-1">
                   <div className="w-10 h-10 bg-gold/10 rounded-full flex items-center justify-center mb-5">
-                    <span className="font-serif text-lg text-gold font-semibold">
+                    <span className="font-serif text-lg text-gold-ink font-semibold">
                       {i + 1}
                     </span>
                   </div>
@@ -558,7 +379,7 @@ export default function HomePage() {
       <section className="py-20 md:py-28 bg-cream">
         <div className="container-luxe">
           <div className="text-center max-w-2xl mx-auto mb-14">
-            <p className="text-gold font-medium text-sm uppercase tracking-widest mb-4">
+            <p className="text-gold-ink font-medium text-sm uppercase tracking-widest mb-4">
               What Our Clients Say
             </p>
             <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl text-charcoal leading-tight">
@@ -581,7 +402,7 @@ export default function HomePage() {
                 <p className="text-charcoal leading-relaxed text-[15px]">
                   &ldquo;{review.text}&rdquo;
                 </p>
-                <p className="mt-4 text-sm text-warm-gray-500 font-medium">
+                <p className="mt-4 text-sm text-warm-gray-600 font-medium">
                   — {review.author}
                 </p>
               </div>
@@ -592,7 +413,7 @@ export default function HomePage() {
               href={BUSINESS.google.mapsUrl}
               target="_blank"
               rel="noopener nofollow"
-              className="inline-flex items-center gap-2 text-charcoal hover:text-gold font-medium transition-colors group"
+              className="inline-flex items-center gap-2 text-charcoal hover:text-gold-ink font-medium transition-colors group"
             >
               <span className="flex">
                 {[...Array(5)].map((_, i) => (
@@ -615,9 +436,9 @@ export default function HomePage() {
             <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl text-charcoal leading-tight">
               Proudly Serving Three Markets
             </h2>
-            <p className="mt-4 text-warm-gray-500 text-base md:text-lg leading-relaxed">
+            <p className="mt-4 text-warm-gray-600 text-base md:text-lg leading-relaxed">
               Luxe Window Works provides in-home consultations and professional installation throughout North Idaho, on Seattle&apos;s Eastside, and in the Salt Lake area. Every community we serve is listed on our{" "}
-              <Link href="/areas" className="text-gold-dark hover:text-charcoal underline underline-offset-4 transition-colors">service areas page</Link>.
+              <Link href="/areas" className="text-gold-ink hover:text-charcoal underline underline-offset-4 transition-colors">service areas page</Link>.
             </p>
           </div>
           <div className="flex flex-wrap justify-center gap-4">
@@ -647,7 +468,7 @@ export default function HomePage() {
           </div>
           <Link
             href="/eastside"
-            className="shrink-0 bg-charcoal hover:bg-gold text-white px-6 py-3 rounded-full font-medium transition-all hover:shadow-md"
+            className="shrink-0 bg-charcoal hover:bg-gold text-charcoal px-6 py-3 rounded-full font-medium transition-all hover:shadow-md"
           >
             Explore Eastside Service →
           </Link>
@@ -667,7 +488,7 @@ export default function HomePage() {
           </div>
           <Link
             href="/utah"
-            className="shrink-0 bg-charcoal hover:bg-gold text-white px-6 py-3 rounded-full font-medium transition-all hover:shadow-md"
+            className="shrink-0 bg-charcoal hover:bg-gold text-charcoal px-6 py-3 rounded-full font-medium transition-all hover:shadow-md"
           >
             Explore Utah Service →
           </Link>
@@ -703,14 +524,14 @@ export default function HomePage() {
           <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl leading-tight">
             Bring the Luxe Experience Home
           </h2>
-          <p className="mt-6 text-lg text-warm-gray-400 leading-relaxed">
+          <p className="mt-6 text-lg text-warm-gray-300 leading-relaxed">
             Beautiful blinds and shades. Expert guidance. Options that fit your budget. It all starts with a free in-home consultation.
           </p>
           <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
             <TrackedCta
               href="/book"
               event={CONVERSION_EVENTS.ConsultCtaClick}
-              className="inline-flex items-center justify-center gap-2 bg-gold hover:bg-gold-dark text-white font-semibold px-8 py-4 rounded-full text-lg transition-all hover:shadow-lg"
+              className="inline-flex items-center justify-center gap-2 bg-gold hover:bg-gold-dark text-charcoal font-semibold px-8 py-4 rounded-full text-lg transition-all hover:shadow-lg"
             >
               Schedule Your Free Consultation
             </TrackedCta>

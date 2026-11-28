@@ -91,7 +91,7 @@ export default function Header() {
                       child.heading ? (
                         <span
                           key={child.label}
-                          className="block px-4 pt-3 pb-1 text-[11px] font-semibold uppercase tracking-[0.14em] text-white/40"
+                          className="block px-4 pt-3 pb-1 text-[11px] font-semibold uppercase tracking-[0.14em] text-white/65"
                         >
                           {child.label}
                         </span>
@@ -113,7 +113,7 @@ export default function Header() {
           <TrackedCta
             href="/book"
             event={CONVERSION_EVENTS.ConsultCtaClick}
-            className="inline-flex items-center gap-2 bg-gold hover:bg-gold-dark text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-colors"
+            className="inline-flex items-center gap-2 bg-gold hover:bg-gold-dark text-charcoal text-sm font-semibold px-5 py-2.5 rounded-full transition-colors"
           >
             Book a Consultation
           </TrackedCta>
@@ -187,7 +187,7 @@ export default function Header() {
                       child.heading ? (
                         <span
                           key={child.label}
-                          className="block pt-3 pb-1 text-[11px] font-semibold uppercase tracking-[0.14em] text-white/40"
+                          className="block pt-3 pb-1 text-[11px] font-semibold uppercase tracking-[0.14em] text-white/65"
                         >
                           {child.label}
                         </span>
@@ -209,7 +209,7 @@ export default function Header() {
             <TrackedCta
               href="/book"
               event={CONVERSION_EVENTS.ConsultCtaClick}
-              className="flex items-center justify-center bg-gold text-white font-semibold py-3 rounded-full mt-4"
+              className="flex items-center justify-center bg-gold text-charcoal font-semibold py-3 rounded-full mt-4"
               onClick={() => setMobileOpen(false)}
             >
               Book a Free Consultation

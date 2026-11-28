@@ -77,7 +77,7 @@ function Section({ title, children }: { title: string; children: React.ReactNode
   );
 }
 
-const EXTERNAL = "text-gold hover:text-gold-dark underline underline-offset-2";
+const EXTERNAL = "text-gold-ink hover:text-charcoal underline underline-offset-2";
 
 export default function PrivacyPage() {
   return (
@@ -90,7 +90,7 @@ export default function PrivacyPage() {
           <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl text-charcoal leading-tight">
             Privacy Policy
           </h1>
-          <p className="mt-4 text-sm text-warm-gray-500">
+          <p className="mt-4 text-sm text-warm-gray-600">
             Effective {EFFECTIVE}
           </p>
           <p className="mt-6 text-lg text-warm-gray-600 leading-relaxed">

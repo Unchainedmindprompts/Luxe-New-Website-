@@ -7,6 +7,7 @@ import { TrackedCta } from "@/components/TrackedCta";
 import { CONVERSION_EVENTS, trackConversionEvent } from "@/lib/conversion-events";
 import { readOriginatingPath } from "@/lib/originating-path";
 import { BUSINESS, REVIEWS } from "@/lib/constants";
+import { isValidInquiryEmail, isValidInquiryPhone } from "@/lib/inquiry-validation";
 import { CalendlyScheduleTracker } from "./CalendlyScheduleTracker";
 import { CalendlyEmbed } from "./CalendlyEmbed";
 
@@ -29,9 +30,21 @@ export default function BookPage() {
   function validate() {
     const e: Record<string, string> = {};
     if (!form.firstName.trim()) e.firstName = "Required";
-    if (!form.phone.trim()) e.phone = "Required";
-    if (form.email.trim() && !/\S+@\S+\.\S+/.test(form.email))
+    const hasPhone = form.phone.trim() !== "";
+    const hasEmail = form.email.trim() !== "";
+    const phoneOk = hasPhone && isValidInquiryPhone(form.phone);
+    const emailOk = hasEmail && isValidInquiryEmail(form.email);
+    if (!phoneOk && !emailOk) {
+      if (hasEmail && !emailOk) {
+        e.email = "Valid email required";
+      } else if (hasPhone && !phoneOk) {
+        e.phone = "Valid phone number required";
+      } else {
+        e.phone = "Enter a phone number or email address";
+      }
+    } else if (hasEmail && !emailOk) {
       e.email = "Valid email required";
+    }
     setErrors(e);
     return Object.keys(e).length === 0;
   }
@@ -90,18 +103,18 @@ export default function BookPage() {
           id={id}
           type={type}
           autoComplete={id === "firstName" ? "name" : id === "phone" ? "tel" : id === "email" ? "email" : id === "city" ? "address-level2" : undefined}
-          required={id === "firstName" || id === "phone"}
+          required={id === "firstName"}
           aria-invalid={!!errors[id]}
           aria-describedby={errors[id] ? `${id}-error` : undefined}
           value={form[id]}
           onChange={(e) => setForm((f) => ({ ...f, [id]: e.target.value }))}
           placeholder={placeholder}
-          className={`w-full bg-white border rounded-lg px-4 py-3 text-sm text-charcoal placeholder:text-warm-gray-400 focus:outline-none focus:ring-2 focus:ring-gold/30 focus:border-gold transition-colors ${
+          className={`w-full bg-white border rounded-lg px-4 py-3 text-sm text-charcoal placeholder:text-warm-gray-600 focus:outline-none focus:ring-2 focus:ring-gold/30 focus:border-gold transition-colors ${
             errors[id] ? "border-red-400" : "border-warm-gray-200"
           }`}
         />
         {errors[id] && (
-          <p id={`${id}-error`} className="text-red-500 text-xs mt-1">{errors[id]}</p>
+          <p id={`${id}-error`} className="text-red-700 text-xs mt-1">{errors[id]}</p>
         )}
       </div>
     );
@@ -151,7 +164,7 @@ export default function BookPage() {
       <div className="max-w-4xl mx-auto px-4 pt-14">
         <div className="flex items-center gap-4">
           <div className="h-px bg-warm-gray-200 flex-1" />
-          <p className="text-sm text-warm-gray-500 whitespace-nowrap">
+          <p className="text-sm text-warm-gray-600 whitespace-nowrap">
             Or have us call you instead
           </p>
           <div className="h-px bg-warm-gray-200 flex-1" />
@@ -166,7 +179,7 @@ export default function BookPage() {
             <div className="bg-white rounded-2xl border border-warm-gray-200 p-10 text-center shadow-sm">
               <div className="w-16 h-16 rounded-full bg-gold/10 flex items-center justify-center mx-auto mb-5">
                 <svg
-                  className="w-8 h-8 text-gold"
+                  className="w-8 h-8 text-gold-ink"
                   fill="none"
                   viewBox="0 0 24 24"
                   stroke="currentColor"
@@ -186,26 +199,26 @@ export default function BookPage() {
                 Your request has been received. We&apos;ll be in touch within
                 <strong> 24 hours</strong> to discuss your project and arrange your free in-home consultation. Your appointment is confirmed once we agree on a time.
               </p>
-              <p className="text-sm text-warm-gray-500 mb-8">
+              <p className="text-sm text-warm-gray-600 mb-8">
                 Prefer to reach out directly?{" "}
                 <TrackedCta
                   href="tel:+12086608643"
                   event={CONVERSION_EVENTS.PhoneClick}
-                  className="text-gold font-medium hover:text-gold-dark"
+                  className="text-gold-ink font-medium underline underline-offset-2 hover:text-charcoal"
                 >
                   Call 208-660-8643
                 </TrackedCta>{" "}
                 or{" "}
                 <a
                   href="mailto:mark@luxewindowworks.com"
-                  className="text-gold font-medium hover:text-gold-dark"
+                  className="text-gold-ink font-medium underline underline-offset-2 hover:text-charcoal"
                 >
                   mark@luxewindowworks.com
                 </a>
               </p>
               <Link
                 href="/"
-                className="inline-flex items-center gap-2 text-sm text-warm-gray-500 hover:text-charcoal transition-colors"
+                className="inline-flex items-center gap-2 text-sm text-warm-gray-600 hover:text-charcoal transition-colors"
               >
                 <svg
                   className="w-4 h-4"
@@ -232,15 +245,15 @@ export default function BookPage() {
                 Request a Call or Text
               </h2>
 
-              <p className="text-sm text-warm-gray-600">Have a question first? Leave your details and we&apos;ll respond within 24 hours.</p>
-              {field("firstName", "Name")}
+              <p className="text-sm text-warm-gray-600">Have a question first? Leave your name and a phone number or email address, and we&apos;ll respond within 24 hours.</p>
+              {field("firstName", "Name *")}
               {field("phone", "Phone Number", "tel", "e.g. 208-555-0100")}
+              {field("email", "Email Address", "email", "you@example.com")}
               {field("city", "City (optional)", "text", "e.g. Post Falls")}
-              {field("email", "Email Address (optional)", "email", "you@example.com")}
               <fieldset>
                 <legend className="text-sm font-medium text-charcoal mb-2">How should we respond?</legend>
-                <div className="flex gap-5">
-                  {["Phone call", "Text message"].map((method) => (
+                <div className="flex flex-wrap gap-5">
+                  {["Phone call", "Text message", "Email"].map((method) => (
                     <label key={method} className="flex items-center gap-2 text-sm">
                       <input type="radio" name="contactMethod" value={method}
                         checked={form.contactMethod === method}
@@ -257,7 +270,7 @@ export default function BookPage() {
                   className="block text-sm font-medium text-charcoal mb-1.5"
                 >
                   Tell us about your project{" "}
-                  <span className="text-warm-gray-400 font-normal">
+                  <span className="text-warm-gray-600 font-normal">
                     (optional)
                   </span>
                 </label>
@@ -269,7 +282,7 @@ export default function BookPage() {
                     setForm((f) => ({ ...f, message: e.target.value }))
                   }
                   placeholder="Which rooms? Any specific goals — privacy, energy efficiency, a particular style? Anything that might be tricky?"
-                  className="w-full bg-white border border-warm-gray-200 rounded-lg px-4 py-3 text-sm text-charcoal placeholder:text-warm-gray-400 focus:outline-none focus:ring-2 focus:ring-gold/30 focus:border-gold transition-colors resize-none"
+                  className="w-full bg-white border border-warm-gray-200 rounded-lg px-4 py-3 text-sm text-charcoal placeholder:text-warm-gray-600 focus:outline-none focus:ring-2 focus:ring-gold/30 focus:border-gold transition-colors resize-none"
                 />
               </div>
 
@@ -286,18 +299,18 @@ export default function BookPage() {
               />
 
               {errors.form && (
-                <p role="alert" className="text-red-500 text-sm text-center">{errors.form}</p>
+                <p role="alert" className="text-red-700 text-sm text-center">{errors.form}</p>
               )}
 
               <button
                 type="submit"
                 disabled={submitting}
-                className="w-full bg-gold hover:bg-gold-dark disabled:bg-warm-gray-200 disabled:text-warm-gray-400 text-white font-semibold py-4 rounded-xl text-base transition-colors"
+                className="w-full bg-gold hover:bg-gold-dark disabled:bg-warm-gray-200 disabled:text-warm-gray-600 text-charcoal font-semibold py-4 rounded-xl text-base transition-colors"
               >
                 {submitting ? "Sending…" : "Request My Free Consultation"}
               </button>
 
-              <p className="text-center text-xs text-warm-gray-400">
+              <p className="text-center text-xs text-warm-gray-600">
                 We&apos;ll be in touch within 24 hours.
               </p>
             </form>
@@ -335,7 +348,7 @@ export default function BookPage() {
               ].map((step) => (
                 <div key={step.num} className="flex gap-4">
                   <div className="w-7 h-7 rounded-full bg-gold/10 flex items-center justify-center flex-shrink-0 mt-0.5">
-                    <span className="text-gold text-xs font-bold">
+                    <span className="text-gold-ink text-xs font-bold">
                       {step.num}
                     </span>
                   </div>
@@ -419,7 +432,7 @@ export default function BookPage() {
             </div>
           </div>
 
-          <p className="text-xs text-warm-gray-400 text-center px-2">
+          <p className="text-xs text-warm-gray-600 text-center px-2">
             Serving North Idaho, Seattle&apos;s Eastside &amp; the Salt Lake
             area
           </p>

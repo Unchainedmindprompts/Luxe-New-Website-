@@ -66,7 +66,7 @@ export default function LeaveAReviewPage() {
       {/* Hero */}
       <section className="bg-warm-white pt-10 md:pt-14 pb-12 md:pb-16">
         <div className="container-luxe max-w-3xl text-center">
-          <p className="text-gold font-medium text-sm uppercase tracking-widest mb-4">
+          <p className="text-gold-ink font-medium text-sm uppercase tracking-widest mb-4">
             Thank You
           </p>
           <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl text-charcoal leading-tight">
@@ -87,7 +87,7 @@ export default function LeaveAReviewPage() {
             href={BUSINESS.google.mapsUrl}
             target="_blank"
             rel="noopener"
-            className="inline-flex items-center justify-center gap-3 bg-gold hover:bg-gold-dark text-white font-semibold px-10 py-5 rounded-full text-lg md:text-xl transition-all hover:shadow-xl"
+            className="inline-flex items-center justify-center gap-3 bg-gold hover:bg-gold-dark text-charcoal font-semibold px-10 py-5 rounded-full text-lg md:text-xl transition-all hover:shadow-xl"
           >
             <svg className="w-6 h-6" viewBox="0 0 24 24" fill="currentColor">
               <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z" />
@@ -97,7 +97,7 @@ export default function LeaveAReviewPage() {
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
             </svg>
           </a>
-          <p className="mt-4 text-sm text-warm-gray-500">
+          <p className="mt-4 text-sm text-warm-gray-600">
             Opens in a new tab. Takes about 60 seconds.
           </p>
         </div>
@@ -116,7 +116,7 @@ export default function LeaveAReviewPage() {
           </p>
           <ul className="space-y-4 text-warm-gray-600 leading-relaxed text-base md:text-lg">
             <li className="flex items-start gap-3">
-              <span className="text-gold font-semibold mt-0.5 shrink-0">→</span>
+              <span className="text-gold-ink font-semibold mt-0.5 shrink-0">→</span>
               <span>
                 <strong className="text-charcoal">What you had us do</strong> —
                 cellular shades, plantation shutters, motorized exterior shades,
@@ -124,7 +124,7 @@ export default function LeaveAReviewPage() {
               </span>
             </li>
             <li className="flex items-start gap-3">
-              <span className="text-gold font-semibold mt-0.5 shrink-0">→</span>
+              <span className="text-gold-ink font-semibold mt-0.5 shrink-0">→</span>
               <span>
                 <strong className="text-charcoal">What surprised you</strong> —
                 something we caught that you would&apos;ve missed, a product
@@ -133,7 +133,7 @@ export default function LeaveAReviewPage() {
               </span>
             </li>
             <li className="flex items-start gap-3">
-              <span className="text-gold font-semibold mt-0.5 shrink-0">→</span>
+              <span className="text-gold-ink font-semibold mt-0.5 shrink-0">→</span>
               <span>
                 <strong className="text-charcoal">How they perform now</strong> —
                 if it&apos;s been a few months or years, mention how the shades, shutters,
@@ -141,7 +141,7 @@ export default function LeaveAReviewPage() {
               </span>
             </li>
             <li className="flex items-start gap-3">
-              <span className="text-gold font-semibold mt-0.5 shrink-0">→</span>
+              <span className="text-gold-ink font-semibold mt-0.5 shrink-0">→</span>
               <span>
                 <strong className="text-charcoal">Where you are</strong> —
                 Coeur d&apos;Alene, Post Falls, Hayden, Sandpoint, Rathdrum, Seattle&apos;s Eastside, or the Salt Lake area. Local
@@ -181,13 +181,13 @@ export default function LeaveAReviewPage() {
             customers like you take a minute. Genuinely appreciate it.
           </p>
           <p className="mt-6 font-serif text-2xl text-charcoal">— Mark</p>
-          <p className="text-sm text-warm-gray-500 mt-1">
+          <p className="text-sm text-warm-gray-600 mt-1">
             Mark Abplanalp · Owner, Luxe Window Works
           </p>
           <div className="mt-10">
             <Link
               href="/"
-              className="text-sm text-warm-gray-500 hover:text-gold transition-colors"
+              className="text-sm text-warm-gray-600 hover:text-gold-ink transition-colors"
             >
               ← Back to luxewindowworks.com
             </Link>

@@ -4,6 +4,7 @@ import { useRef, useState, FormEvent } from "react";
 import { usePathname } from "next/navigation";
 import { CONVERSION_EVENTS, trackConversionEvent, shouldSendMetaCustomEvents } from "@/lib/conversion-events";
 import { readOriginatingPath } from "@/lib/originating-path";
+import { validateHumanInquiry } from "@/lib/inquiry-validation";
 
 export default function ContactForm({ compact = false }: { compact?: boolean }) {
   const pathname = usePathname() ?? "/contact";
@@ -29,6 +30,12 @@ export default function ContactForm({ compact = false }: { compact?: boolean }) 
       _hp: (formData.get("_hp") as string) || "",
       elapsedMs: Date.now() - startedAt.current,
     };
+
+    const check = validateHumanInquiry(payload);
+    if (!check.ok) {
+      setError(check.error);
+      return;
+    }
 
     setError("");
     setSubmitting(true);
@@ -64,7 +71,7 @@ export default function ContactForm({ compact = false }: { compact?: boolean }) 
     return (
       <div className="text-center py-12">
         <div className="w-16 h-16 bg-gold/10 rounded-full flex items-center justify-center mx-auto mb-6">
-          <svg className="w-8 h-8 text-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <svg className="w-8 h-8 text-gold-ink" fill="none" viewBox="0 0 24 24" stroke="currentColor">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
           </svg>
         </div>
@@ -83,7 +90,7 @@ export default function ContactForm({ compact = false }: { compact?: boolean }) 
       {/* Name */}
       <div>
         <label htmlFor="name" className="block text-sm font-medium text-charcoal mb-1.5">
-          Name <span className="text-gold">*</span>
+          Name <span className="text-gold-ink">*</span>
         </label>
         <input
           type="text"
@@ -91,53 +98,60 @@ export default function ContactForm({ compact = false }: { compact?: boolean }) 
           name="name"
           autoComplete="name"
           required
-          className="w-full border border-warm-gray-200 rounded-xl px-4 py-3 text-sm text-charcoal placeholder:text-warm-gray-400 focus:outline-none focus:ring-2 focus:ring-gold/30 focus:border-gold bg-warm-white"
+          maxLength={100}
+          className="w-full border border-warm-gray-200 rounded-xl px-4 py-3 text-sm text-charcoal placeholder:text-warm-gray-600 focus:outline-none focus:ring-2 focus:ring-gold/30 focus:border-gold bg-warm-white"
           placeholder="Your name"
         />
       </div>
 
-      {/* Phone & Email */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
-        <div>
-          <label htmlFor="phone" className="block text-sm font-medium text-charcoal mb-1.5">
-            Phone <span className="text-gold">*</span>
-          </label>
-          <input
-            type="tel"
-            id="phone"
-            name="phone"
-            autoComplete="tel"
-            required
-            className="w-full border border-warm-gray-200 rounded-xl px-4 py-3 text-sm text-charcoal placeholder:text-warm-gray-400 focus:outline-none focus:ring-2 focus:ring-gold/30 focus:border-gold bg-warm-white"
-            placeholder="(208) 555-0123"
-          />
-        </div>
-        <div>
-          <label htmlFor="email" className="block text-sm font-medium text-charcoal mb-1.5">
-            Email (optional)
-          </label>
-          <input
-            type="email"
-            id="email"
-            name="email"
-            autoComplete="email"
-            className="w-full border border-warm-gray-200 rounded-xl px-4 py-3 text-sm text-charcoal placeholder:text-warm-gray-400 focus:outline-none focus:ring-2 focus:ring-gold/30 focus:border-gold bg-warm-white"
-            placeholder="you@email.com"
-          />
+      {/* Phone & Email (either one required) */}
+      <div>
+        <p className="text-xs text-warm-gray-600 mb-2">
+          Provide a phone number or email address so we can follow up.
+        </p>
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+          <div>
+            <label htmlFor="phone" className="block text-sm font-medium text-charcoal mb-1.5">
+              Phone
+            </label>
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              autoComplete="tel"
+              maxLength={30}
+              className="w-full border border-warm-gray-200 rounded-xl px-4 py-3 text-sm text-charcoal placeholder:text-warm-gray-600 focus:outline-none focus:ring-2 focus:ring-gold/30 focus:border-gold bg-warm-white"
+              placeholder="(208) 555-0123"
+            />
+          </div>
+          <div>
+            <label htmlFor="email" className="block text-sm font-medium text-charcoal mb-1.5">
+              Email
+            </label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              autoComplete="email"
+              maxLength={200}
+              className="w-full border border-warm-gray-200 rounded-xl px-4 py-3 text-sm text-charcoal placeholder:text-warm-gray-600 focus:outline-none focus:ring-2 focus:ring-gold/30 focus:border-gold bg-warm-white"
+              placeholder="you@example.com"
+            />
+          </div>
         </div>
       </div>
 
-      {/* What do you need help with */}
+      {/* What do you need help with (always optional to minimize form friction) */}
       <div>
         <label htmlFor="needs" className="block text-sm font-medium text-charcoal mb-1.5">
-          What do you need help with? {compact ? <span className="text-warm-gray-500">(optional)</span> : <span className="text-gold">*</span>}
+          What do you need help with? <span className="text-warm-gray-600 font-normal">(optional)</span>
         </label>
         <textarea
           id="needs"
           name="needs"
-          required={!compact}
           rows={compact ? 2 : 4}
-          className="w-full border border-warm-gray-200 rounded-xl px-4 py-3 text-sm text-charcoal placeholder:text-warm-gray-400 focus:outline-none focus:ring-2 focus:ring-gold/30 focus:border-gold bg-warm-white resize-none"
+          maxLength={2000}
+          className="w-full border border-warm-gray-200 rounded-xl px-4 py-3 text-sm text-charcoal placeholder:text-warm-gray-600 focus:outline-none focus:ring-2 focus:ring-gold/30 focus:border-gold bg-warm-white resize-none"
           placeholder="Tell us about your project — which rooms, what problems you're trying to solve, or any specific products you're interested in."
         />
       </div>
@@ -155,7 +169,7 @@ export default function ContactForm({ compact = false }: { compact?: boolean }) 
                 name="contactMethod"
                 value={method}
                 defaultChecked={method === "Phone call"}
-                className="w-4 h-4 text-gold border-warm-gray-300 focus:ring-gold"
+                className="w-4 h-4 text-charcoal border-warm-gray-300 focus:ring-gold"
               />
               <span className="text-sm text-warm-gray-600">{method}</span>
             </label>
@@ -174,18 +188,18 @@ export default function ContactForm({ compact = false }: { compact?: boolean }) 
       />
 
       {error && (
-        <p role="alert" className="text-red-500 text-sm text-center">{error}</p>
+        <p role="alert" className="text-red-700 text-sm text-center">{error}</p>
       )}
 
       <button
         type="submit"
         disabled={submitting}
-        className="w-full bg-gold hover:bg-gold-dark disabled:bg-warm-gray-200 disabled:text-warm-gray-400 text-charcoal font-semibold py-3.5 rounded-full transition-colors text-sm"
+        className="w-full bg-gold hover:bg-gold-dark disabled:bg-warm-gray-200 disabled:text-warm-gray-600 text-charcoal font-semibold py-3.5 rounded-full transition-colors text-sm"
       >
         {submitting ? "Sending…" : "Request Free Consultation"}
       </button>
 
-      <p className="text-xs text-warm-gray-400 text-center">
+      <p className="text-xs text-warm-gray-600 text-center">
         No obligation. We&apos;ll respond within 24 hours. Your details are used to respond to your inquiry.
       </p>
     </form>

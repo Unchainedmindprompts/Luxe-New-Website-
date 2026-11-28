@@ -90,7 +90,7 @@ async function PostGrid() {
   if (posts.length === 0) {
     return (
       <section className="py-16 md:py-24 bg-warm-white">
-        <div className="container-luxe text-center text-warm-gray-400">
+        <div className="container-luxe text-center text-warm-gray-600">
           No posts yet — check back soon.
         </div>
       </section>
@@ -130,7 +130,7 @@ async function PostGrid() {
               <div className="p-6">
                 <div className="flex items-center gap-3 mb-3">
                   <time
-                    className="text-warm-gray-400 text-sm"
+                    className="text-warm-gray-600 text-sm"
                     dateTime={post.date}
                   >
                     {new Date(post.date).toLocaleDateString("en-US", {
@@ -140,14 +140,14 @@ async function PostGrid() {
                     })}
                   </time>
                   <span className="text-warm-gray-300">·</span>
-                  <span className="text-warm-gray-400 text-sm">
+                  <span className="text-warm-gray-600 text-sm">
                     {getReadingTime(post.wordCount)}
                   </span>
                 </div>
-                <h2 className="font-serif text-lg text-charcoal leading-snug group-hover:text-gold transition-colors line-clamp-3">
+                <h2 className="font-serif text-lg text-charcoal leading-snug group-hover:text-gold-ink transition-colors line-clamp-3">
                   {post.title}
                 </h2>
-                <p className="mt-3 text-warm-gray-500 text-sm leading-relaxed line-clamp-3">
+                <p className="mt-3 text-warm-gray-600 text-sm leading-relaxed line-clamp-3">
                   {post.excerpt}
                 </p>
               </div>
@@ -231,13 +231,13 @@ export default function BlogPage() {
           <h2 className="font-serif text-2xl sm:text-3xl text-charcoal mb-4">
             Have Questions About Your Windows?
           </h2>
-          <p className="text-warm-gray-500 mb-8">
+          <p className="text-warm-gray-600 mb-8">
             We offer free in-home consultations in North Idaho, on Seattle&apos;s Eastside, and in the Salt Lake area.
             Get personalized advice for your specific windows.
           </p>
           <Link
             href="/book"
-            className="inline-flex items-center gap-2 bg-gold hover:bg-gold-dark text-white font-semibold px-8 py-4 rounded-full text-lg transition-all hover:shadow-lg"
+            className="inline-flex items-center gap-2 bg-gold hover:bg-gold-dark text-charcoal font-semibold px-8 py-4 rounded-full text-lg transition-all hover:shadow-lg"
           >
             Get Personalized Advice Now
           </Link>

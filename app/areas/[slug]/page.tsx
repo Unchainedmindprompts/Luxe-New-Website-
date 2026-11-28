@@ -229,7 +229,7 @@ export default async function AreaPage({ params }: Props) {
             <TrackedCta
               href="/book"
               event={CONVERSION_EVENTS.ConsultCtaClick}
-              className="inline-flex items-center justify-center gap-2 bg-gold hover:bg-gold-dark text-white font-semibold px-8 py-4 rounded-full text-lg transition-all hover:shadow-lg"
+              className="inline-flex items-center justify-center gap-2 bg-gold hover:bg-gold-dark text-charcoal font-semibold px-8 py-4 rounded-full text-lg transition-all hover:shadow-lg"
             >
               Start Your Consultation
             </TrackedCta>
@@ -378,10 +378,10 @@ export default async function AreaPage({ params }: Props) {
                   <svg className="w-5 h-5 text-gold shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
                   </svg>
-                  <span className="text-charcoal font-medium group-hover:text-gold transition-colors">
+                  <span className="text-charcoal font-medium group-hover:text-gold-ink transition-colors">
                     {post.title}
                   </span>
-                  <svg className="w-4 h-4 text-warm-gray-400 group-hover:text-gold group-hover:translate-x-1 transition-all ml-auto shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <svg className="w-4 h-4 text-warm-gray-600 group-hover:text-gold-ink group-hover:translate-x-1 transition-all ml-auto shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                   </svg>
                 </Link>
@@ -409,10 +409,10 @@ export default async function AreaPage({ params }: Props) {
                 href={`/products/${product.slug}`}
                 className="group bg-white rounded-xl border border-warm-gray-200/60 p-4 text-center hover:shadow-md hover:border-gold/30 transition-all"
               >
-                <h3 className="font-serif text-sm font-semibold text-charcoal group-hover:text-gold transition-colors">
+                <h3 className="font-serif text-sm font-semibold text-charcoal group-hover:text-gold-ink transition-colors">
                   {product.name}
                 </h3>
-                <p className="mt-1 text-xs text-warm-gray-500">{product.tagline}</p>
+                <p className="mt-1 text-xs text-warm-gray-600">{product.tagline}</p>
               </Link>
             ))}
           </div>
@@ -448,7 +448,7 @@ export default async function AreaPage({ params }: Props) {
             <TrackedCta
               href="/book"
               event={CONVERSION_EVENTS.ConsultCtaClick}
-              className="inline-flex items-center justify-center gap-2 bg-gold hover:bg-gold-dark text-white font-semibold px-8 py-4 rounded-full text-lg transition-all hover:shadow-lg"
+              className="inline-flex items-center justify-center gap-2 bg-gold hover:bg-gold-dark text-charcoal font-semibold px-8 py-4 rounded-full text-lg transition-all hover:shadow-lg"
             >
               Start Your Free Consultation
             </TrackedCta>
@@ -460,7 +460,7 @@ export default async function AreaPage({ params }: Props) {
               Call {BUSINESS.phone}
             </TrackedCta>
           </div>
-          <div className="mt-8 flex items-center justify-center gap-6 text-sm text-warm-gray-400">
+          <div className="mt-8 flex items-center justify-center gap-6 text-sm text-warm-gray-300">
             <span className="flex items-center gap-2">
               <svg className="w-4 h-4 text-gold" fill="currentColor" viewBox="0 0 20 20">
                 <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />

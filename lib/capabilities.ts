@@ -179,28 +179,53 @@ export type ConsultCategoryId =
   | typeof CONSULT_DRAPERY_CATEGORY_ID;
 
 /**
- * Operational markets Mark will accept a consultation request from.
- * Not website SERVICE_AREAS. Do not generate pages or Place entities from this.
+ * Operational markets Mark will accept a consultation request from across all
+ * three active Luxe Window Works hubs: North Idaho / Greater Spokane, Seattle's
+ * Eastside (WA), and Utah's Salt Lake / Wasatch Back region.
  */
 export const CONSULT_ELIGIBLE_MARKETS = [
+  // North Idaho & Greater Spokane
   { city: "Post Falls", state: "ID", aliases: ["post falls"] },
   {
     city: "Coeur d'Alene",
     state: "ID",
     aliases: ["coeur d alene", "coeur dalene", "cda"],
   },
-  { city: "Hayden", state: "ID", aliases: ["hayden"] },
+  { city: "Hayden", state: "ID", aliases: ["hayden", "hayden lake"] },
   { city: "Rathdrum", state: "ID", aliases: ["rathdrum"] },
   { city: "Sandpoint", state: "ID", aliases: ["sandpoint"] },
   { city: "Athol", state: "ID", aliases: ["athol"] },
   { city: "Liberty Lake", state: "WA", aliases: ["liberty lake"] },
   { city: "Spokane Valley", state: "WA", aliases: ["spokane valley"] },
   { city: "Spokane", state: "WA", aliases: ["spokane"] },
+  // Seattle Eastside (Washington)
+  { city: "Bellevue", state: "WA", aliases: ["bellevue"] },
+  { city: "Kirkland", state: "WA", aliases: ["kirkland"] },
+  { city: "Sammamish", state: "WA", aliases: ["sammamish"] },
+  { city: "Issaquah", state: "WA", aliases: ["issaquah"] },
+  { city: "Renton", state: "WA", aliases: ["renton"] },
+  { city: "Maple Valley", state: "WA", aliases: ["maple valley"] },
+  // Salt Lake Valley & Wasatch Back (Utah)
+  { city: "Salt Lake City", state: "UT", aliases: ["salt lake city", "slc"] },
+  { city: "Millcreek", state: "UT", aliases: ["millcreek", "mill creek"] },
+  { city: "Holladay", state: "UT", aliases: ["holladay"] },
+  { city: "Draper", state: "UT", aliases: ["draper"] },
+  { city: "South Jordan", state: "UT", aliases: ["south jordan", "daybreak"] },
+  { city: "Park City", state: "UT", aliases: ["park city"] },
+  { city: "Heber City", state: "UT", aliases: ["heber city", "heber"] },
+  { city: "Midway", state: "UT", aliases: ["midway"] },
 ] as const;
 
 export const CONSULT_DISTANT_CITIES = ["boise"] as const;
 
-export const CONSULT_NEARBY_POSTAL_PREFIXES = ["838", "990", "992"] as const;
+export const CONSULT_NEARBY_POSTAL_PREFIXES = [
+  "838",
+  "990",
+  "992",
+  "980",
+  "840",
+  "841",
+] as const;
 export const CONSULT_DISTANT_POSTAL_PREFIXES = ["837"] as const;
 
 export const CONSULT_IDEMPOTENCY_NAMESPACE = "consult:v1" as const;
@@ -493,11 +518,12 @@ export function consultationDiscoveryDocument(): ConsultationDiscoveryDocument {
       nearbyPostalPrefixes: CONSULT_NEARBY_POSTAL_PREFIXES,
       distantPostalExample: "837xx",
       policy:
-        "Exact approved market → accepted. Unrecognized city with a North Idaho / " +
-        "greater Spokane postal pattern (838xx, 990xx, 992xx) → soft_accepted " +
-        "edge_geography. Clearly distant (Boise / 837xx, other state, unrelated " +
+        "Exact approved market → accepted in_service_area. Unrecognized city with an " +
+        "active hub postal prefix (North Idaho / Spokane 838xx/990xx/992xx, Seattle " +
+        "Eastside 980xx, or Salt Lake / Park City 840xx/841xx) → soft_accepted " +
+        "edge_geography. Clearly distant (Boise / 837xx, unserved state, unrelated " +
         "postal) → rejected out_of_area. Missing or unusable location → rejected " +
-        "incomplete_request. Canonical website service-area pages stay the original five.",
+        "incomplete_request.",
     },
     response: {
       statuses: CONSULT_STATUSES,
@@ -550,8 +576,9 @@ export const CAPABILITIES: Record<CapabilityId, Capability> = {
     requiresHumanFollowUp: true,
     input: {
       identifiesCustomerBy: ["name", "firstName", "lastName"],
-      required: ["phone"],
+      required: ["name"],
       optional: [
+        "phone",
         "email",
         "address",
         "city",

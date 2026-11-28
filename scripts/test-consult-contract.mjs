@@ -398,15 +398,27 @@ await test("18  existing human-form payloads stay compatible", async (t) => {
   t.equal(book.body.ok, true, "book form still { ok: true }");
   t.equal(mail.sent.length, 2, "both human forms email Mark");
 
-  const missing = await processConsultation(
-    { source: "contact", name: "No Phone" },
+  const emailOnly = await processConsultation(
+    {
+      source: "contact",
+      name: "Email Only Homeowner",
+      email: "homeowner@example.com",
+      contactMethod: "Email",
+    },
     { sendEmail: mail.sendEmail, logFailure: () => {} }
   );
-  t.equal(missing.status, 400, "human missing phone still 400");
+  t.equal(emailOnly.status, 200, "human email-only inquiry accepted");
+  t.equal(emailOnly.body.ok, true, "human email-only returns { ok: true }");
+
+  const missing = await processConsultation(
+    { source: "contact", name: "No Contact" },
+    { sendEmail: mail.sendEmail, logFailure: () => {} }
+  );
+  t.equal(missing.status, 400, "human missing both phone and email still 400");
   t.equal(
     missing.body.error,
-    "Missing required fields: name and phone.",
-    "human error string unchanged"
+    "Missing required fields: name and a phone number or email address.",
+    "human error string requires phone or email"
   );
 
   const form = readFileSync(join(ROOT, "app/contact/ContactForm.tsx"), "utf8");
@@ -1066,6 +1078,61 @@ await test("37  preview Redis verify skips locally and fails closed in preview w
     /missing_env_names=KV_REST_API_URL,KV_REST_API_TOKEN/.test(`${blocked.stdout}\n${blocked.stderr}`),
     "names only, no values"
   );
+});
+
+await test("39  Seattle Eastside & Utah expansion hubs accepted; nearby hub ZIPs soft_accepted", async (t) => {
+  const bellevue = await runAgent(
+    agentBase({
+      city: "Bellevue",
+      state: "WA",
+      postalCode: "98004",
+      productInterests: ["roller-shades"],
+    })
+  );
+  t.equal(bellevue.result.status, 200, "Bellevue HTTP 200");
+  t.equal(bellevue.result.body.status, "accepted", "Bellevue accepted");
+  t.equal(bellevue.result.body.reason_code, "in_service_area", "Bellevue in_service_area");
+  t.equal(bellevue.mail.sent.length, 1, "Bellevue sends 1 email");
+
+  const medinaEdge = await runAgent(
+    agentBase({
+      city: "Medina",
+      state: "WA",
+      postalCode: "98039",
+    })
+  );
+  t.equal(medinaEdge.result.body.status, "soft_accepted", "Medina 980xx soft_accepted");
+  t.equal(medinaEdge.result.body.reason_code, "edge_geography", "Medina edge_geography");
+
+  const slc = await runAgent(
+    agentBase({
+      city: "Salt Lake City",
+      state: "UT",
+      postalCode: "84103",
+    })
+  );
+  t.equal(slc.result.body.status, "accepted", "Salt Lake City accepted");
+  t.equal(slc.result.body.reason_code, "in_service_area", "Salt Lake City in_service_area");
+
+  const parkCity = await runAgent(
+    agentBase({
+      city: "Park City",
+      state: "UT",
+      postalCode: "84060",
+    })
+  );
+  t.equal(parkCity.result.body.status, "accepted", "Park City accepted");
+  t.equal(parkCity.result.body.reason_code, "in_service_area", "Park City in_service_area");
+
+  const stGeorgeOut = await runAgent(
+    agentBase({
+      city: "St. George",
+      state: "UT",
+      postalCode: "84770",
+    })
+  );
+  t.equal(stGeorgeOut.result.body.status, "rejected", "St. George 847xx rejected");
+  t.equal(stGeorgeOut.result.body.reason_code, "out_of_area", "St. George out_of_area");
 });
 
 console.log("Consultation request contract");

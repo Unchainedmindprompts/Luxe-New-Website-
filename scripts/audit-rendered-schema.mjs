@@ -364,16 +364,25 @@ for (const f of files) {
       }
     }
 
-    // 5d. #business.logo raster + >= 112x112
+    // 5d. #business.logo 512x512 /logo.png + contactPoint + no third-party @type: "Organization"
+    if (types.includes("Organization") && node["@id"] !== `${SITE}/#business`) {
+      failures.push(
+        `${rel} emits non-#business @type "Organization" (${node["@id"] || node.name || "unnamed"}); use Brand or GovernmentOrganization`
+      );
+    }
     if (node["@id"] === `${SITE}/#business` && node.logo) {
       const logoUrl = String(node.logo.url || "").split("?")[0];
-      if (logoUrl.endsWith(".svg")) {
-        failures.push(`#business.logo must be raster, got SVG: ${node.logo.url}`);
+      if (logoUrl !== `${SITE}/logo.png`) {
+        failures.push(`#business.logo must be ${SITE}/logo.png, got: ${node.logo.url}`);
       }
-      if (!(Number(node.logo.width) >= 112 && Number(node.logo.height) >= 112)) {
+      if (Number(node.logo.width) !== 512 || Number(node.logo.height) !== 512) {
         failures.push(
-          `#business.logo dimensions (${node.logo.width}x${node.logo.height}) violate 112x112 minimum`
+          `#business.logo dimensions (${node.logo.width}x${node.logo.height}) must be 512x512 1:1 square`
         );
+      }
+      const cps = [].concat(node.contactPoint || []);
+      if (cps.length === 0 || !cps.some((cp) => cp && cp["@type"] === "ContactPoint")) {
+        failures.push(`${rel} #business node is missing @type ContactPoint`);
       }
     }
 

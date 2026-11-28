@@ -44,6 +44,8 @@ export const GENERATED_ROUTES = new Set([
   "/sitemap.xml",
   "/manifest.webmanifest",
   "/share-image",
+  "/.well-known/agent.json",
+  "/agents.json",
 ]);
 
 /** Route-handler paths — real endpoints, but never pages. */

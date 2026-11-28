@@ -16,7 +16,7 @@ export default function NorthIdahoHdBlock({ data }: { data: NorthIdahoHdCategory
     <section aria-label={data.heading} className="py-16 md:py-20 bg-warm-white">
       <div className="container-luxe max-w-3xl">
         <div className="bg-linen/60 border border-warm-gray-200/60 rounded-2xl p-8 md:p-12">
-          <p className="text-gold font-medium text-sm uppercase tracking-widest mb-3">
+          <p className="text-gold-ink font-medium text-sm uppercase tracking-widest mb-3">
             Hunter Douglas · North Idaho
           </p>
           <h2 className="font-serif text-2xl sm:text-3xl text-charcoal mb-6">
@@ -27,7 +27,7 @@ export default function NorthIdahoHdBlock({ data }: { data: NorthIdahoHdCategory
           <div className="mt-7 flex flex-col items-start gap-4">
             <Link
               href={`/products/hunter-douglas#${data.anchor}`}
-              className="font-semibold text-charcoal underline underline-offset-4 decoration-gold hover:text-gold-dark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold"
+              className="font-semibold text-charcoal underline underline-offset-4 decoration-gold hover:text-gold-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold"
             >
               Explore {data.line} <span aria-hidden="true">→</span>
             </Link>

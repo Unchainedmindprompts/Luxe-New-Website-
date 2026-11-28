@@ -46,7 +46,7 @@ export function ConsultationExpect({
             <TrackedCta
               href="/book"
               event={CONVERSION_EVENTS.ConsultCtaClick}
-              className="inline-flex items-center justify-center bg-gold hover:bg-gold-dark text-white font-semibold px-8 py-4 rounded-full text-base transition-all hover:shadow-lg"
+              className="inline-flex items-center justify-center bg-gold hover:bg-gold-dark text-charcoal font-semibold px-8 py-4 rounded-full text-base transition-all hover:shadow-lg"
             >
               Request a free in-home consultation
             </TrackedCta>

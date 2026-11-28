@@ -13,7 +13,7 @@ export default function CdaBuyingGuide() {
     <section id="cda-buying-guide" aria-labelledby="cda-buying-guide-heading" className="scroll-mt-28 py-16 md:py-20 bg-warm-white">
       <div className="container-luxe max-w-5xl">
         <div className="max-w-3xl">
-          <p className="text-gold text-sm font-medium uppercase tracking-widest">Start with your windows</p>
+          <p className="text-gold-ink text-sm font-medium uppercase tracking-widest">Start with your windows</p>
           <h2 id="cda-buying-guide-heading" className="mt-4 font-serif text-2xl sm:text-3xl text-charcoal">Which window treatments fit your Coeur d&apos;Alene home?</h2>
           <p className="mt-5 text-lg text-warm-gray-600 leading-relaxed">Luxe serves Coeur d&apos;Alene with free in-home consultations. We bring samples to your home, check the openings, and help you choose room by room. You can start with a problem to solve or a brand you already like.</p>
         </div>

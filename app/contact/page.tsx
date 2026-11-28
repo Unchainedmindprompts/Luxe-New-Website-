@@ -115,7 +115,7 @@ export default function ContactPage() {
                     <TrackedCta
                       href={BUSINESS.phoneHref}
                       event={CONVERSION_EVENTS.PhoneClick}
-                      className="text-warm-gray-600 hover:text-gold transition-colors text-lg"
+                      className="text-warm-gray-600 hover:text-gold-ink transition-colors text-lg"
                     >
                       {BUSINESS.phone}
                     </TrackedCta>
@@ -132,7 +132,7 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <p className="font-medium text-charcoal">Email</p>
-                    <a href={`mailto:${BUSINESS.email}`} className="text-warm-gray-600 hover:text-gold transition-colors">
+                    <a href={`mailto:${BUSINESS.email}`} className="text-warm-gray-600 hover:text-gold-ink transition-colors">
                       {BUSINESS.email}
                     </a>
                   </div>
@@ -149,7 +149,7 @@ export default function ContactPage() {
                   <div>
                     <p className="font-medium text-charcoal">Location</p>
                     <p className="text-warm-gray-600">{BUSINESS.address.full}</p>
-                    <p className="text-sm text-warm-gray-500 mt-1">
+                    <p className="text-sm text-warm-gray-600 mt-1">
                       Serving North Idaho, Seattle&apos;s Eastside &amp; the Salt Lake area
                     </p>
                   </div>
@@ -175,7 +175,7 @@ export default function ContactPage() {
                 <h2 className="font-serif text-2xl text-charcoal mb-2">
                   Request Your Free Consultation
                 </h2>
-                <p className="text-warm-gray-500 text-sm mb-8">
+                <p className="text-warm-gray-600 text-sm mb-8">
                   Fill out the form below and we&apos;ll get back to you promptly.
                 </p>
                 <ContactForm />

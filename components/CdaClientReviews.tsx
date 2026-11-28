@@ -53,13 +53,13 @@ export default function CdaClientReviews() {
               </blockquote>
               <p className="mt-5 font-semibold text-charcoal">{review.name}</p>
               <p className="text-sm text-warm-gray-600">Coeur d&apos;Alene client · Google review</p>
-              <Link href={review.href} className="inline-block mt-5 text-charcoal underline underline-offset-4 decoration-gold hover:text-gold-dark">
+              <Link href={review.href} className="inline-block mt-5 text-charcoal underline underline-offset-4 decoration-gold hover:text-gold-ink">
                 Explore {review.product.toLowerCase()}
               </Link>
             </article>
           ))}
         </div>
-        <a href={BUSINESS.google.mapsUrl} target="_blank" rel="noopener noreferrer" className="inline-block mt-6 text-charcoal underline underline-offset-4 decoration-gold hover:text-gold-dark">
+        <a href={BUSINESS.google.mapsUrl} target="_blank" rel="noopener noreferrer" className="inline-block mt-6 text-charcoal underline underline-offset-4 decoration-gold hover:text-gold-ink">
           View Luxe Window Works on Google
         </a>
       </div>
@@ -74,7 +74,7 @@ export function CdaProductProof({ slug }: { slug: string }) {
   return (
     <section className="py-14 md:py-20 bg-cream/50" aria-labelledby="cda-product-proof">
       <div className="container-luxe max-w-3xl">
-        <p className="text-gold text-sm font-medium uppercase tracking-widest">A Coeur d&apos;Alene client experience</p>
+        <p className="text-gold-ink text-sm font-medium uppercase tracking-widest">A Coeur d&apos;Alene client experience</p>
         <h2 id="cda-product-proof" className="mt-4 font-serif text-2xl sm:text-3xl text-charcoal">
           {`${review.product} for a Coeur d'Alene home`}
         </h2>

@@ -94,7 +94,7 @@ export default function GlossaryPage() {
           <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl text-charcoal leading-tight tracking-tight">
             Window Treatment Glossary
           </h1>
-          <p className="mt-4 text-base md:text-lg text-warm-gray-500 leading-relaxed">
+          <p className="mt-4 text-base md:text-lg text-warm-gray-600 leading-relaxed">
             Plain-English definitions of the terms that matter when you&apos;re buying
             custom blinds, shades, and shutters — written from 24 years consulting, designing, and installing them.
           </p>
@@ -108,7 +108,7 @@ export default function GlossaryPage() {
               <a
                 key={t.id}
                 href={`#${t.id}`}
-                className="text-sm text-charcoal/80 hover:text-gold border border-warm-gray-200 hover:border-gold rounded-full px-3 py-1 transition-colors"
+                className="text-sm text-charcoal/80 hover:text-gold-ink border border-warm-gray-200 hover:border-gold rounded-full px-3 py-1 transition-colors"
               >
                 {t.term}
               </a>
@@ -127,7 +127,7 @@ export default function GlossaryPage() {
                     {t.term}
                   </h2>
                   {t.alternateTerms && t.alternateTerms.length > 0 && (
-                    <p className="mt-1 text-sm text-warm-gray-500 italic">
+                    <p className="mt-1 text-sm text-warm-gray-600 italic">
                       Also called: {t.alternateTerms.join(", ")}
                     </p>
                   )}
@@ -139,7 +139,7 @@ export default function GlossaryPage() {
                   <div className="mt-3">
                     <Link
                       href={t.relatedUrl}
-                      className="text-sm font-medium text-gold hover:text-charcoal transition-colors"
+                      className="text-sm font-medium text-gold-ink underline underline-offset-4 hover:text-charcoal transition-colors"
                     >
                       Related product →
                     </Link>
@@ -163,7 +163,7 @@ export default function GlossaryPage() {
           </p>
           <Link
             href="/contact"
-            className="inline-flex items-center gap-2 bg-charcoal hover:bg-gold text-white font-semibold px-6 py-3 rounded-full transition-colors"
+            className="inline-flex items-center gap-2 bg-charcoal hover:bg-gold text-charcoal font-semibold px-6 py-3 rounded-full transition-colors"
           >
             Ask Us a Question
           </Link>

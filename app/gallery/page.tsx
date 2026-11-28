@@ -290,7 +290,7 @@ function GallerySection({
     <section id={id} className="scroll-mt-24 py-14 md:py-20 border-t border-warm-gray-200">
       <div className="container-luxe">
         <div className="max-w-3xl mb-9 md:mb-12">
-          <p className="text-xs font-semibold uppercase tracking-[0.16em] text-gold-dark">{eyebrow}</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.16em] text-gold-ink">{eyebrow}</p>
           <h2 className="font-serif text-3xl md:text-4xl text-charcoal mt-2">{title}</h2>
           <p className="mt-3 text-base leading-relaxed text-warm-gray-600">{intro}</p>
         </div>
@@ -311,7 +311,7 @@ export default function GalleryPage() {
       <div className="bg-warm-white">
         <section className="pt-28 md:pt-36 pb-12 md:pb-16">
           <div className="container-luxe">
-            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-gold-dark">Real Projects · Real Experience</p>
+            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-gold-ink">Real Projects · Real Experience</p>
             <div className="grid lg:grid-cols-[1fr_0.72fr] gap-8 lg:gap-16 items-end mt-3">
               <h1 className="font-serif text-5xl md:text-6xl lg:text-7xl leading-[1.02] text-charcoal">Our Work</h1>
               <div>

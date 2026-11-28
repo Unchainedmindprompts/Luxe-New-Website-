@@ -7,7 +7,6 @@ import { RelatedVideos } from "@/components/RelatedVideos";
 import { TrackedCta } from "@/components/TrackedCta";
 import { BUSINESS } from "@/lib/constants";
 import { CONVERSION_EVENTS } from "@/lib/conversion-events";
-import { BUSINESS_STUB } from "@/lib/schema";
 import { LUXE_VIDEOS, videoEmbedUrl, videoThumbnail, videoUrl } from "@/lib/videos";
 
 interface Props {
@@ -48,7 +47,6 @@ export default async function VideoPage({ params }: Props) {
   return (
     <>
       <JsonLd data={{ "@context": "https://schema.org", "@graph": [
-        BUSINESS_STUB,
         {
           "@type": "WebPage",
           "@id": `${BUSINESS.url}/videos/${slug}#webpage`,

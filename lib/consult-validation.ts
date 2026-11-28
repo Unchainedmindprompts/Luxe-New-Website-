@@ -168,18 +168,26 @@ export function normalizeCityKey(raw: string): string {
     .replace(/\s+/g, " ");
 }
 
-const STATE_ALIASES: Record<string, "ID" | "WA"> = {
+const STATE_ALIASES: Record<string, "ID" | "WA" | "UT"> = {
   id: "ID",
   idaho: "ID",
   wa: "WA",
   washington: "WA",
+  ut: "UT",
+  utah: "UT",
+};
+
+const STATE_POSTAL_PREFIXES: Record<"ID" | "WA" | "UT", readonly string[]> = {
+  ID: ["838"],
+  WA: ["980", "990", "992"],
+  UT: ["840", "841"],
 };
 
 const OTHER_STATES = new Set([
   "al", "ak", "az", "ar", "ca", "co", "ct", "de", "fl", "ga", "hi", "il",
   "in", "ia", "ks", "ky", "la", "me", "md", "ma", "mi", "mn", "ms", "mo",
   "mt", "ne", "nv", "nh", "nj", "nm", "ny", "nc", "nd", "oh", "ok", "or",
-  "pa", "ri", "sc", "sd", "tn", "tx", "ut", "vt", "va", "wv", "wi", "wy",
+  "pa", "ri", "sc", "sd", "tn", "tx", "vt", "va", "wv", "wi", "wy",
   "alabama", "alaska", "arizona", "arkansas", "california", "colorado",
   "connecticut", "delaware", "florida", "georgia", "hawaii", "illinois",
   "indiana", "iowa", "kansas", "kentucky", "louisiana", "maine", "maryland",
@@ -187,13 +195,13 @@ const OTHER_STATES = new Set([
   "montana", "nebraska", "nevada", "new hampshire", "new jersey",
   "new mexico", "new york", "north carolina", "north dakota", "ohio",
   "oklahoma", "oregon", "pennsylvania", "rhode island", "south carolina",
-  "south dakota", "tennessee", "texas", "utah", "vermont", "virginia",
+  "south dakota", "tennessee", "texas", "vermont", "virginia",
   "west virginia", "wisconsin", "wyoming",
 ]);
 
 export function parseCityInput(raw: string): {
   cityKey: string;
-  state: "ID" | "WA" | null;
+  state: "ID" | "WA" | "UT" | null;
   otherState: boolean;
 } {
   const trimmed = raw.trim();
@@ -265,7 +273,13 @@ export function classifyGeography(cityRaw: string, postalRaw: string): GeoClass 
 
   if (matched) {
     if (parsed.state && parsed.state !== matched.state) return "out_of_area";
-    return nearby ? "in_service_area" : "out_of_area";
+    const validForMarketState = STATE_POSTAL_PREFIXES[matched.state].includes(prefix);
+    if (validForMarketState) return "in_service_area";
+    return nearby && !parsed.state ? "edge_geography" : "out_of_area";
+  }
+
+  if (parsed.state && !STATE_POSTAL_PREFIXES[parsed.state].includes(prefix)) {
+    return "out_of_area";
   }
 
   return nearby ? "edge_geography" : "out_of_area";

@@ -71,7 +71,7 @@ export default function NormanPage() {
     </section>
     <section aria-labelledby="norman-google-review" className="bg-cream/50 py-14 md:py-20">
       <div className="container-luxe max-w-4xl">
-        <p className="text-xs uppercase tracking-[.18em] text-gold-dark">Google Reviews</p>
+        <p className="text-xs uppercase tracking-[.18em] text-gold-ink">Google Reviews</p>
         <h2 id="norman-google-review" className="mt-4 font-serif text-3xl text-charcoal sm:text-4xl">A Coeur d’Alene Norman shutter project, in the client’s own words.</h2>
         <p className="mt-5 text-lg leading-relaxed text-warm-gray-700">For this Coeur d’Alene Norman shutter project, C P described a detailed consultation and our coordination of early measurements with the builder so the shutters could be ready before move-in.</p>
         <article id="cda-norman-shutters-review" className="mt-9 scroll-mt-28 bg-white rounded-2xl border border-warm-gray-200/60 p-6 md:p-8">
@@ -84,9 +84,9 @@ export default function NormanPage() {
           </blockquote>
           <p className="mt-5 font-semibold text-charcoal">C P</p>
           <p className="text-sm text-warm-gray-600">Coeur d’Alene client · Google review</p>
-          <Link href="/products/shutters" className="inline-block mt-5 text-charcoal underline underline-offset-4 decoration-gold hover:text-gold-dark">Explore Norman shutters</Link>
+          <Link href="/products/shutters" className="inline-block mt-5 text-charcoal underline underline-offset-4 decoration-gold hover:text-gold-ink">Explore Norman shutters</Link>
         </article>
-        <p className="mt-8"><a href={BUSINESS.google.mapsUrl} target="_blank" rel="noopener noreferrer" className="font-semibold text-charcoal underline underline-offset-4 decoration-gold hover:text-gold-dark">View Luxe Window Works on Google</a></p>
+        <p className="mt-8"><a href={BUSINESS.google.mapsUrl} target="_blank" rel="noopener noreferrer" className="font-semibold text-charcoal underline underline-offset-4 decoration-gold hover:text-gold-ink">View Luxe Window Works on Google</a></p>
       </div>
     </section>
     <RelatedDecisionArticles articles={[{ title: "Norman Shutters in North Idaho: Premium Craftsmanship from Luxe Window Works", slug: "norman-shutters-in-north-idaho-premium-craftsmanship-from-luxe-window-works" }, { title: "The Ultimate Shutter Guide for Northern Idaho Homes: Choosing the Right Frame, Material & Configuration", slug: "the-ultimate-shutter-guide-for-northern-idaho-homes-choosing-the-right-frame-material-configuration" }, { title: "Woodlore Plus Shutters in North Idaho: Why Composite Beats Wood for Coeur d'Alene Homes", slug: "woodlore-plus-shutters-north-idaho" }, { title: "Why the Norman® Shutter BiFold 180 Is the Perfect Solution for Bi-Folding Doors", slug: "norman-bifold-180-shutters-for-bi-folding-doors-in-north-idaho" }, { title: "Why Norman PerfectSheer Shades Are the Ultimate Window Treatment for Luxury Living", slug: "norman-perfectsheer-shades-for-luxury-homes-in-north-idaho" }, { title: "The Hidden Value of Plantation Shutters: Why They’re the Smartest Upgrade for Luxury Homes in Northern Idaho", slug: "the-hidden-value-of-plantation-shutters-in-northern-idaho-homes" }]} />

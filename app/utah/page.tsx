@@ -100,10 +100,10 @@ export default function UtahPage() {
 
     <section aria-labelledby="utah-google-reviews" className="bg-cream/50 py-14 md:py-20">
       <div className="container-luxe max-w-4xl">
-        <p className="text-xs uppercase tracking-[.18em] text-gold-dark">Google Reviews</p>
+        <p className="text-xs uppercase tracking-[.18em] text-gold-ink">Google Reviews</p>
         <h2 id="utah-google-reviews" className="mt-4 font-serif text-3xl text-charcoal sm:text-4xl">Rated {BUSINESS.google.rating.toFixed(1)} on Google.</h2>
         <p className="mt-5 text-lg leading-relaxed text-warm-gray-700">Luxe Window Works holds a {BUSINESS.google.rating.toFixed(1)} rating across {BUSINESS.google.reviewCount} Google reviews. A review belongs to the business, not to one service area: the same dealer and the same standard, in every market we serve.</p>
-        <p className="mt-8"><a href={BUSINESS.google.mapsUrl} target="_blank" rel="noopener noreferrer" className="font-semibold text-charcoal underline underline-offset-4 decoration-gold hover:text-gold-dark">Read all {BUSINESS.google.reviewCount} reviews on Google</a></p>
+        <p className="mt-8"><a href={BUSINESS.google.mapsUrl} target="_blank" rel="noopener noreferrer" className="font-semibold text-charcoal underline underline-offset-4 decoration-gold hover:text-gold-ink">Read all {BUSINESS.google.reviewCount} reviews on Google</a></p>
       </div>
     </section>
 

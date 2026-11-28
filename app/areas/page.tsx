@@ -80,13 +80,13 @@ function AreaCard({ area }: { area: AreaEntry }) {
       href={`/areas/${area.slug}`}
       className="group block bg-white rounded-2xl border border-warm-gray-200/60 p-8 hover:shadow-lg hover:border-gold/30 transition-all"
     >
-      <h3 className="font-serif text-2xl text-charcoal group-hover:text-gold transition-colors mb-3">
+      <h3 className="font-serif text-2xl text-charcoal group-hover:text-gold-ink transition-colors mb-3">
         {area.name}
       </h3>
       <p className="text-warm-gray-600 leading-relaxed mb-6">
         {area.subheadline}
       </p>
-      <span className="inline-flex items-center gap-2 text-sm font-medium text-charcoal group-hover:text-gold transition-colors">
+      <span className="inline-flex items-center gap-2 text-sm font-medium text-charcoal group-hover:text-gold-ink transition-colors">
         See {area.name} window treatment details
         <svg
           className="w-4 h-4 group-hover:translate-x-1 transition-transform"
@@ -127,7 +127,7 @@ export default function AreasHubPage() {
       {/* Hero */}
       <section className="pt-20 md:pt-28 pb-12 md:pb-16 bg-warm-white">
         <div className="container-luxe max-w-3xl text-center">
-          <p className="text-gold font-medium text-sm uppercase tracking-widest mb-4">
+          <p className="text-gold-ink font-medium text-sm uppercase tracking-widest mb-4">
             Areas We Serve
           </p>
           <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl text-charcoal leading-tight text-balance">
@@ -184,7 +184,7 @@ export default function AreasHubPage() {
             Luxe serves Utah by appointment, with in-home consultations and
             measuring and installation handled through Hunter Douglas
             Installation Services for both brands. See the{" "}
-            <Link href="/utah" className="text-gold hover:text-gold-dark font-medium">
+            <Link href="/utah" className="text-gold-ink underline underline-offset-4 hover:text-charcoal font-medium">
               Utah overview
             </Link>{" "}
             for how service works across all eight communities.
@@ -217,7 +217,7 @@ export default function AreasHubPage() {
             call{" "}
             <a
               href={BUSINESS.phoneHref}
-              className="text-gold hover:text-gold-dark font-medium"
+              className="text-gold-ink underline underline-offset-4 hover:text-charcoal font-medium"
             >
               {BUSINESS.phone}
             </a>{" "}
@@ -232,14 +232,14 @@ export default function AreasHubPage() {
           <h2 className="font-serif text-3xl sm:text-4xl leading-tight">
             Ready to schedule a free in-home consultation?
           </h2>
-          <p className="mt-6 text-lg text-warm-gray-400 leading-relaxed">
+          <p className="mt-6 text-lg text-warm-gray-300 leading-relaxed">
             We come to your home, measure every window, and walk you through
             the options for your specific space. No pressure, no hidden costs.
           </p>
           <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
             <a
               href="/book"
-              className="inline-flex items-center justify-center gap-2 bg-gold hover:bg-gold-dark text-white font-semibold px-8 py-4 rounded-full text-lg transition-all hover:shadow-lg"
+              className="inline-flex items-center justify-center gap-2 bg-gold hover:bg-gold-dark text-charcoal font-semibold px-8 py-4 rounded-full text-lg transition-all hover:shadow-lg"
             >
               Book Your Free Consultation
             </a>

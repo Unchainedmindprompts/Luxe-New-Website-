@@ -528,9 +528,9 @@ const SLUG_ARTICLE_EXTENSIONS: Record<string, {
       // moving-into-a-new-home-window-coverings-north-idaho, so this @id
       // resolves site-wide; the post-build sweep is what guarantees that.
       { "@id": NORMAN_BRAND["@id"] },
-      { "@type": "Organization", name: "California Air Resources Board", sameAs: "https://ww2.arb.ca.gov" },
+      { "@type": "GovernmentOrganization", name: "California Air Resources Board", sameAs: "https://ww2.arb.ca.gov" },
       { "@id": "https://www.energy.gov/#organization" },
-      { "@type": "Organization", name: "U.S. Environmental Protection Agency", sameAs: "https://www.epa.gov" },
+      { "@type": "GovernmentOrganization", name: "U.S. Environmental Protection Agency", sameAs: "https://www.epa.gov" },
       {
         "@type": "DefinedTerm",
         name: "Woodlore Plus",
@@ -785,19 +785,19 @@ export default async function BlogPostPage({ params }: Props) {
         <section className="bg-cream pb-12 md:pb-16">
           <div className="container-luxe max-w-3xl">
             <div className="flex items-center gap-3 mb-4">
-              <span className="text-gold font-medium text-sm uppercase tracking-widest">
+              <span className="text-gold-ink font-medium text-sm uppercase tracking-widest">
                 {post.category}
               </span>
-              <span className="text-warm-gray-400">·</span>
-              <time className="text-warm-gray-500 text-sm" dateTime={toPacificIso(post.date)}>
+              <span className="text-warm-gray-600">·</span>
+              <time className="text-warm-gray-600 text-sm" dateTime={toPacificIso(post.date)}>
                 {new Date(post.date).toLocaleDateString("en-US", {
                   year: "numeric",
                   month: "long",
                   day: "numeric",
                 })}
               </time>
-              <span className="text-warm-gray-400">·</span>
-              <span className="text-warm-gray-500 text-sm">
+              <span className="text-warm-gray-600">·</span>
+              <span className="text-warm-gray-600 text-sm">
                 {getReadingTime(post.wordCount)}
               </span>
             </div>
@@ -805,11 +805,11 @@ export default async function BlogPostPage({ params }: Props) {
               {post.title}
             </h1>
             {post.excerpt && (
-              <p className="post-excerpt mt-4 text-lg text-warm-gray-500 leading-relaxed">
+              <p className="post-excerpt mt-4 text-lg text-warm-gray-600 leading-relaxed">
                 {post.excerpt}
               </p>
             )}
-            <p className="mt-3 text-sm text-warm-gray-400">
+            <p className="mt-3 text-sm text-warm-gray-600">
               By {post.author}
             </p>
           </div>
@@ -839,7 +839,7 @@ export default async function BlogPostPage({ params }: Props) {
                 prose-h2:font-bold
                 prose-h3:font-bold
                 prose-p:text-warm-gray-600 prose-p:leading-relaxed
-                prose-a:text-gold prose-a:no-underline hover:prose-a:underline
+                prose-a:text-gold-ink prose-a:underline prose-a:decoration-gold hover:prose-a:text-charcoal
                 prose-strong:text-charcoal
                 prose-img:rounded-xl prose-img:mx-auto
                 prose-figure:my-8
@@ -891,7 +891,7 @@ export default async function BlogPostPage({ params }: Props) {
           <section className="py-8 bg-warm-white border-t border-warm-gray-200/60">
             <div className="container-luxe max-w-3xl">
               <div className="flex flex-wrap items-center gap-2">
-                <span className="text-warm-gray-400 text-sm font-medium mr-1">Tags:</span>
+                <span className="text-warm-gray-600 text-sm font-medium mr-1">Tags:</span>
                 {post.tags.map((tag) => (
                   <span
                     key={tag}
@@ -919,7 +919,7 @@ export default async function BlogPostPage({ params }: Props) {
             <h2 className="font-serif text-2xl text-charcoal mb-4">
               Have Questions About Your Windows?
             </h2>
-            <p className="text-warm-gray-500 mb-8">
+            <p className="text-warm-gray-600 mb-8">
               Our team offers free in-home consultations throughout the areas we serve.
               Get personalized advice for your specific situation.
             </p>
@@ -927,14 +927,14 @@ export default async function BlogPostPage({ params }: Props) {
               <TrackedCta
                 href="/book"
                 event={CONVERSION_EVENTS.ConsultCtaClick}
-                className="inline-flex items-center gap-2 bg-gold hover:bg-gold-dark text-white font-semibold px-6 py-3 rounded-full transition-all"
+                className="inline-flex items-center gap-2 bg-gold hover:bg-gold-dark text-charcoal font-semibold px-6 py-3 rounded-full transition-all"
               >
                 Start a Consultation
               </TrackedCta>
               <TrackedCta
                 href={BUSINESS.phoneHref}
                 event={CONVERSION_EVENTS.PhoneClick}
-                className="text-charcoal font-semibold hover:text-gold transition-colors"
+                className="text-charcoal font-semibold hover:text-gold-ink transition-colors"
               >
                 Call {BUSINESS.phone}
               </TrackedCta>

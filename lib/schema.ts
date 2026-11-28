@@ -1,21 +1,20 @@
 /**
- * Shared schema-graph stubs used across pages.
+ * Canonical Luxe Window Works JSON-LD entity graph (`buildPageGraph` +
+ * `serializeJsonLd`), built from `lib/business.ts`.
  *
- * OWNER_STUB — minimal Person representation of the business owner referenced
- * by @id from the homepage `businessNode.founder`. The canonical Person node
- * lives on the About page and is built by SPREADING this stub
- * (`{ ...OWNER_STUB, jobTitle, image, ... }`) so the literal @type/@id/name
- * appears exactly ONCE in source (right here).
- *
- * The homepage emits this stub as a node in its @graph so single-page AI
- * consumers (GPTBot, ClaudeBot, PerplexityBot) that don't resolve
- * cross-document @id references still see the founder's identity when they
- * fetch just /.
- *
- * See .claude/skills/schema-audit/SKILL.md → "Accepted exceptions" for the
- * rationale and why this doesn't violate the define-once entity rule.
+ * Every indexable route emits ONE `<script type="application/ld+json">` tag via
+ * `buildPageGraph([...routeNodes])`, bundling canonical `#business` (with
+ * `PostalAddress`, `ContactPoint`, and `512x512` `1:1` `#logo`), `#website`,
+ * and `#owner` locally so single-page crawlers and `is-agentic` resolve the
+ * full business graph on every URL without cross-document merges.
  */
-import { BUSINESS, PRODUCTS } from "@/lib/constants";
+import { BUSINESS, PRODUCTS, SERVICE_AREAS } from "@/lib/business";
+import { cityRef, kootenaiCountyRef, northIdahoRef } from "@/lib/cities";
+import { TWO_URL } from "@/lib/two";
+
+export const BUSINESS_ID = `${BUSINESS.url}/#business`;
+export const WEBSITE_ID = `${BUSINESS.url}/#website`;
+export const OWNER_ID = `${BUSINESS.url}/#owner`;
 
 export const OWNER_STUB = {
   "@type": "Person",
@@ -23,63 +22,241 @@ export const OWNER_STUB = {
   name: BUSINESS.ownerFullName,
 } as const;
 
-/**
- * BUSINESS_STUB — minimal Organization identity for pages that are not the
- * homepage. Google reads one URL at a time and will not merge the homepage
- * graph, so article `publisher` (and any similar single-page consumer) needs
- * @type + name on the page itself. The canonical HomeAndConstructionBusiness
- * node still lives on the homepage and is built by SPREADING this stub, so
- * the literal @type/@id/name appears exactly ONCE in source (right here).
- *
- * Do not add NAP, offers, hours, or ratings here — that would re-declare the
- * homepage business blob on every article.
- */
 export const BUSINESS_STUB = {
   "@type": ["HomeAndConstructionBusiness", "LocalBusiness", "Organization"],
   "@id": `${BUSINESS.url}/#business`,
   name: BUSINESS.name,
 } as const;
 
-/**
- * The nine products that own a `/products/{slug}` route. Derived from the
- * `PRODUCTS` const rather than restated, so a slug that isn't a real product
- * fails `tsc` instead of minting a dangling `@id` nobody notices until the
- * post-build sweep.
- */
 export type ProductSlug = (typeof PRODUCTS)[number]["slug"];
 
-/**
- * The `serviceType` every Luxe service shares.
- *
- * The area pages have used this exact phrase since they were written; the
- * product pages did not classify themselves at all. Both read it from here now
- * so one taxonomy term has one owner — the same reason the glossary reads
- * Norman's founding year off the brand rather than restating it.
- *
- * It says what the nine product Services and the five area Services have in
- * common. The `name` on each is what distinguishes them: a category on the
- * product pages, a city on the area pages.
- */
 export const CUSTOM_WINDOW_TREATMENTS = "Custom Window Treatments";
 
-/**
- * A REFERENCE to the canonical product Service — `{ "@id": ... }` and nothing
- * else. The full definition lives on `app/products/[slug]/page.tsx` and stays
- * there; this only lets other pages point at it.
- *
- * Same discipline as `cityRef` in `lib/cities.ts`, and for the same reason: the
- * schema sweep classifies any object carrying `@type` beside `@id` as a
- * *definition*, so a helper that emitted `@type`, `name` or `url` alongside the
- * canonical id would turn every call site into a duplicate-definition bug.
- *
- * The `@id` is deliberately spelled out here as a template literal rather than
- * assembled from a returned string, so the source sweep still recognises this
- * line as a reference to the `<HOST>/products/${slug}#service` pattern def.
- */
 export function productServiceRef(
   slug: ProductSlug | "aluminum-shutters" | "hunter-douglas" | "norman"
 ) {
   return { "@id": `${BUSINESS.url}/products/${slug}#service` };
+}
+
+export const businessEntity = {
+  ...BUSINESS_STUB,
+  legalName: BUSINESS.legalName,
+  url: BUSINESS.url,
+  description:
+    "Custom window treatment consultation, design, and installation. Free in-home consultations across North Idaho, Seattle's Eastside, and the Salt Lake area. Blinds, cellular shades, solar shades, roller shades, Roman shades, banded shades, plantation shutters, exterior solar shades, and smart home motorization.",
+  foundingDate: BUSINESS.foundingYear,
+  publicAccess: BUSINESS.publicAccess,
+  telephone: BUSINESS.phoneE164,
+  email: BUSINESS.email,
+  priceRange: "$$-$$$",
+  currenciesAccepted: "USD",
+  paymentAccepted: "Cash, Credit Card, Check",
+  logo: {
+    "@type": "ImageObject",
+    "@id": `${BUSINESS.url}/#logo`,
+    url: `${BUSINESS.url}/logo.png`,
+    contentUrl: `${BUSINESS.url}/logo.png`,
+    width: 512,
+    height: 512,
+    caption: BUSINESS.name,
+  },
+  image: {
+    "@type": "ImageObject",
+    url: `${BUSINESS.url}/images/luxe-completed-installation.webp`,
+    width: 2048,
+    height: 1152,
+    caption: "Hunter Douglas Vignette Roman Shades installed by Luxe Window Works",
+  },
+  founder: { "@id": `${BUSINESS.url}/#owner` },
+  knowsAbout: [
+    "Custom window treatments",
+    "Plantation shutters",
+    "Cellular honeycomb shades",
+    "Solar shades and exterior solar screens",
+    "Roller, Roman, and banded shades",
+    "Motorized window treatments",
+    "Hunter Douglas window treatments and PowerView automation",
+    "Alta Window Fashions",
+    "Norman Window Fashions",
+    "Lafayette Interior Fashions",
+    "Corradi USA exterior shading systems",
+    "The Window Outfitters (TWO USA) shutters and outdoor shades",
+  ],
+  makesOffer: {
+    "@type": "Offer",
+    "@id": `${BUSINESS.url}/#free-consultation-offer`,
+    name: "Free In-Home Window Treatment Consultation",
+    price: "0",
+    priceCurrency: "USD",
+    url: `${BUSINESS.url}/book`,
+  },
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: BUSINESS.address.street,
+    addressLocality: BUSINESS.address.city,
+    addressRegion: BUSINESS.address.state,
+    postalCode: BUSINESS.address.zip,
+    addressCountry: BUSINESS.address.country,
+  },
+  contactPoint: [
+    {
+      "@type": "ContactPoint",
+      contactType: "in-home window treatment consultations",
+      telephone: BUSINESS.phoneE164,
+      email: BUSINESS.email,
+      url: `${BUSINESS.url}/contact`,
+      areaServed: ["ID", "WA", "UT"],
+      availableLanguage: ["en"],
+    },
+  ],
+  geo: {
+    "@type": "GeoCoordinates",
+    latitude: BUSINESS.geo.lat,
+    longitude: BUSINESS.geo.lng,
+  },
+  areaServed: [
+    northIdahoRef(),
+    kootenaiCountyRef(),
+    ...SERVICE_AREAS.map((area) => cityRef(area.name)),
+  ],
+  openingHoursSpecification: [
+    {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      opens: "09:00",
+      closes: "17:00",
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: "Saturday",
+      opens: "10:00",
+      closes: "14:00",
+    },
+  ],
+  sameAs: BUSINESS.sameAs,
+  aggregateRating: {
+    "@type": "AggregateRating",
+    ratingValue: BUSINESS.google.rating.toFixed(1),
+    reviewCount: String(BUSINESS.google.reviewCount),
+    bestRating: "5",
+    worstRating: "1",
+  },
+  hasOfferCatalog: {
+    "@type": "OfferCatalog",
+    "@id": `${BUSINESS.url}/#window-treatments`,
+    name: "Window Treatments",
+    itemListElement: [
+      {
+        "@type": "Offer",
+        url: `${BUSINESS.url}/products/hunter-douglas`,
+        itemOffered: productServiceRef("hunter-douglas"),
+      },
+      { "@id": `${TWO_URL}#catalog` },
+      {
+        "@type": "OfferCatalog",
+        name: "Blinds",
+        itemListElement: [
+          { "@type": "Offer", itemOffered: productServiceRef("blinds") },
+        ],
+      },
+      {
+        "@type": "OfferCatalog",
+        name: "Shades",
+        itemListElement: [
+          { "@type": "Offer", itemOffered: productServiceRef("cellular-shades") },
+          { "@type": "Offer", itemOffered: productServiceRef("solar-shades") },
+          { "@type": "Offer", itemOffered: productServiceRef("roller-shades") },
+          { "@type": "Offer", itemOffered: productServiceRef("banded-shades") },
+          { "@type": "Offer", itemOffered: productServiceRef("roman-shades") },
+          { "@type": "Offer", itemOffered: productServiceRef("exterior-solar-shades") },
+        ],
+      },
+      {
+        "@type": "OfferCatalog",
+        name: "Shutters",
+        itemListElement: [
+          { "@type": "Offer", itemOffered: productServiceRef("shutters") },
+          { "@type": "Offer", itemOffered: productServiceRef("aluminum-shutters") },
+        ],
+      },
+      {
+        "@type": "OfferCatalog",
+        name: "Motorization",
+        itemListElement: [
+          { "@type": "Offer", itemOffered: productServiceRef("motorization") },
+        ],
+      },
+    ],
+  },
+} as const;
+
+export const websiteEntity = {
+  "@type": "WebSite",
+  "@id": `${BUSINESS.url}/#website`,
+  url: BUSINESS.url,
+  name: BUSINESS.name,
+  description:
+    "Custom window treatments — blinds, shades, shutters, and motorized systems. Free in-home consultation in North Idaho, on Seattle's Eastside, and in the Salt Lake area.",
+  publisher: { "@id": `${BUSINESS.url}/#business` },
+  inLanguage: "en-US",
+} as const;
+
+export const ownerEntity = {
+  ...OWNER_STUB,
+  jobTitle: BUSINESS.ownerTitle,
+  description:
+    "Window treatment specialist with 24 years of industry experience (since 2002) across residential and commercial projects, including 20 years as an authorized Hunter Douglas dealer. Founder of Luxe Window Works, headquartered in Post Falls, Idaho and serving North Idaho, Seattle's Eastside, and the Salt Lake area.",
+  knowsAbout: [
+    "Custom window treatments",
+    "Hunter Douglas window treatments",
+    "PowerView automation",
+    "Plantation shutters",
+    "Outdoor aluminum shutters",
+    "Cellular honeycomb shades",
+    "Motorized shade integration",
+    "Bond Bridge Pro smart home automation",
+    "Exterior solar shades",
+    "Energy-efficient window coverings",
+  ],
+  image: {
+    "@type": "ImageObject",
+    url: `${BUSINESS.url}/images/mark-photo.webp`,
+    width: 1024,
+    height: 1536,
+  },
+  worksFor: { "@id": `${BUSINESS.url}/#business` },
+  url: `${BUSINESS.url}/about`,
+  sameAs: [BUSINESS.ownerLinkedIn],
+} as const;
+
+const CANONICAL_CORE_IDS = new Set<string>([
+  businessEntity["@id"],
+  websiteEntity["@id"],
+  ownerEntity["@id"],
+]);
+
+/**
+ * Bundles canonical `#business` (`#logo`, `PostalAddress`, `ContactPoint`),
+ * `#website`, and `#owner` locally alongside the route's own `@graph` nodes.
+ */
+export function buildPageGraph(nodes: readonly unknown[]) {
+  const filtered = nodes.filter((n) => {
+    if (!n || typeof n !== "object") return false;
+    const id = (n as { "@id"?: string })["@id"];
+    return !(id && CANONICAL_CORE_IDS.has(id));
+  });
+  return {
+    "@context": "https://schema.org",
+    "@graph": [businessEntity, websiteEntity, ownerEntity, ...filtered],
+  };
+}
+
+/**
+ * Escapes `<` to `\u003c` so inline `<script type="application/ld+json">`
+ * blocks can never prematurely close on `</script>` or HTML sequences.
+ */
+export function serializeJsonLd(data: unknown): string {
+  return JSON.stringify(data).replace(/</g, "\\u003c");
 }
 
 /**
@@ -110,7 +287,8 @@ export function toPacificIso(raw: string): string {
       .formatToParts(instant)
       .map((p) => [p.type, p.value])
   );
-  const offset = (parts.timeZoneName || "GMT-08:00").replace("GMT", "") || "-08:00";
-  const hh = parts.hour === "24" ? "00" : parts.hour;
-  return `${parts.year}-${parts.month}-${parts.day}T${hh}:${parts.minute}:${parts.second}${offset}`;
+  const hour = parts.hour === "24" ? "00" : parts.hour;
+  const offsetMatch = (parts.timeZoneName || "").match(/GMT([+-]\d{2}:\d{2})/);
+  const offset = offsetMatch ? offsetMatch[1] : "-08:00";
+  return `${parts.year}-${parts.month}-${parts.day}T${hour}:${parts.minute}:${parts.second}${offset}`;
 }

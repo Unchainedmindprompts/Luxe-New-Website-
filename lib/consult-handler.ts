@@ -20,7 +20,7 @@
  */
 
 import { BUSINESS } from "./constants";
-import { sanitizeOriginatingPath } from "./originating-path";
+import { validateHumanInquiry } from "./inquiry-validation";
 import {
   CONSULT_IDEMPOTENCY_TTL_SECONDS,
   CONSULT_INFRA_UNAVAILABLE_HTTP_STATUS,
@@ -234,9 +234,13 @@ function buildEmail(
   ];
 
   const replyToUsable = payload.email !== "" && EMAIL_SHAPE.test(payload.email);
+  const fromAddr =
+    process.env.RESEND_FROM_EMAIL?.trim() ||
+    `${BUSINESS.name} <onboarding@resend.dev>`;
+  const toAddr = process.env.RESEND_TO_EMAIL?.trim() || BUSINESS.email;
   return {
-    from: `${BUSINESS.name} <onboarding@resend.dev>`,
-    to: BUSINESS.email,
+    from: fromAddr,
+    to: toAddr,
     subject,
     text: lines.filter((line) => line !== null).join("\n"),
     ...(replyToUsable ? { replyTo: payload.email } : {}),
@@ -611,34 +615,38 @@ function failureMeta(payload: ConsultEmailPayload): FailureMeta {
 }
 
 async function processHuman(
-  values: Partial<Record<FieldName, string>>,
-  _body: Record<string, unknown>,
+  _values: Partial<Record<FieldName, string>>,
+  body: Record<string, unknown>,
   ref: string,
   at: Date,
   deps: ProcessConsultationDeps,
   logFailure: ProcessConsultationDeps["logFailure"]
 ): Promise<ConsultationResult> {
-  const name =
-    values.name ||
-    [values.firstName, values.lastName].filter(Boolean).join(" ").trim();
-  const phone = values.phone ?? "";
-  const email = values.email ?? "";
-  const address = values.address ?? "";
-  const city = values.city ?? "";
-  const message = values.message || values.needs || "";
-  const contactMethod = values.contactMethod ?? "";
-  const problem = values.problem ?? "";
-  const source = values.source || "unknown";
-  const originatingPath = sanitizeOriginatingPath(values.originatingPath);
-
-  if (!name || !phone) {
+  const validated = validateHumanInquiry(body);
+  if (!validated.ok) {
     return {
-      status: 400,
-      body: { error: "Missing required fields: name and phone." },
+      status: validated.status,
+      body: {
+        error: validated.error,
+        ...(validated.fields ? { fields: validated.fields } : {}),
+      },
     };
   }
 
-  const replyToUsable = email !== "" && EMAIL_SHAPE.test(email);
+  const {
+    name,
+    phone,
+    email,
+    address,
+    city,
+    message,
+    contactMethod,
+    problem,
+    source,
+    originatingPath,
+    replyToUsable,
+  } = validated.data;
+
   const logMeta: FailureMeta = {
     source,
     present: {
@@ -661,7 +669,7 @@ async function processHuman(
     problem ? `PROBLEM:  ${problem}` : null,
     problem ? `` : null,
     `Name:     ${name}`,
-    `Phone:    ${phone}`,
+    `Phone:    ${phone || "(not provided)"}`,
     `Email:    ${email || "(not provided)"}`,
     address ? `Address:  ${address}` : null,
     city ? `City:     ${city}` : null,
@@ -678,9 +686,14 @@ async function processHuman(
     .filter((line) => line !== null)
     .join("\n");
 
+  const fromAddr =
+    process.env.RESEND_FROM_EMAIL?.trim() ||
+    `${BUSINESS.name} <onboarding@resend.dev>`;
+  const toAddr = process.env.RESEND_TO_EMAIL?.trim() || BUSINESS.email;
+
   const mail: ConsultationEmail = {
-    from: `${BUSINESS.name} <onboarding@resend.dev>`,
-    to: BUSINESS.email,
+    from: fromAddr,
+    to: toAddr,
     subject: humanEmailSubject(name, problem),
     text,
     ...(replyToUsable ? { replyTo: email } : {}),

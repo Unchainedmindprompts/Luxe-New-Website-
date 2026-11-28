@@ -221,7 +221,7 @@ export default async function ProductPage({ params }: Props) {
       {/* Hero */}
       <section className="bg-cream pb-16 md:pb-24">
         <div className="container-luxe max-w-4xl">
-          <p className="text-gold font-medium text-sm uppercase tracking-widest mb-4">
+          <p className="text-gold-ink font-medium text-sm uppercase tracking-widest mb-4">
             {product.name}
           </p>
           <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-charcoal leading-tight text-balance">
@@ -234,7 +234,7 @@ export default async function ProductPage({ params }: Props) {
             <TrackedCta
               href="/book"
               event={CONVERSION_EVENTS.ProductCtaClick}
-              className="inline-flex items-center justify-center gap-2 bg-gold hover:bg-gold-dark text-white font-semibold px-8 py-4 rounded-full text-lg transition-all hover:shadow-lg"
+              className="inline-flex items-center justify-center gap-2 bg-gold hover:bg-gold-dark text-charcoal font-semibold px-8 py-4 rounded-full text-lg transition-all hover:shadow-lg"
             >
               {isExterior ? "Request an Exterior Shade Quote" : "Get Expert Recommendations"}
             </TrackedCta>
@@ -297,8 +297,8 @@ export default async function ProductPage({ params }: Props) {
               <svg className="w-16 h-16 text-warm-gray-400 mx-auto mb-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1} d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
               </svg>
-              <p className="text-warm-gray-500 text-sm font-medium">{product.name} — Professional photography</p>
-              <p className="text-warm-gray-400 text-xs mt-1">Real installation photos to be added</p>
+              <p className="text-warm-gray-700 text-sm font-medium">{product.name} — Professional photography</p>
+              <p className="text-warm-gray-600 text-xs mt-1">Real installation photos to be added</p>
             </div>
           </div>
         )}
@@ -423,7 +423,7 @@ export default async function ProductPage({ params }: Props) {
         <section className="py-16 md:py-20 bg-cream/50">
           <div className="container-luxe max-w-5xl">
             <div className="text-center mb-10">
-              <p className="text-gold font-medium text-sm uppercase tracking-widest mb-3">
+              <p className="text-gold-ink font-medium text-sm uppercase tracking-widest mb-3">
                 Real Work
               </p>
               <h2 className="font-serif text-2xl sm:text-3xl text-charcoal">
@@ -517,7 +517,7 @@ export default async function ProductPage({ params }: Props) {
                 This phrasing reads correctly for every entry in the set. */}
             Ready to See What {product.name} Can Do in Your Home?
           </h2>
-          <p className="mt-6 text-lg text-warm-gray-400 leading-relaxed">
+          <p className="mt-6 text-lg text-warm-gray-300 leading-relaxed">
             Start with our free concierge consultation to get personalized recommendations,
             or call us directly to schedule a free in-home visit.
           </p>
@@ -525,7 +525,7 @@ export default async function ProductPage({ params }: Props) {
             <TrackedCta
               href="/book"
               event={CONVERSION_EVENTS.ProductCtaClick}
-              className="inline-flex items-center justify-center gap-2 bg-gold hover:bg-gold-dark text-white font-semibold px-8 py-4 rounded-full text-lg transition-all hover:shadow-lg"
+              className="inline-flex items-center justify-center gap-2 bg-gold hover:bg-gold-dark text-charcoal font-semibold px-8 py-4 rounded-full text-lg transition-all hover:shadow-lg"
             >
               Start the Consultation
             </TrackedCta>

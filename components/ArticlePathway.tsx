@@ -26,7 +26,7 @@ export function ArticlePathway({
         <TrackedCta
           href={pathway.productHref}
           event={CONVERSION_EVENTS.ProductCtaClick}
-          className="inline-flex items-center justify-center bg-gold hover:bg-gold-dark text-white font-semibold px-6 py-3 rounded-full text-sm transition-colors"
+          className="inline-flex items-center justify-center bg-gold hover:bg-gold-dark text-charcoal font-semibold px-6 py-3 rounded-full text-sm transition-colors"
         >
           {pathway.productLabel}
         </TrackedCta>
@@ -39,11 +39,11 @@ export function ArticlePathway({
         </TrackedCta>
       </div>
       {pathway.areaHref && pathway.areaLabel ? (
-        <p className="mt-4 text-sm text-warm-gray-500">
+        <p className="mt-4 text-sm text-warm-gray-600">
           Also see{" "}
           <Link
             href={pathway.areaHref}
-            className="text-gold hover:underline font-medium focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 rounded-sm"
+            className="text-gold-ink underline underline-offset-4 hover:text-charcoal font-medium focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 rounded-sm"
           >
             {pathway.areaLabel}
           </Link>

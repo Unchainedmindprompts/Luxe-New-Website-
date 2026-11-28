@@ -20,11 +20,11 @@ export function RelatedDecisionArticles({
               href={`/blog/${article.slug}`}
               className="flex items-center gap-3 bg-white rounded-xl p-5 border border-warm-gray-200/60 hover:border-gold/30 hover:shadow-md transition-all group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2"
             >
-              <span className="text-charcoal font-medium group-hover:text-gold transition-colors">
+              <span className="text-charcoal font-medium group-hover:text-gold-ink transition-colors">
                 {article.title}
               </span>
               <svg
-                className="w-4 h-4 text-warm-gray-400 group-hover:text-gold group-hover:translate-x-1 transition-all ml-auto shrink-0"
+                className="w-4 h-4 text-warm-gray-600 group-hover:text-gold-ink group-hover:translate-x-1 transition-all ml-auto shrink-0"
                 fill="none"
                 viewBox="0 0 24 24"
                 stroke="currentColor"

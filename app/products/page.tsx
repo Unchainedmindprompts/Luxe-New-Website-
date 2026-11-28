@@ -154,7 +154,7 @@ export default function ProductsHubPage() {
       {/* Hero */}
       <section className="pt-20 md:pt-28 pb-12 md:pb-16 bg-warm-white">
         <div className="container-luxe max-w-3xl text-center">
-          <p className="text-gold font-medium text-sm uppercase tracking-widest mb-4">
+          <p className="text-gold-ink font-medium text-sm uppercase tracking-widest mb-4">
             Products
           </p>
           <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl text-charcoal leading-tight text-balance">
@@ -189,13 +189,13 @@ export default function ProductsHubPage() {
                   />
                 </div>
                 <div className="p-6 sm:p-8 flex flex-col flex-1">
-                  <h2 className="font-serif text-2xl text-charcoal group-hover:text-gold transition-colors mb-3">
+                  <h2 className="font-serif text-2xl text-charcoal group-hover:text-gold-ink transition-colors mb-3">
                     {product.name}
                   </h2>
                   <p className="text-warm-gray-600 leading-relaxed mb-6">
                     {product.shortDescription}
                   </p>
-                  <span className="inline-flex items-center gap-2 text-sm font-medium text-charcoal group-hover:text-gold transition-colors mt-auto">
+                  <span className="inline-flex items-center gap-2 text-sm font-medium text-charcoal group-hover:text-gold-ink transition-colors mt-auto">
                     See {product.name.toLowerCase()} details
                     <svg
                       className="w-4 h-4 group-hover:translate-x-1 transition-transform"
@@ -243,7 +243,7 @@ export default function ProductsHubPage() {
           </p>
           <p className="text-warm-gray-600 leading-relaxed text-lg">
             Still deciding?{" "}
-            <Link href="/book" className="text-gold hover:text-gold-dark font-medium">
+            <Link href="/book" className="text-gold-ink underline underline-offset-4 hover:text-charcoal font-medium">
               Book a free in-home consultation
             </Link>{" "}
             and we&apos;ll bring samples to your windows, in your light.
@@ -266,7 +266,7 @@ export default function ProductsHubPage() {
             Seattle&apos;s Eastside, and in the Salt Lake area. Each community
             we serve has its own page covering what tends to work in that
             town&apos;s homes and climate. See them all on our{" "}
-            <Link href="/areas" className="text-gold hover:text-gold-dark font-medium">
+            <Link href="/areas" className="text-gold-ink underline underline-offset-4 hover:text-charcoal font-medium">
               service areas page
             </Link>
             .
@@ -287,7 +287,7 @@ export default function ProductsHubPage() {
           <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
             <a
               href="/book"
-              className="inline-flex items-center justify-center gap-2 bg-gold hover:bg-gold-dark text-white font-semibold px-8 py-4 rounded-full text-lg transition-all hover:shadow-lg"
+              className="inline-flex items-center justify-center gap-2 bg-gold hover:bg-gold-dark text-charcoal font-semibold px-8 py-4 rounded-full text-lg transition-all hover:shadow-lg"
             >
               Book a Free Consultation
             </a>
