@@ -152,12 +152,26 @@ export default function HomePage() {
           <div aria-hidden="true" className="absolute inset-0 bg-black/35 md:bg-transparent md:bg-gradient-to-r md:from-black/60 md:via-black/20 md:to-transparent" />
           <div className="relative z-10 max-w-[1440px] mx-auto px-6 sm:px-10 pt-16 pb-40 md:pt-24 md:pb-36 lg:pt-28 lg:pb-36 min-h-[640px] md:min-h-[680px] lg:min-h-[740px] flex flex-col justify-center">
             <div className="max-w-2xl text-white [text-shadow:0_2px_8px_rgba(0,0,0,0.55)]">
-              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-white/90 mb-5">Custom Window Treatments</p>
+              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-white/95 mb-5">
+                North Idaho &middot; Seattle&rsquo;s Eastside &middot; Salt Lake &amp; Park City
+              </p>
               <h1 id="hero-title" className="font-serif text-4xl sm:text-5xl lg:text-6xl leading-[1.1] text-white text-balance">Beautiful options.<br />Personal service.<br />That’s Luxe.</h1>
-              <p className="mt-6 max-w-xl text-base sm:text-lg leading-relaxed text-white">Discover custom window treatments for your style and budget, with personal guidance from the first samples to the final installation.</p>
+              <p className="mt-6 max-w-xl text-base sm:text-lg leading-relaxed text-white">Compare flagship Hunter Douglas alongside smart value-minded collections in your own light—from a single tricky window to your whole home, with personal guidance from first samples to final installation.</p>
               <div className="mt-8 flex flex-col sm:flex-row sm:flex-wrap gap-3">
-                <TrackedCta href="/book" event={CONVERSION_EVENTS.ConsultCtaClick} className="inline-flex items-center justify-center bg-gold hover:bg-gold-dark text-charcoal rounded-full px-7 py-4 font-semibold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">Request a Free Consultation</TrackedCta>
+                <TrackedCta href="/book" event={CONVERSION_EVENTS.ConsultCtaClick} className="inline-flex items-center justify-center bg-gold hover:bg-gold-dark text-charcoal rounded-full px-7 py-4 font-semibold [text-shadow:none] transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">Get a Free Quote or Consultation</TrackedCta>
+                <TrackedCta href={BUSINESS.phoneHref} event={CONVERSION_EVENTS.PhoneClick} className="inline-flex items-center justify-center gap-2 border-2 border-white bg-black/30 hover:bg-white hover:text-charcoal text-white rounded-full px-7 py-4 font-semibold [text-shadow:none] transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">Call {BUSINESS.phone}</TrackedCta>
               </div>
+              <p className="mt-4 text-sm text-white/95">
+                Have a quick question first?{" "}
+                <TrackedCta
+                  href={`sms:${BUSINESS.phoneE164}`}
+                  event={CONVERSION_EVENTS.TextClick}
+                  className="font-semibold underline underline-offset-4 hover:text-gold transition-colors"
+                >
+                  Text us a photo of your window
+                </TrackedCta>{" "}
+                for honest feedback—no obligation.
+              </p>
             </div>
           </div>
           <div className="absolute z-10 bottom-5 left-6 right-6 sm:left-10 sm:right-auto w-fit max-w-[calc(100%-3rem)] rounded-md bg-charcoal/80 px-4 py-3 text-white">
@@ -235,28 +249,62 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Featured testimonial */}
-      <section className="py-10 md:py-14 bg-warm-white">
-        <div className="container-luxe max-w-3xl text-center">
-          <div className="flex justify-center gap-1 mb-5">
-            {[...Array(5)].map((_, i) => (
-              <StarIcon key={i} />
-            ))}
+      {/* Founder specialist proof + Featured testimonial */}
+      <section className="py-14 md:py-20 bg-warm-white">
+        <div className="container-luxe max-w-5xl">
+          <div className="grid grid-cols-1 md:grid-cols-[260px_1fr] lg:grid-cols-[300px_1fr] gap-8 lg:gap-12 items-center bg-cream rounded-3xl border border-warm-gray-200/70 p-6 sm:p-10">
+            <div className="mx-auto w-48 sm:w-56 md:w-full">
+              <Image
+                src="/images/mark-photo.webp"
+                alt="Mark Abplanalp, Owner and 24-Year Window Treatment Specialist at Luxe Window Works"
+                width={600}
+                height={700}
+                sizes="(min-width: 768px) 300px, 224px"
+                className="rounded-2xl object-cover w-full shadow-sm"
+              />
+            </div>
+            <div>
+              <div className="flex items-center gap-1 mb-3">
+                {[...Array(5)].map((_, i) => (
+                  <StarIcon key={i} />
+                ))}
+                <span className="ml-2 text-xs font-semibold uppercase tracking-widest text-gold-ink">
+                  Direct 24-Year Specialist &middot; Not a Franchise
+                </span>
+              </div>
+              <blockquote className="font-serif text-2xl sm:text-3xl text-charcoal leading-snug italic">
+                &ldquo;His design recommendation proved to be perfect.&rdquo;
+              </blockquote>
+              <p className="mt-2 text-sm text-warm-gray-600 font-medium">
+                — Brad G., Verified Google Review
+              </p>
+              <p className="mt-4 text-warm-gray-700 leading-relaxed">
+                Founded by <strong className="text-charcoal">Mark Abplanalp</strong> (in window treatments since 2002), Luxe Window Works brings real fabric, shutter, and automation samples directly to your windows across North Idaho, Seattle&apos;s Eastside, and the Salt Lake area. Whether you want flagship Hunter Douglas or high-value Alta and Norman options—for two tricky windows or an entire custom home—you get straight advice and one honest price without inflated &ldquo;40% off&rdquo; sales games.
+              </p>
+              <div className="mt-6 flex flex-wrap items-center gap-3">
+                <TrackedCta
+                  href={`sms:${BUSINESS.phoneE164}`}
+                  event={CONVERSION_EVENTS.TextClick}
+                  className="inline-flex items-center justify-center rounded-full bg-charcoal hover:bg-black text-white px-5 py-3 text-sm font-semibold transition-colors"
+                >
+                  Text a Window Photo
+                </TrackedCta>
+                <TrackedCta
+                  href={BUSINESS.phoneHref}
+                  event={CONVERSION_EVENTS.PhoneClick}
+                  className="inline-flex items-center justify-center rounded-full border border-charcoal text-charcoal hover:bg-charcoal hover:text-white px-5 py-3 text-sm font-semibold transition-colors"
+                >
+                  Call {BUSINESS.phone}
+                </TrackedCta>
+                <Link
+                  href="/about"
+                  className="inline-block px-2 py-2 text-sm font-semibold text-charcoal underline underline-offset-4 hover:text-gold-ink transition-colors"
+                >
+                  Meet Mark &amp; how we work →
+                </Link>
+              </div>
+            </div>
           </div>
-          <blockquote className="font-serif text-2xl md:text-3xl text-charcoal leading-snug italic">
-            &ldquo;His design recommendation proved to be perfect.&rdquo;
-          </blockquote>
-          <p className="mt-5 text-sm text-warm-gray-600 font-medium tracking-wide">
-            — Brad G.
-          </p>
-          <p className="mt-6 text-warm-gray-600 leading-relaxed">
-            Our experience in window treatments began in 2002. Luxe opened in North Idaho in 2025
-            and now serves Seattle&apos;s Eastside and the Salt Lake area as well,
-            bringing 24 years of hands-on knowledge to every consultation and installation.
-          </p>
-          <Link href="/about" className="inline-block mt-4 font-medium text-charcoal underline underline-offset-4">
-            Meet the experience behind Luxe
-          </Link>
         </div>
       </section>
 
@@ -527,15 +575,33 @@ export default function HomePage() {
           <p className="mt-6 text-lg text-warm-gray-300 leading-relaxed">
             Beautiful blinds and shades. Expert guidance. Options that fit your budget. It all starts with a free in-home consultation.
           </p>
-          <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+          <div className="mt-10 flex flex-col sm:flex-row flex-wrap items-center justify-center gap-4">
             <TrackedCta
               href="/book"
               event={CONVERSION_EVENTS.ConsultCtaClick}
               className="inline-flex items-center justify-center gap-2 bg-gold hover:bg-gold-dark text-charcoal font-semibold px-8 py-4 rounded-full text-lg transition-all hover:shadow-lg"
             >
-              Schedule Your Free Consultation
+              Get a Free Quote or Consultation
+            </TrackedCta>
+            <TrackedCta
+              href={BUSINESS.phoneHref}
+              event={CONVERSION_EVENTS.PhoneClick}
+              className="inline-flex items-center justify-center gap-2 border-2 border-white/70 hover:border-white hover:bg-white hover:text-charcoal text-white font-semibold px-8 py-4 rounded-full text-lg transition-all"
+            >
+              Call {BUSINESS.phone}
             </TrackedCta>
           </div>
+          <p className="mt-5 text-sm text-warm-gray-300">
+            Or{" "}
+            <TrackedCta
+              href={`sms:${BUSINESS.phoneE164}`}
+              event={CONVERSION_EVENTS.TextClick}
+              className="font-semibold text-white underline underline-offset-4 hover:text-gold transition-colors"
+            >
+              text us a photo of your window
+            </TrackedCta>{" "}
+            at {BUSINESS.phone} for quick, no-pressure feedback.
+          </p>
         </div>
       </section>
     </>

@@ -3,6 +3,7 @@
 import { usePathname } from "next/navigation";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import { MobileStickyBar } from "@/components/MobileStickyBar";
 
 /**
  * Site chrome. Header + Footer render on every public route except
@@ -28,6 +29,7 @@ export function ConditionalLayout({ children }: { children: React.ReactNode }) {
         {children}
       </main>
       {isLanding ? null : <Footer />}
+      {isLanding ? null : <MobileStickyBar />}
     </>
   );
 }

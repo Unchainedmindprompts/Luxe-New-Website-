@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { ArticlePathway as ArticlePathwayData } from "@/lib/article-pathways";
+import { BUSINESS } from "@/lib/constants";
 import { CONVERSION_EVENTS } from "@/lib/conversion-events";
 import { TrackedCta } from "./TrackedCta";
 
@@ -38,6 +39,25 @@ export function ArticlePathway({
           {pathway.bookLabel}
         </TrackedCta>
       </div>
+      <p className="mt-4 text-sm text-warm-gray-700">
+        Want a quick answer first?{" "}
+        <TrackedCta
+          href={BUSINESS.phoneHref}
+          event={CONVERSION_EVENTS.PhoneClick}
+          className="font-semibold text-charcoal underline underline-offset-4 hover:text-gold-ink"
+        >
+          Call {BUSINESS.phone}
+        </TrackedCta>{" "}
+        or{" "}
+        <TrackedCta
+          href={`sms:${BUSINESS.phoneE164}`}
+          event={CONVERSION_EVENTS.TextClick}
+          className="font-semibold text-charcoal underline underline-offset-4 hover:text-gold-ink"
+        >
+          text us a photo of your window
+        </TrackedCta>
+        .
+      </p>
       {pathway.areaHref && pathway.areaLabel ? (
         <p className="mt-4 text-sm text-warm-gray-600">
           Also see{" "}

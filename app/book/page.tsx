@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { TrackedCta } from "@/components/TrackedCta";
@@ -79,7 +80,9 @@ export default function BookPage() {
       });
       setSubmitted(true);
     } catch {
-      setErrors({ form: "Something went wrong. Please call us at 208-660-8643 or email mark@luxewindowworks.com." });
+      setErrors({
+        form: "Something went wrong. Please call us at 208-660-8643 or email mark@luxewindowworks.com.",
+      });
     } finally {
       setSubmitting(false);
     }
@@ -102,7 +105,17 @@ export default function BookPage() {
         <input
           id={id}
           type={type}
-          autoComplete={id === "firstName" ? "name" : id === "phone" ? "tel" : id === "email" ? "email" : id === "city" ? "address-level2" : undefined}
+          autoComplete={
+            id === "firstName"
+              ? "name"
+              : id === "phone"
+                ? "tel"
+                : id === "email"
+                  ? "email"
+                  : id === "city"
+                    ? "address-level2"
+                    : undefined
+          }
           required={id === "firstName"}
           aria-invalid={!!errors[id]}
           aria-describedby={errors[id] ? `${id}-error` : undefined}
@@ -114,7 +127,9 @@ export default function BookPage() {
           }`}
         />
         {errors[id] && (
-          <p id={`${id}-error`} className="text-red-700 text-xs mt-1">{errors[id]}</p>
+          <p id={`${id}-error`} className="text-red-700 text-xs mt-1">
+            {errors[id]}
+          </p>
         )}
       </div>
     );
@@ -123,60 +138,62 @@ export default function BookPage() {
   return (
     <div className="bg-warm-white min-h-screen">
       {/* Hero */}
-      <div className="bg-charcoal text-white pt-28 pb-16 px-4">
+      <div className="bg-charcoal text-white pt-28 pb-14 px-4">
         <div className="max-w-4xl mx-auto text-center">
           <p className="text-gold text-xs font-semibold uppercase tracking-widest mb-3">
-            Free &middot; No Obligation
+            Free &middot; No Obligation &middot; Single Room to Whole Home
           </p>
           <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold mb-4">
-            Book Your Free In-Home Consultation
+            Start With a Quick Call, Text, or In-Home Visit
           </h1>
           <p className="text-warm-gray-300 text-base sm:text-lg max-w-2xl mx-auto leading-relaxed">
-            We come to your home to see your windows, understand your goals,
-            and recommend the right solution. No pressure, no guesswork —
-            just honest advice from a team with 24 years of hands-on
-            experience.
+            Not ready to pick an appointment time yet? Request a quick callback,
+            text a photo of your window for honest ballpark guidance, or choose
+            a time on our calendar below. Luxury and value-minded budgets welcome.
           </p>
+          <nav
+            aria-label="Ways to get started"
+            className="mt-7 flex flex-wrap justify-center gap-3 text-sm"
+          >
+            <a
+              href="#callback"
+              className="rounded-full bg-gold hover:bg-gold-dark px-5 py-3 font-semibold text-charcoal transition-colors"
+            >
+              Request a Quick Call / Text
+            </a>
+            <TrackedCta
+              href={`sms:${BUSINESS.phoneE164}`}
+              event={CONVERSION_EVENTS.TextClick}
+              className="rounded-full border border-white/35 bg-white/5 hover:bg-white/15 px-5 py-3 font-semibold text-white transition-colors"
+            >
+              Text a Window Photo
+            </TrackedCta>
+            <TrackedCta
+              href={BUSINESS.phoneHref}
+              event={CONVERSION_EVENTS.PhoneClick}
+              className="rounded-full border border-white/35 bg-white/5 hover:bg-white/15 px-5 py-3 font-semibold text-white transition-colors"
+            >
+              Call {BUSINESS.phone}
+            </TrackedCta>
+            <a
+              href="#schedule"
+              className="rounded-full border border-white/35 hover:bg-white/15 px-5 py-3 font-semibold text-white transition-colors"
+            >
+              Pick a Calendar Time ↓
+            </a>
+          </nav>
         </div>
       </div>
 
-      <nav aria-label="Ways to get started" className="max-w-4xl mx-auto px-4 pt-8 flex flex-wrap justify-center gap-3">
-        <a href="#schedule" className="rounded-full bg-gold px-5 py-3 font-semibold text-charcoal">Book a time</a>
-        <a href="#callback" className="rounded-full border border-charcoal px-5 py-3 font-semibold">Request a callback</a>
-        <TrackedCta href={BUSINESS.phoneHref} event={CONVERSION_EVENTS.PhoneClick} className="rounded-full border border-charcoal px-5 py-3 font-semibold">Call Us</TrackedCta>
-        <TrackedCta href={`sms:${BUSINESS.phoneE164}`} event={CONVERSION_EVENTS.TextClick} className="rounded-full border border-charcoal px-5 py-3 font-semibold">Text Us</TrackedCta>
-      </nav>
-      {/* Human self-booking remains available alongside the callback form. */}
-      <div id="schedule" className="max-w-4xl mx-auto px-4 pt-12 scroll-mt-24">
-        <div className="text-center mb-6">
-          <h2 className="font-serif text-2xl sm:text-3xl text-charcoal">
-            Pick a time that works for you
-          </h2>
-          <p className="mt-2 text-warm-gray-600">
-            Select a date and time, then complete the booking details to confirm your appointment.
-          </p>
-        </div>
-        <CalendlyEmbed />
-        <CalendlyScheduleTracker />
-      </div>
-
-      {/* Divider into the fallback path */}
-      <div className="max-w-4xl mx-auto px-4 pt-14">
-        <div className="flex items-center gap-4">
-          <div className="h-px bg-warm-gray-200 flex-1" />
-          <p className="text-sm text-warm-gray-600 whitespace-nowrap">
-            Or have us call you instead
-          </p>
-          <div className="h-px bg-warm-gray-200 flex-1" />
-        </div>
-      </div>
-
-      {/* Content */}
-      <div id="callback" className="scroll-mt-24 max-w-6xl mx-auto px-4 py-14 grid grid-cols-1 lg:grid-cols-5 gap-12">
+      {/* OPTION 1 (FIRST): Fast, low-friction Callback / Ballpark Request + Specialist Proof */}
+      <div
+        id="callback"
+        className="scroll-mt-24 max-w-6xl mx-auto px-4 pt-12 pb-14 grid grid-cols-1 lg:grid-cols-5 gap-10 lg:gap-12"
+      >
         {/* Form */}
         <div className="lg:col-span-3">
           {submitted ? (
-            <div className="bg-white rounded-2xl border border-warm-gray-200 p-10 text-center shadow-sm">
+            <div className="bg-white rounded-2xl border border-warm-gray-200 p-8 sm:p-10 text-center shadow-sm">
               <div className="w-16 h-16 rounded-full bg-gold/10 flex items-center justify-center mx-auto mb-5">
                 <svg
                   className="w-8 h-8 text-gold-ink"
@@ -196,11 +213,21 @@ export default function BookPage() {
                 Request Received
               </h2>
               <p className="text-warm-gray-600 leading-relaxed mb-6">
-                Your request has been received. We&apos;ll be in touch within
-                <strong> 24 hours</strong> to discuss your project and arrange your free in-home consultation. Your appointment is confirmed once we agree on a time.
+                Your request is in. We&apos;ll reach out within{" "}
+                <strong>24 hours</strong> by your preferred method to answer
+                your questions and, if you&apos;d like, find a convenient time
+                for a free in-home visit.
               </p>
-              <p className="text-sm text-warm-gray-600 mb-8">
-                Prefer to reach out directly?{" "}
+              <div className="mb-6 flex flex-wrap justify-center gap-3">
+                <a
+                  href="#schedule"
+                  className="inline-flex items-center justify-center rounded-full bg-charcoal px-6 py-3 text-sm font-semibold text-white hover:bg-black transition-colors"
+                >
+                  Want to lock in a calendar time now? ↓
+                </a>
+              </div>
+              <p className="text-sm text-warm-gray-600 mb-6">
+                Prefer to reach out right away?{" "}
                 <TrackedCta
                   href="tel:+12086608643"
                   event={CONVERSION_EVENTS.PhoneClick}
@@ -239,25 +266,56 @@ export default function BookPage() {
           ) : (
             <form
               onSubmit={handleSubmit}
-              className="bg-white rounded-2xl border border-warm-gray-200 p-8 shadow-sm space-y-5"
+              className="bg-white rounded-2xl border border-warm-gray-200 p-6 sm:p-8 shadow-sm space-y-5"
             >
-              <h2 className="font-serif text-xl font-semibold text-charcoal">
-                Request a Call or Text
-              </h2>
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-widest text-gold-ink mb-1">
+                  Option 1 &middot; Fastest (Takes 30 Seconds)
+                </p>
+                <h2 className="font-serif text-2xl font-semibold text-charcoal">
+                  Have Us Call, Text, or Email You First
+                </h2>
+                <p className="mt-1.5 text-sm text-warm-gray-600 leading-relaxed">
+                  Ask a quick pricing question, check availability in your area,
+                  or let us help you find a time—no calendar commitment needed
+                  right now.
+                </p>
+              </div>
 
-              <p className="text-sm text-warm-gray-600">Have a question first? Leave your name and a phone number or email address, and we&apos;ll respond within 24 hours.</p>
-              {field("firstName", "Name *")}
-              {field("phone", "Phone Number", "tel", "e.g. 208-555-0100")}
-              {field("email", "Email Address", "email", "you@example.com")}
-              {field("city", "City (optional)", "text", "e.g. Post Falls")}
+              {field("firstName", "Your Name *", "text", "Your name")}
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                {field("phone", "Phone Number", "tel", "(208) 555-0100")}
+                {field("email", "Email Address", "email", "you@example.com")}
+              </div>
+              <p className="-mt-2 text-xs text-warm-gray-600">
+                Enter either a phone number or email address—whichever you prefer.
+              </p>
+              {field(
+                "city",
+                "City (optional)",
+                "text",
+                "e.g. Coeur d'Alene, Bellevue, or Salt Lake City"
+              )}
+
               <fieldset>
-                <legend className="text-sm font-medium text-charcoal mb-2">How should we respond?</legend>
+                <legend className="text-sm font-medium text-charcoal mb-2">
+                  How should we respond?
+                </legend>
                 <div className="flex flex-wrap gap-5">
                   {["Phone call", "Text message", "Email"].map((method) => (
-                    <label key={method} className="flex items-center gap-2 text-sm">
-                      <input type="radio" name="contactMethod" value={method}
+                    <label
+                      key={method}
+                      className="flex items-center gap-2 text-sm cursor-pointer"
+                    >
+                      <input
+                        type="radio"
+                        name="contactMethod"
+                        value={method}
                         checked={form.contactMethod === method}
-                        onChange={() => setForm((f) => ({ ...f, contactMethod: method }))} />
+                        onChange={() =>
+                          setForm((f) => ({ ...f, contactMethod: method }))
+                        }
+                      />
                       {method}
                     </label>
                   ))}
@@ -269,19 +327,19 @@ export default function BookPage() {
                   htmlFor="message"
                   className="block text-sm font-medium text-charcoal mb-1.5"
                 >
-                  Tell us about your project{" "}
+                  How many windows or what are you solving?{" "}
                   <span className="text-warm-gray-600 font-normal">
                     (optional)
                   </span>
                 </label>
                 <textarea
                   id="message"
-                  rows={4}
+                  rows={3}
                   value={form.message}
                   onChange={(e) =>
                     setForm((f) => ({ ...f, message: e.target.value }))
                   }
-                  placeholder="Which rooms? Any specific goals — privacy, energy efficiency, a particular style? Anything that might be tricky?"
+                  placeholder="e.g. 4 west-facing living room windows with afternoon glare, or comparing Hunter Douglas vs. mid-range options…"
                   className="w-full bg-white border border-warm-gray-200 rounded-lg px-4 py-3 text-sm text-charcoal placeholder:text-warm-gray-600 focus:outline-none focus:ring-2 focus:ring-gold/30 focus:border-gold transition-colors resize-none"
                 />
               </div>
@@ -295,11 +353,19 @@ export default function BookPage() {
                 aria-hidden="true"
                 value={hp}
                 onChange={(e) => setHp(e.target.value)}
-                style={{ position: "absolute", left: "-9999px", width: 1, height: 1, opacity: 0 }}
+                style={{
+                  position: "absolute",
+                  left: "-9999px",
+                  width: 1,
+                  height: 1,
+                  opacity: 0,
+                }}
               />
 
               {errors.form && (
-                <p role="alert" className="text-red-700 text-sm text-center">{errors.form}</p>
+                <p role="alert" className="text-red-700 text-sm text-center">
+                  {errors.form}
+                </p>
               )}
 
               <button
@@ -307,65 +373,76 @@ export default function BookPage() {
                 disabled={submitting}
                 className="w-full bg-gold hover:bg-gold-dark disabled:bg-warm-gray-200 disabled:text-warm-gray-600 text-charcoal font-semibold py-4 rounded-xl text-base transition-colors"
               >
-                {submitting ? "Sending…" : "Request My Free Consultation"}
+                {submitting ? "Sending…" : "Request My Quick Callback / Quote"}
               </button>
 
               <p className="text-center text-xs text-warm-gray-600">
-                We&apos;ll be in touch within 24 hours.
+                No obligation &middot; Response within 24 hours &middot; Or{" "}
+                <a
+                  href="#schedule"
+                  className="font-semibold text-charcoal underline underline-offset-2 hover:text-gold-ink"
+                >
+                  pick an appointment slot on the calendar below
+                </a>
+                .
               </p>
             </form>
           )}
         </div>
 
-        {/* Sidebar */}
+        {/* Sidebar: Direct Specialist Proof + Text-a-Photo Micro-Offer + Reviews */}
         <div className="lg:col-span-2 space-y-6">
-          <div className="bg-white rounded-2xl border border-warm-gray-200 p-7 shadow-sm">
-            <h3 className="font-serif text-lg font-semibold text-charcoal mb-5">
-              After Your Callback Request
-            </h3>
-            <div className="space-y-5">
-              {[
-                {
-                  num: "1",
-                  title: "We respond",
-                  body: "Within 24 hours, we call or text as requested to discuss your project and find a time that works.",
-                },
-                {
-                  num: "2",
-                  title: "Free in-home visit",
-                  body: "We come to your home, measure your windows, and assess the light, layout, and your goals.",
-                },
-                {
-                  num: "3",
-                  title: "Honest recommendation",
-                  body: "We walk you through exactly what we'd recommend and why — no upsell, no pressure.",
-                },
-                {
-                  num: "4",
-                  title: "Expert installation",
-                  body: "When you're ready, we handle everything. Every install is backed by our lifetime guarantee.",
-                },
-              ].map((step) => (
-                <div key={step.num} className="flex gap-4">
-                  <div className="w-7 h-7 rounded-full bg-gold/10 flex items-center justify-center flex-shrink-0 mt-0.5">
-                    <span className="text-gold-ink text-xs font-bold">
-                      {step.num}
-                    </span>
-                  </div>
-                  <div>
-                    <p className="text-sm font-semibold text-charcoal mb-0.5">
-                      {step.title}
-                    </p>
-                    <p className="text-sm text-warm-gray-600 leading-relaxed">
-                      {step.body}
-                    </p>
-                  </div>
-                </div>
-              ))}
+          {/* Founder / Direct Specialist + Text a Photo card */}
+          <div className="bg-cream rounded-2xl border border-warm-gray-200 p-6 sm:p-7">
+            <div className="flex items-center gap-4 mb-4">
+              <Image
+                src="/images/mark-photo.webp"
+                alt="Mark Abplanalp, Owner of Luxe Window Works"
+                width={72}
+                height={72}
+                className="w-16 h-16 rounded-full object-cover object-top border border-warm-gray-200 shrink-0"
+              />
+              <div>
+                <p className="font-serif text-lg font-semibold text-charcoal leading-snug">
+                  Mark Abplanalp
+                </p>
+                <p className="text-xs text-warm-gray-700 mt-0.5">
+                  Owner &middot; 24 Years Window Treatment Experience
+                </p>
+              </div>
             </div>
+            <p className="text-sm text-warm-gray-700 leading-relaxed">
+              When you call or text, you reach a 24-year specialist directly—not
+              a call center or commissioned sales script. Have a tricky window
+              or want a rough ballpark first?{" "}
+              <strong className="text-charcoal">
+                Text a quick photo of your window
+              </strong>{" "}
+              and we&apos;ll give you a straight answer.
+            </p>
+            <div className="mt-5 grid grid-cols-2 gap-2.5">
+              <TrackedCta
+                href={`sms:${BUSINESS.phoneE164}`}
+                event={CONVERSION_EVENTS.TextClick}
+                className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-charcoal hover:bg-black px-3.5 py-3 text-xs sm:text-sm font-semibold text-white transition-colors"
+              >
+                Text a Photo
+              </TrackedCta>
+              <TrackedCta
+                href={BUSINESS.phoneHref}
+                event={CONVERSION_EVENTS.PhoneClick}
+                className="inline-flex items-center justify-center gap-1.5 rounded-xl border border-charcoal px-3.5 py-3 text-xs sm:text-sm font-semibold text-charcoal hover:bg-charcoal hover:text-white transition-colors"
+              >
+                Call {BUSINESS.phone}
+              </TrackedCta>
+            </div>
+            <p className="mt-3 text-xs text-warm-gray-600">
+              Direct line for North Idaho, Seattle&apos;s Eastside &amp; Utah
+              appointments.
+            </p>
           </div>
 
-          <div className="bg-charcoal rounded-2xl p-7 text-white">
+          <div className="bg-charcoal rounded-2xl p-6 sm:p-7 text-white">
             <div className="flex items-center gap-1 mb-1">
               {[...Array(5)].map((_, i) => (
                 <svg
@@ -385,58 +462,46 @@ export default function BookPage() {
             <p className="text-warm-gray-300 text-sm italic leading-relaxed mt-3 mb-4">
               &ldquo;{REVIEWS[0].text}&rdquo; — {REVIEWS[0].author}
             </p>
-            <div className="border-t border-white/10 pt-4 space-y-2 text-sm">
-              <div className="flex items-center gap-2 text-warm-gray-300">
-                <svg
-                  className="w-4 h-4 text-gold flex-shrink-0"
-                  fill="none"
-                  viewBox="0 0 24 24"
-                  stroke="currentColor"
-                >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth={2}
-                    d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"
-                  />
-                </svg>
-                <TrackedCta
-                  href="tel:+12086608643"
-                  event={CONVERSION_EVENTS.PhoneClick}
-                  className="hover:text-white transition-colors"
-                >
-                  208-660-8643
-                </TrackedCta>
-              </div>
-              <div className="flex items-center gap-2 text-warm-gray-300">
-                <svg
-                  className="w-4 h-4 text-gold flex-shrink-0"
-                  fill="none"
-                  viewBox="0 0 24 24"
-                  stroke="currentColor"
-                >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth={2}
-                    d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
-                  />
-                </svg>
-                <a
-                  href="mailto:mark@luxewindowworks.com"
-                  className="hover:text-white transition-colors"
-                >
-                  mark@luxewindowworks.com
-                </a>
-              </div>
+            <div className="border-t border-white/10 pt-4 space-y-2 text-xs text-warm-gray-300 leading-relaxed">
+              <p>
+                &bull; Compare flagship <strong className="text-white">Hunter Douglas</strong> alongside high-value <strong className="text-white">Alta</strong> &amp; <strong className="text-white">Norman</strong> options
+              </p>
+              <p>
+                &bull; Transparent written pricing—never inflated &ldquo;40% off&rdquo; list games
+              </p>
             </div>
           </div>
+        </div>
+      </div>
 
-          <p className="text-xs text-warm-gray-600 text-center px-2">
-            Serving North Idaho, Seattle&apos;s Eastside &amp; the Salt Lake
-            area
+      {/* Divider into Option 2 (Self-Booking Calendar) */}
+      <div className="max-w-4xl mx-auto px-4 pt-2">
+        <div className="flex items-center gap-4">
+          <div className="h-px bg-warm-gray-200 flex-1" />
+          <p className="text-sm text-warm-gray-600 font-medium whitespace-nowrap">
+            Or pick an appointment time directly
+          </p>
+          <div className="h-px bg-warm-gray-200 flex-1" />
+        </div>
+      </div>
+
+      {/* OPTION 2: Human self-booking calendar */}
+      <div id="schedule" className="max-w-4xl mx-auto px-4 pt-10 pb-20 scroll-mt-24">
+        <div className="text-center mb-6">
+          <p className="text-xs font-semibold uppercase tracking-widest text-gold-ink mb-2">
+            Option 2 &middot; Direct Calendar Booking
+          </p>
+          <h2 className="font-serif text-2xl sm:text-3xl text-charcoal">
+            Ready to Schedule Your Free In-Home Visit?
+          </h2>
+          <p className="mt-2 max-w-2xl mx-auto text-warm-gray-600 text-sm sm:text-base leading-relaxed">
+            Most visits take 45–60 minutes (our calendar holds up to 2 hours so
+            multi-room projects never feel rushed). Select a date and time below
+            to confirm your appointment.
           </p>
         </div>
+        <CalendlyEmbed />
+        <CalendlyScheduleTracker />
       </div>
     </div>
   );

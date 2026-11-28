@@ -111,15 +111,15 @@ export default function ContactPage() {
                     </svg>
                   </div>
                   <div>
-                    <p className="font-medium text-charcoal">Phone</p>
+                    <p className="font-medium text-charcoal">Phone or Text (Direct Specialist Line)</p>
                     <TrackedCta
                       href={BUSINESS.phoneHref}
                       event={CONVERSION_EVENTS.PhoneClick}
-                      className="text-warm-gray-600 hover:text-gold-ink transition-colors text-lg"
+                      className="text-warm-gray-600 hover:text-gold-ink transition-colors text-lg font-medium"
                     >
                       {BUSINESS.phone}
                     </TrackedCta>
-                    <TrackedCta href={`sms:${BUSINESS.phoneE164}`} event={CONVERSION_EVENTS.TextClick} className="block mt-2 underline underline-offset-4 text-charcoal py-2">Text Us</TrackedCta>
+                    <TrackedCta href={`sms:${BUSINESS.phoneE164}`} event={CONVERSION_EVENTS.TextClick} className="block mt-1.5 text-sm font-semibold underline underline-offset-4 text-charcoal hover:text-gold-ink py-1">Text a Question or Window Photo →</TrackedCta>
                   </div>
                 </div>
 

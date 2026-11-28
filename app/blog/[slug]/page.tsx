@@ -923,20 +923,27 @@ export default async function BlogPostPage({ params }: Props) {
               Our team offers free in-home consultations throughout the areas we serve.
               Get personalized advice for your specific situation.
             </p>
-            <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
+            <div className="flex flex-col sm:flex-row flex-wrap items-center justify-center gap-4">
               <TrackedCta
                 href="/book"
                 event={CONVERSION_EVENTS.ConsultCtaClick}
                 className="inline-flex items-center gap-2 bg-gold hover:bg-gold-dark text-charcoal font-semibold px-6 py-3 rounded-full transition-all"
               >
-                Start a Consultation
+                Request a Free Quote
               </TrackedCta>
               <TrackedCta
                 href={BUSINESS.phoneHref}
                 event={CONVERSION_EVENTS.PhoneClick}
-                className="text-charcoal font-semibold hover:text-gold-ink transition-colors"
+                className="inline-flex items-center gap-2 border-2 border-charcoal text-charcoal hover:bg-charcoal hover:text-white font-semibold px-6 py-3 rounded-full transition-colors"
               >
                 Call {BUSINESS.phone}
+              </TrackedCta>
+              <TrackedCta
+                href={`sms:${BUSINESS.phoneE164}`}
+                event={CONVERSION_EVENTS.TextClick}
+                className="text-charcoal font-semibold underline underline-offset-4 hover:text-gold-ink transition-colors"
+              >
+                Or Text a Window Photo
               </TrackedCta>
             </div>
           </div>

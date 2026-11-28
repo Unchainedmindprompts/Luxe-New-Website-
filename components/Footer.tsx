@@ -6,7 +6,7 @@ import { BUSINESS, SERVICE_AREAS, PRODUCTS } from "@/lib/constants";
 
 export default function Footer() {
   return (
-    <footer className="bg-charcoal text-warm-gray-300">
+    <footer className="bg-charcoal text-warm-gray-300 pb-20 lg:pb-0">
       <div className="container-luxe py-16 md:py-20">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-8">
           {/* Brand */}
