@@ -41,11 +41,11 @@ const siblings = [
 ];
 
 export const metadata: Metadata = {
-  title: "Hunter Douglas Dealer in Rathdrum | Luxe Window Works",
+  title: "Hunter Douglas Dealer in Rathdrum, ID | PowerView Shades & Shutters",
   description,
   alternates: { canonical: PAGE },
-  openGraph: { title: "Hunter Douglas Dealer in Rathdrum | Luxe Window Works", description, url: PAGE, images: [{ url: `${BUSINESS.url}${HERO}`, width: 2048, height: 1152, alt: "Hunter Douglas Vignette Roman Shades installed by Luxe Window Works" }] },
-  twitter: { card: "summary_large_image", title: "Hunter Douglas Dealer in Rathdrum | Luxe Window Works", description, images: [`${BUSINESS.url}${HERO}`] },
+  openGraph: { title: "Hunter Douglas Dealer in Rathdrum, ID | PowerView Shades & Shutters", description, url: PAGE, images: [{ url: `${BUSINESS.url}${HERO}`, width: 2048, height: 1152, alt: "Hunter Douglas Vignette Roman Shades installed by Luxe Window Works" }] },
+  twitter: { card: "summary_large_image", title: "Hunter Douglas Dealer in Rathdrum, ID | PowerView Shades & Shutters", description, images: [`${BUSINESS.url}${HERO}`] },
 };
 
 function BookButton({ children = "Book Your Free Consultation" }: { children?: React.ReactNode }) {
@@ -72,8 +72,9 @@ export default function HunterDouglasRathdrumPage() {
             <h1 className="font-serif text-4xl leading-[1.1] text-white text-balance sm:text-5xl lg:text-6xl">Hunter Douglas Window Treatments in Rathdrum</h1>
             <p className="mt-6 max-w-xl text-base leading-relaxed text-white sm:text-lg">Compare Hunter Douglas blinds, shades, and shutters in your own Rathdrum home, from new subdivisions to established neighborhoods and rural properties on the prairie. Luxe Window Works brings samples to you and handles the details from product selection through professional installation.</p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
-              <TrackedCta href="/book" event="ConsultCtaClick" className="inline-flex items-center justify-center rounded-full bg-gold px-7 py-4 font-semibold text-charcoal hover:bg-gold-dark">Request a Free Consultation</TrackedCta>
-              <a href="#installations" className="px-2 py-4 font-semibold text-white underline underline-offset-4">See our installations ↓</a>
+              <TrackedCta href="/book" event="ConsultCtaClick" className="inline-flex items-center justify-center rounded-full bg-gold px-7 py-4 font-semibold text-charcoal [text-shadow:none] hover:bg-gold-dark">Request a Free Consultation</TrackedCta>
+              <TrackedCta href={BUSINESS.phoneHref} event="PhoneClick" className="inline-flex items-center justify-center rounded-full border-2 border-white bg-black/30 px-6 py-3.5 font-semibold text-white [text-shadow:none] hover:bg-white hover:text-charcoal transition-colors">Call {BUSINESS.phone}</TrackedCta>
+              <TrackedCta href={`sms:${BUSINESS.phoneE164}`} event="TextClick" className="px-2 py-2 font-semibold text-white underline underline-offset-4 hover:text-gold">Text a Window Photo</TrackedCta>
             </div>
             <p className="mt-6 text-sm text-white/85">24 years of experience · Lifetime installation guarantee</p>
           </div>

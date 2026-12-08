@@ -122,7 +122,7 @@ export const areaPages: Record<string, AreaPageData> = {
     productIntro:
       "Lake views and big south-facing glass make solar shades and motorized shades the two we install most often in Coeur d'Alene. Plantation shutters are common in the older homes near downtown, and cellular shades handle the bedrooms in almost every project.",
     localCTA: "Ready to find the right window treatments for your Coeur d'Alene home? We offer free in-home consultations throughout the Coeur d'Alene area — from lakefront properties to downtown neighborhoods.",
-    metaTitle: "Custom Window Treatments in Coeur d'Alene | Free In-Home Consultation",
+    metaTitle: "Custom Window Treatments, Motorized Shades & Shutters in Coeur d'Alene, ID | Luxe Window Works",
     metaDescription: "Custom blinds, shades, shutters, and motorized treatments for Coeur d'Alene homes — lakefront, historic, and new construction. Free in-home consultation with Luxe Window Works.",
   },
   "post-falls": {
@@ -183,7 +183,7 @@ export const areaPages: Record<string, AreaPageData> = {
     productIntro:
       "Post Falls homes usually start with cellular shades, because the temperature swings here are sharper without the lake to moderate them. Motorized shades follow close behind — new construction favors tall windows and wide spans that are awkward to reach. Plantation shutters and roman shades round out most whole-home projects.",
     localCTA: "We know these Post Falls neighborhoods well. Schedule a free in-home consultation — we can usually reach Post Falls homes quickly.",
-    metaTitle: "Custom Window Treatments in Post Falls | Free In-Home Consultation",
+    metaTitle: "Custom Window Treatments, Motorized Blinds & Shutters in Post Falls, ID | Luxe Window Works",
     metaDescription: "Luxe Window Works brings samples to your Post Falls home, measures every window, and installs custom blinds, shades, and shutters. Free in-home consultation.",
   },
   "hayden": {
@@ -241,7 +241,7 @@ export const areaPages: Record<string, AreaPageData> = {
     productIntro:
       "Hayden splits two ways. Lake properties need solar shades for glare and heat off the water, while the family homes along Government Way are mostly cellular shades and wood blinds. Plantation shutters show up in the newer builds on the north end.",
     localCTA: "Whether you're on Hayden Lake or in one of the family neighborhoods, we provide free in-home consultations throughout the Hayden area. Let's find the right solution for your space.",
-    metaTitle: "Hayden Window Treatments | Luxe Window Works",
+    metaTitle: "Custom Window Treatments, Shades & Shutters in Hayden, ID | Luxe Window Works",
     metaDescription: "Custom window treatments for Hayden, ID homes — including Hayden Lake properties. Free in-home consultation. 24 years consulting, designing, and installing window treatments.",
   },
   "rathdrum": {
@@ -298,7 +298,7 @@ export const areaPages: Record<string, AreaPageData> = {
     productIntro:
       "Rathdrum's new subdivisions mean a lot of bare windows at once, so cellular shades and roller shades cover a whole house without the budget getting away from you. Motorized shades are worth it on anything above a stairwell or out of easy reach.",
     localCTA: "Rathdrum is growing fast, and we're growing with it. Whether you're in a brand-new subdivision or one of the established neighborhoods, we offer free in-home consultations throughout the Rathdrum area.",
-    metaTitle: "Rathdrum Window Treatments | Luxe Window Works",
+    metaTitle: "Custom Window Treatments, Blinds & Shades in Rathdrum, ID | Luxe Window Works",
     metaDescription: "Custom window treatments for Rathdrum, ID homes — new construction and growing neighborhoods. Free in-home consultation. 24 years consulting, designing, and installing window treatments.",
   },
   "sandpoint": {
@@ -355,7 +355,7 @@ export const areaPages: Record<string, AreaPageData> = {
     productIntro:
       "Sandpoint homes lean toward big glass and long views, so solar shades and motorized shades lead here — you want the view preserved and the glare gone. Plantation shutters suit the architecture on the older streets above the lake, and cellular shades earn their keep through a Sandpoint winter.",
     localCTA: "We serve the greater Sandpoint area including lakefront properties, downtown homes, and the Schweitzer corridor. Schedule a free in-home consultation — the drive to Sandpoint is one of our favorites.",
-    metaTitle: "Sandpoint Window Treatments | Luxe Window Works",
+    metaTitle: "Custom Window Treatments, Solar Shades & Shutters in Sandpoint, ID | Luxe Window Works",
     metaDescription: "Luxury window treatments for Sandpoint, ID — Lake Pend Oreille waterfront and mountain homes. Free consultation. 24 years consulting, designing, and installing window treatments.",
   },
   // Seattle Eastside entries (added October 2026). Hunter Douglas only, served
@@ -589,7 +589,7 @@ export const areaPages: Record<string, AreaPageData> = {
     name: "Salt Lake City",
     state: "Utah",
     hdPage: "/hunter-douglas-salt-lake-city",
-    headline: "Hunter Douglas and Alta Window Treatments for Salt Lake City Homes",
+    headline: "Custom Shades, Blinds & Motorized Window Treatments for Salt Lake City, UT Homes",
     subheadline: "Historic Avenues homes, Sugar House bungalows, and East Bench glass. We bring both collections to your home by appointment.",
     description: "Luxe Window Works serves Salt Lake City by appointment with Hunter Douglas and Alta Window Fashions window treatments. We come to your home with samples, help you compare collections and controls in your own light, and coordinate measuring and installation through Hunter Douglas Installation Services, the manufacturer's own certified installation service.",
     neighborhoods: ["The Avenues", "Capitol Hill", "Sugar House", "Federal Heights", "Yalecrest", "East Bench", "Liberty Wells", "Rose Park", "Marmalade"],
@@ -611,13 +611,21 @@ export const areaPages: Record<string, AreaPageData> = {
     ],
     relatedPosts: [
       {
+        title: "Sheer, Roman & Motorized Shades for Salt Lake's East Bench, Holladay, Draper & South Jordan",
+        slug: "sheer-roman-and-motorized-shades-for-salt-lake-east-bench-holladay-and-south-jordan",
+      },
+      {
+        title: "Alta vs. Hunter Douglas: Which Belongs in Your Home?",
+        slug: "alta-vs-hunter-douglas",
+      },
+      {
         title: "How Much Do Hunter Douglas Window Treatments Cost?",
         slug: "how-much-do-hunter-douglas-window-treatments-cost",
       },
     ],
     productIntro: "In Salt Lake City, Luxe works with Hunter Douglas and Alta Window Fashions. Duette cellular shades lead for insulation through inversion winters, Silhouette sheers and Designer Solar Shades manage the west-facing view glass, and Alta cellular and roller shades deliver the same clean look at a friendlier price point.",
     localCTA: "Ready to compare Hunter Douglas and Alta in your Salt Lake City home? Book an in-home consultation and we will bring both collections to you.",
-    metaTitle: "Salt Lake City Hunter Douglas & Alta Window Treatments | Luxe Window Works",
+    metaTitle: "Custom Window Treatments, Sheer, Roman & Motorized Shades in Salt Lake City, UT | Luxe Window Works",
     metaDescription: "Hunter Douglas and Alta Window Fashions shades, blinds, and motorization for Salt Lake City, UT homes. In-home consultations by appointment; measuring and installation through Hunter Douglas Installation Services.",
   },
   millcreek: {
@@ -625,7 +633,7 @@ export const areaPages: Record<string, AreaPageData> = {
     name: "Millcreek",
     state: "Utah",
     hdPage: "/hunter-douglas-millcreek",
-    headline: "Hunter Douglas and Alta Window Treatments for Millcreek Homes",
+    headline: "Custom Roman, Sheer & Roller Window Shades for Millcreek, UT Homes",
     subheadline: "Canyon-rim views, mature trees, and mid-century homes along the east bench. Samples in your home, by appointment.",
     description: "Luxe Window Works serves Millcreek by appointment with Hunter Douglas and Alta Window Fashions window treatments. We come to your home with samples, help you compare collections and controls in your own light, and coordinate measuring and installation through Hunter Douglas Installation Services, the manufacturer's own certified installation service.",
     neighborhoods: ["East Mill Creek", "Mount Olympus", "Olympus Cove", "Canyon Rim", "Millcreek Meadows", "East Bench"],
@@ -647,13 +655,21 @@ export const areaPages: Record<string, AreaPageData> = {
     ],
     relatedPosts: [
       {
+        title: "Sheer, Roman & Motorized Shades for Salt Lake's East Bench, Holladay, Draper & South Jordan",
+        slug: "sheer-roman-and-motorized-shades-for-salt-lake-east-bench-holladay-and-south-jordan",
+      },
+      {
+        title: "Alta vs. Hunter Douglas: Which Belongs in Your Home?",
+        slug: "alta-vs-hunter-douglas",
+      },
+      {
         title: "How Much Do Hunter Douglas Window Treatments Cost?",
         slug: "how-much-do-hunter-douglas-window-treatments-cost",
       },
     ],
     productIntro: "In Millcreek, Luxe works with Hunter Douglas and Alta Window Fashions. Solar shades and Silhouette sheers lead on the west-facing picture windows, Duette cellular shades handle comfort in the bedrooms, and Alta roller shades are a strong fit for the mid-century homes being renovated across the city.",
     localCTA: "Ready to compare Hunter Douglas and Alta in your Millcreek home? Book an in-home consultation and we will bring both collections to you.",
-    metaTitle: "Millcreek Hunter Douglas & Alta Window Treatments | Luxe Window Works",
+    metaTitle: "Custom Roman, Sheer & Roller Window Shades in Millcreek, UT | Luxe Window Works",
     metaDescription: "Hunter Douglas and Alta Window Fashions shades, blinds, and motorization for Millcreek, UT homes. In-home consultations by appointment; measuring and installation through Hunter Douglas Installation Services.",
   },
   holladay: {
@@ -661,7 +677,7 @@ export const areaPages: Record<string, AreaPageData> = {
     name: "Holladay",
     state: "Utah",
     hdPage: "/hunter-douglas-holladay",
-    headline: "Hunter Douglas and Alta Window Treatments for Holladay Homes",
+    headline: "Custom Sheer, Roman & Motorized Window Shades for Holladay, UT Homes",
     subheadline: "Quiet streets under Mount Olympus, from Holladay Village to Olympus Cove. Both collections in your home, by appointment.",
     description: "Luxe Window Works serves Holladay by appointment with Hunter Douglas and Alta Window Fashions window treatments. We come to your home with samples, help you compare collections and controls in your own light, and coordinate measuring and installation through Hunter Douglas Installation Services, the manufacturer's own certified installation service.",
     neighborhoods: ["Olympus Cove", "Holladay Village", "Spring Lane", "Knudsen's Corner", "Walker Lane", "Holladay Hills"],
@@ -683,13 +699,21 @@ export const areaPages: Record<string, AreaPageData> = {
     ],
     relatedPosts: [
       {
+        title: "Sheer, Roman & Motorized Shades for Salt Lake's East Bench, Holladay, Draper & South Jordan",
+        slug: "sheer-roman-and-motorized-shades-for-salt-lake-east-bench-holladay-and-south-jordan",
+      },
+      {
+        title: "Alta vs. Hunter Douglas: Which Belongs in Your Home?",
+        slug: "alta-vs-hunter-douglas",
+      },
+      {
         title: "How Much Do Hunter Douglas Window Treatments Cost?",
         slug: "how-much-do-hunter-douglas-window-treatments-cost",
       },
     ],
     productIntro: "In Holladay, Luxe works with Hunter Douglas and Alta Window Fashions. Silhouette sheers and solar shades lead for the mountain-facing glass, Duette cellular shades are the comfort pick for bedrooms, and Alta cellular and roller shades round out renovated homes at a lower price point.",
     localCTA: "Ready to compare Hunter Douglas and Alta in your Holladay home? Book an in-home consultation and we will bring both collections to you.",
-    metaTitle: "Holladay Hunter Douglas & Alta Window Treatments | Luxe Window Works",
+    metaTitle: "Custom Sheer, Roman & Motorized Window Shades in Holladay, UT | Luxe Window Works",
     metaDescription: "Hunter Douglas and Alta Window Fashions shades, blinds, and motorization for Holladay, UT homes. In-home consultations by appointment; measuring and installation through Hunter Douglas Installation Services.",
   },
   draper: {
@@ -697,7 +721,7 @@ export const areaPages: Record<string, AreaPageData> = {
     name: "Draper",
     state: "Utah",
     hdPage: "/hunter-douglas-draper",
-    headline: "Hunter Douglas and Alta Window Treatments for Draper Homes",
+    headline: "Motorized Window Shades, Custom Blinds & Solar Shades for Draper, UT Homes",
     subheadline: "Corner Canyon trails, Suncrest views, and growing neighborhoods at the south end of the valley. Samples in your home, by appointment.",
     description: "Luxe Window Works serves Draper by appointment with Hunter Douglas and Alta Window Fashions window treatments. We come to your home with samples, help you compare collections and controls in your own light, and coordinate measuring and installation through Hunter Douglas Installation Services, the manufacturer's own certified installation service.",
     neighborhoods: ["Corner Canyon", "Suncrest", "South Mountain", "Draper Park", "Crescent View", "Steeple Chase"],
@@ -719,13 +743,21 @@ export const areaPages: Record<string, AreaPageData> = {
     ],
     relatedPosts: [
       {
+        title: "Sheer, Roman & Motorized Shades for Salt Lake's East Bench, Holladay, Draper & South Jordan",
+        slug: "sheer-roman-and-motorized-shades-for-salt-lake-east-bench-holladay-and-south-jordan",
+      },
+      {
+        title: "Alta vs. Hunter Douglas: Which Belongs in Your Home?",
+        slug: "alta-vs-hunter-douglas",
+      },
+      {
         title: "How Much Do Hunter Douglas Window Treatments Cost?",
         slug: "how-much-do-hunter-douglas-window-treatments-cost",
       },
     ],
     productIntro: "In Draper, Luxe works with Hunter Douglas and Alta Window Fashions. PowerView motorized shades lead for two-story great rooms and ridge-view glass, solar shades manage the west exposure, and Alta roller and cellular shades cover whole new homes without the budget getting away from you.",
     localCTA: "Ready to compare Hunter Douglas and Alta in your Draper home? Book an in-home consultation and we will bring both collections to you.",
-    metaTitle: "Draper Hunter Douglas & Alta Window Treatments | Luxe Window Works",
+    metaTitle: "Motorized Window Shades, Custom Blinds & Solar Shades in Draper, UT | Luxe Window Works",
     metaDescription: "Hunter Douglas and Alta Window Fashions shades, blinds, and motorization for Draper, UT homes. In-home consultations by appointment; measuring and installation through Hunter Douglas Installation Services.",
   },
   "south-jordan": {
@@ -733,7 +765,7 @@ export const areaPages: Record<string, AreaPageData> = {
     name: "South Jordan",
     state: "Utah",
     hdPage: "/hunter-douglas-south-jordan",
-    headline: "Hunter Douglas and Alta Window Treatments for South Jordan Homes",
+    headline: "Custom Sheer, Cellular & Motorized Window Shades for South Jordan, UT Homes",
     subheadline: "Daybreak villages, Jordan River trails, and family homes across the southwest valley. Both collections in your home, by appointment.",
     description: "Luxe Window Works serves South Jordan by appointment with Hunter Douglas and Alta Window Fashions window treatments. We come to your home with samples, help you compare collections and controls in your own light, and coordinate measuring and installation through Hunter Douglas Installation Services, the manufacturer's own certified installation service.",
     neighborhoods: ["Daybreak", "South Jordan Parkway", "River Heights", "The District area", "Bingham Creek", "Glenmoor"],
@@ -755,13 +787,21 @@ export const areaPages: Record<string, AreaPageData> = {
     ],
     relatedPosts: [
       {
+        title: "Sheer, Roman & Motorized Shades for Salt Lake's East Bench, Holladay, Draper & South Jordan",
+        slug: "sheer-roman-and-motorized-shades-for-salt-lake-east-bench-holladay-and-south-jordan",
+      },
+      {
+        title: "Alta vs. Hunter Douglas: Which Belongs in Your Home?",
+        slug: "alta-vs-hunter-douglas",
+      },
+      {
         title: "How Much Do Hunter Douglas Window Treatments Cost?",
         slug: "how-much-do-hunter-douglas-window-treatments-cost",
       },
     ],
     productIntro: "In South Jordan, Luxe works with Hunter Douglas and Alta Window Fashions. Solar shades lead on the west-facing rear glass, Duette cellular shades handle bedrooms and energy bills, and Alta roller and cellular shades make whole-house Daybreak projects work at a friendlier number.",
     localCTA: "Ready to compare Hunter Douglas and Alta in your South Jordan home? Book an in-home consultation and we will bring both collections to you.",
-    metaTitle: "South Jordan Hunter Douglas & Alta Window Treatments | Luxe Window Works",
+    metaTitle: "Sheer, Motorized & Custom Window Shades in South Jordan, UT | Luxe Window Works",
     metaDescription: "Hunter Douglas and Alta Window Fashions shades, blinds, and motorization for South Jordan, UT homes. In-home consultations by appointment; measuring and installation through Hunter Douglas Installation Services.",
   },
   "park-city": {
@@ -769,7 +809,7 @@ export const areaPages: Record<string, AreaPageData> = {
     name: "Park City",
     state: "Utah",
     hdPage: "/hunter-douglas-park-city",
-    headline: "Hunter Douglas and Alta Window Treatments for Park City Homes",
+    headline: "Motorized Window Treatments & Custom Shades for Park City & Deer Valley, UT Homes",
     subheadline: "Ski homes, second homes, and mountain contemporary builds from Old Town to Deer Valley. Samples in your home, by appointment.",
     description: "Luxe Window Works serves Park City by appointment with Hunter Douglas and Alta Window Fashions window treatments. We come to your home with samples, help you compare collections and controls in your own light, and coordinate measuring and installation through Hunter Douglas Installation Services, the manufacturer's own certified installation service.",
     neighborhoods: ["Old Town", "Deer Valley", "Empire Pass", "Park Meadows", "Prospector", "Thaynes Canyon", "Kimball Junction", "Promontory"],
@@ -791,13 +831,21 @@ export const areaPages: Record<string, AreaPageData> = {
     ],
     relatedPosts: [
       {
+        title: "Motorized & UV-Blocking Shades for Park City, Deer Valley & Wasatch Back Homes",
+        slug: "motorized-shades-park-city-deer-valley-wasatch-back-second-homes",
+      },
+      {
+        title: "Alta vs. Hunter Douglas: Which Belongs in Your Home?",
+        slug: "alta-vs-hunter-douglas",
+      },
+      {
         title: "How Much Do Hunter Douglas Window Treatments Cost?",
         slug: "how-much-do-hunter-douglas-window-treatments-cost",
       },
     ],
     productIntro: "In Park City, Luxe works with Hunter Douglas and Alta Window Fashions. Motorized solar shades lead for slope-facing glass and second homes, Duette cellular shades handle insulation and room darkening against early mountain sunrises, and Silhouette sheers soften the light in Old Town and Park Meadows living rooms.",
     localCTA: "Ready to compare Hunter Douglas and Alta in your Park City home? Book an in-home consultation and we will bring both collections to you.",
-    metaTitle: "Park City Hunter Douglas & Alta Window Treatments | Luxe Window Works",
+    metaTitle: "Motorized Window Treatments & Custom Shades in Park City & Deer Valley, UT | Luxe Window Works",
     metaDescription: "Hunter Douglas and Alta Window Fashions shades, blinds, and motorization for Park City, UT homes. In-home consultations by appointment; measuring and installation through Hunter Douglas Installation Services.",
   },
   "heber-city": {
@@ -805,7 +853,7 @@ export const areaPages: Record<string, AreaPageData> = {
     name: "Heber City",
     state: "Utah",
     hdPage: "/hunter-douglas-heber-city",
-    headline: "Hunter Douglas and Alta Window Treatments for Heber City Homes",
+    headline: "Cellular, Roman & Motorized Window Shades for Heber City, UT Homes",
     subheadline: "A growing valley town on the Wasatch Back, from Main Street to Red Ledges. Both collections in your home, by appointment.",
     description: "Luxe Window Works serves Heber City by appointment with Hunter Douglas and Alta Window Fashions window treatments. We come to your home with samples, help you compare collections and controls in your own light, and coordinate measuring and installation through Hunter Douglas Installation Services, the manufacturer's own certified installation service.",
     neighborhoods: ["Downtown Heber", "Red Ledges", "Center Creek", "Lake Creek", "Timber Lakes"],
@@ -827,13 +875,21 @@ export const areaPages: Record<string, AreaPageData> = {
     ],
     relatedPosts: [
       {
+        title: "Motorized & UV-Blocking Shades for Park City, Deer Valley & Wasatch Back Homes",
+        slug: "motorized-shades-park-city-deer-valley-wasatch-back-second-homes",
+      },
+      {
+        title: "Alta vs. Hunter Douglas: Which Belongs in Your Home?",
+        slug: "alta-vs-hunter-douglas",
+      },
+      {
         title: "How Much Do Hunter Douglas Window Treatments Cost?",
         slug: "how-much-do-hunter-douglas-window-treatments-cost",
       },
     ],
     productIntro: "In Heber City, Luxe works with Hunter Douglas and Alta Window Fashions. Duette cellular shades lead for winter insulation, solar shades manage the valley glare on view glass, and Alta roller and cellular shades fit the budgets of the new subdivisions filling in across the valley.",
     localCTA: "Ready to compare Hunter Douglas and Alta in your Heber City home? Book an in-home consultation and we will bring both collections to you.",
-    metaTitle: "Heber City Hunter Douglas & Alta Window Treatments | Luxe Window Works",
+    metaTitle: "Cellular, Roman & Motorized Window Shades in Heber City, UT | Luxe Window Works",
     metaDescription: "Hunter Douglas and Alta Window Fashions shades, blinds, and motorization for Heber City, UT homes. In-home consultations by appointment; measuring and installation through Hunter Douglas Installation Services.",
   },
   midway: {
@@ -841,7 +897,7 @@ export const areaPages: Record<string, AreaPageData> = {
     name: "Midway",
     state: "Utah",
     hdPage: "/hunter-douglas-midway",
-    headline: "Hunter Douglas and Alta Window Treatments for Midway Homes",
+    headline: "Custom Window Treatments, Motorized Shades & Blinds for Midway, UT Homes",
     subheadline: "Swiss-inspired streets, Soldier Hollow views, and quiet second homes in the Heber Valley. Samples in your home, by appointment.",
     description: "Luxe Window Works serves Midway by appointment with Hunter Douglas and Alta Window Fashions window treatments. We come to your home with samples, help you compare collections and controls in your own light, and coordinate measuring and installation through Hunter Douglas Installation Services, the manufacturer's own certified installation service.",
     neighborhoods: ["Main Street Midway", "Homestead area", "Soldier Hollow", "Zermatt area", "Dutch Hollow", "Midway Meadows"],
@@ -863,13 +919,21 @@ export const areaPages: Record<string, AreaPageData> = {
     ],
     relatedPosts: [
       {
+        title: "Motorized & UV-Blocking Shades for Park City, Deer Valley & Wasatch Back Homes",
+        slug: "motorized-shades-park-city-deer-valley-wasatch-back-second-homes",
+      },
+      {
+        title: "Alta vs. Hunter Douglas: Which Belongs in Your Home?",
+        slug: "alta-vs-hunter-douglas",
+      },
+      {
         title: "How Much Do Hunter Douglas Window Treatments Cost?",
         slug: "how-much-do-hunter-douglas-window-treatments-cost",
       },
     ],
     productIntro: "In Midway, Luxe works with Hunter Douglas and Alta Window Fashions. Solar shades lead for view glass and UV protection, motorized treatments suit second homes that are not occupied full time, and Duette cellular shades handle the cold valley nights.",
     localCTA: "Ready to compare Hunter Douglas and Alta in your Midway home? Book an in-home consultation and we will bring both collections to you.",
-    metaTitle: "Midway Hunter Douglas & Alta Window Treatments | Luxe Window Works",
+    metaTitle: "Custom Window Treatments, Motorized Shades & Blinds in Midway, UT | Luxe Window Works",
     metaDescription: "Hunter Douglas and Alta Window Fashions shades, blinds, and motorization for Midway, UT homes. In-home consultations by appointment; measuring and installation through Hunter Douglas Installation Services.",
   },
 };

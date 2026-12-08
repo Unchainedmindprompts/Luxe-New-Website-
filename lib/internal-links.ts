@@ -33,8 +33,12 @@ const TERMS: ReadonlyArray<readonly [string, string]> = [
   ["exterior solar shade", "exterior-solar-shades"],
   ["motorized window treatments", "motorization"],
   ["motorized window treatment", "motorization"],
+  ["blackout roman shades", "roman-shades"],
+  ["sheer roman shades", "roman-shades"],
   ["plantation shutters", "shutters"],
   ["plantation shutter", "shutters"],
+  ["aluminum shutters", "aluminum-shutters"],
+  ["norman shutters", "norman"],
   ["cellular shades", "cellular-shades"],
   ["cellular shade", "cellular-shades"],
   ["honeycomb shades", "cellular-shades"],
@@ -46,6 +50,9 @@ const TERMS: ReadonlyArray<readonly [string, string]> = [
   ["vertical blinds", "blinds"],
   ["wood blinds", "blinds"],
   ["mini blinds", "blinds"],
+  ["hunter douglas", "hunter-douglas"],
+  ["sheer shades", "hunter-douglas"],
+  ["sheer shade", "hunter-douglas"],
   ["roller shades", "roller-shades"],
   ["roller shade", "roller-shades"],
   ["roman shades", "roman-shades"],
@@ -103,21 +110,34 @@ const PROTECTED = [
  * contains both, and so do the queries.
  */
 const AREA_TERMS: ReadonlyArray<readonly [string, string]> = [
+  ["salt lake city", "salt-lake-city"],
   ["coeur d'alene", "coeur-d-alene"],
+  ["south jordan", "south-jordan"],
+  ["maple valley", "maple-valley"],
   ["post falls", "post-falls"],
-  ["rathdrum", "rathdrum"],
+  ["heber city", "heber-city"],
+  ["park city", "park-city"],
+  ["sammamish", "sammamish"],
+  ["millcreek", "millcreek"],
   ["sandpoint", "sandpoint"],
+  ["rathdrum", "rathdrum"],
+  ["holladay", "holladay"],
+  ["bellevue", "bellevue"],
+  ["kirkland", "kirkland"],
+  ["issaquah", "issaquah"],
   ["hayden", "hayden"],
+  ["draper", "draper"],
+  ["midway", "midway"],
+  ["renton", "renton"],
 ];
 
 const AREA_LOOKUP = new Map(AREA_TERMS.map(([phrase, slug]) => [phrase, slug]));
 
 /**
- * Two links is enough for cities: the articles name their town repeatedly, and
- * past the first mention the repetition reads as keyword stuffing rather than
- * as writing.
+ * Up to three distinct city links per article so multi-city regional guides
+ * pass editorial authority across their target communities without over-linking.
  */
-const AREA_MAX = 2;
+const AREA_MAX = 3;
 
 /**
  * Every way an apostrophe appears in this corpus. The CMS export writes

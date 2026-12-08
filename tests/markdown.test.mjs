@@ -41,8 +41,8 @@ const ALL_INDEXABLE_ROUTES = [
   ...blogIndex.map((p) => `/blog/${p.slug}`),
 ];
 
-test("all 123 indexable routes render 200 Markdown with YAML frontmatter and H1", () => {
-  assert.equal(ALL_INDEXABLE_ROUTES.length, 123, "expected 123 indexable routes");
+test("all 125 indexable routes render 200 Markdown with YAML frontmatter and H1", () => {
+  assert.equal(ALL_INDEXABLE_ROUTES.length, 125, "expected 125 indexable routes");
 
   for (const route of ALL_INDEXABLE_ROUTES) {
     assert.equal(isNegotiablePath(route), true, `${route} must be negotiable`);

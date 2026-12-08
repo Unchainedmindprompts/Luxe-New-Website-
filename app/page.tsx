@@ -2,9 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 export const metadata: Metadata = {
-  title: "Premium Custom Window Treatments | Luxe Window Works",
+  title:
+    "Custom Window Treatments, Shades & Shutters | Coeur d'Alene, Post Falls & Utah | Luxe Window Works",
   description:
-    "Independent in-home consultations for custom blinds, shades, shutters, and motorization. We bring samples to your home across North Idaho, on Seattle's Eastside, and in the Salt Lake area.",
+    "Free in-home consultations for custom blinds, motorized shades, plantation shutters, and Hunter Douglas & Alta window treatments across Coeur d'Alene & Post Falls (ID), Salt Lake City & Park City (UT), and Seattle's Eastside.",
   alternates: {
     canonical: "https://www.luxewindowworks.com",
   },

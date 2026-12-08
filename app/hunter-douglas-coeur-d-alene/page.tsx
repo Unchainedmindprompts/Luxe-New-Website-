@@ -39,11 +39,11 @@ const siblings = [
 ];
 
 export const metadata: Metadata = {
-  title: "Hunter Douglas Dealer in Coeur d’Alene | Luxe Window Works",
+  title: "Hunter Douglas Dealer in Coeur d'Alene, ID | PowerView Shades & Shutters",
   description,
   alternates: { canonical: PAGE },
-  openGraph: { title: "Hunter Douglas Dealer in Coeur d’Alene | Luxe Window Works", description, url: PAGE, images: [{ url: `${BUSINESS.url}${MEDIA}/light-filtering-window-wall.webp`, width: 1800, height: 1013, alt: "Hunter Douglas installation by Luxe Window Works" }] },
-  twitter: { card: "summary_large_image", title: "Hunter Douglas Dealer in Coeur d’Alene | Luxe Window Works", description, images: [`${BUSINESS.url}${MEDIA}/light-filtering-window-wall.webp`] },
+  openGraph: { title: "Hunter Douglas Dealer in Coeur d'Alene, ID | PowerView Shades & Shutters", description, url: PAGE, images: [{ url: `${BUSINESS.url}${MEDIA}/light-filtering-window-wall.webp`, width: 1800, height: 1013, alt: "Hunter Douglas installation by Luxe Window Works" }] },
+  twitter: { card: "summary_large_image", title: "Hunter Douglas Dealer in Coeur d'Alene, ID | PowerView Shades & Shutters", description, images: [`${BUSINESS.url}${MEDIA}/light-filtering-window-wall.webp`] },
 };
 
 function BookButton({ children = "Book Your Free Consultation" }: { children?: React.ReactNode }) {
@@ -65,7 +65,7 @@ export default function HunterDouglasCoeurDAlenePage() {
         <p className="text-xs uppercase tracking-[.18em] text-warm-gray-700">Your authorized Hunter Douglas dealer</p>
         <h1 className="mt-5 font-serif text-4xl leading-[1.1] text-charcoal sm:text-5xl xl:text-6xl">Hunter Douglas Window Treatments in Coeur d’Alene</h1>
         <p className="mt-6 max-w-xl text-lg leading-relaxed text-warm-gray-700">Compare Hunter Douglas blinds, shades, and shutters in your own Coeur d’Alene home. Luxe Window Works brings samples to you and handles the details from product selection through professional installation.</p>
-        <div className="mt-8 flex flex-wrap items-center gap-5"><BookButton /><a href="#installations" className="font-semibold underline underline-offset-4">See our installations ↓</a></div>
+        <div className="mt-8 flex flex-wrap items-center gap-4"><BookButton /><TrackedCta href={BUSINESS.phoneHref} event="PhoneClick" className="inline-block rounded-full border-2 border-charcoal px-6 py-3.5 font-semibold text-charcoal hover:bg-charcoal hover:text-white transition-colors">Call {BUSINESS.phone}</TrackedCta><TrackedCta href={`sms:${BUSINESS.phoneE164}`} event="TextClick" className="font-semibold text-charcoal underline underline-offset-4 hover:text-gold-ink">Text a Window Photo</TrackedCta></div>
         <p className="mt-6 text-sm text-warm-gray-700">24 years of experience · Lifetime installation guarantee</p>
       </div>
       <div className="relative min-h-[300px] sm:min-h-[420px] lg:min-h-[640px]"><Image src={`${MEDIA}/light-filtering-window-wall.webp`} alt="Hunter Douglas fabric shades along a window wall beside a stone fireplace" fill priority sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover object-center" /></div>
