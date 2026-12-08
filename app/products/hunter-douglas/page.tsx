@@ -2,9 +2,12 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { RelatedDecisionArticles } from "@/components/RelatedDecisionArticles";
+import { InlineQuickQuote } from "@/components/InlineQuickQuote";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { JsonLd } from "@/components/JsonLd";
+import { TrackedCta } from "@/components/TrackedCta";
 import { BUSINESS, SERVICE_AREAS } from "@/lib/constants";
+import { buildProductSmsHref } from "@/lib/sms";
 import { cityRef } from "@/lib/cities";
 import { HD_CATEGORIES, HD_FAQS, HD_URL, HUNTER_DOUGLAS } from "@/lib/hunter-douglas";
 import { RelatedVideos } from "@/components/RelatedVideos";
@@ -34,7 +37,8 @@ export default function HunterDouglasPage() {
         <p className="text-xs uppercase tracking-[.18em] text-warm-gray-700">Your Hunter Douglas dealer</p>
         <h1 className="font-serif text-4xl sm:text-5xl xl:text-6xl leading-[1.08] text-charcoal mt-5">Hunter Douglas.<br /><span className="text-warm-gray-700">The personal<br className="hidden xl:block" /> touch of Luxe.</span></h1>
         <p className="mt-7 text-lg text-warm-gray-700 leading-relaxed max-w-xl">The morning light. The view you love. The privacy you need at the end of the day. Let’s find the Hunter Douglas window treatments that make your home feel right.</p>
-        <div className="mt-8 flex flex-wrap gap-4"><Link href="/book" className="rounded-full bg-charcoal text-white px-7 py-4 font-semibold">Book Your Free Consultation</Link><a href="#collections" className="px-2 py-4 font-semibold text-charcoal underline underline-offset-4">Explore the collection ↓</a></div>
+        <div className="mt-8 flex flex-wrap items-center gap-4"><a href="#quick-quote" className="rounded-full bg-gold hover:bg-gold-dark text-charcoal px-7 py-4 font-semibold transition-colors">Get a Free Quote or Ballpark</a><a href="#collections" className="px-2 py-4 font-semibold text-charcoal underline underline-offset-4">Explore the collection ↓</a></div>
+        <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-charcoal"><TrackedCta href={BUSINESS.phoneHref} event="PhoneClick" className="font-semibold underline underline-offset-4 hover:text-gold-ink">Call {BUSINESS.phone}</TrackedCta><span className="text-warm-gray-600" aria-hidden="true">&middot;</span><TrackedCta href={buildProductSmsHref("Hunter Douglas window treatments")} event="TextClick" className="font-semibold underline underline-offset-4 hover:text-gold-ink">Text a Window Photo</TrackedCta></div>
       </div>
       <figure className="relative min-h-[340px] sm:min-h-[460px] lg:min-h-[640px]">
         <Image src="/images/luxe-completed-installation.webp" alt="Luxe Window Works installation of Hunter Douglas Vignette Roman Shades in a timber-beamed living room" fill priority sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover object-[65%_center]" />
@@ -86,6 +90,7 @@ export default function HunterDouglasPage() {
       <p className="mt-3"><Link href="/hunter-douglas-salt-lake-city" className="font-semibold underline underline-offset-4">Arrange a Hunter Douglas in-home consultation in Salt Lake City →</Link></p>
     </div>
     <RelatedDecisionArticles articles={[{ title: "Why We Love Hunter Douglas PowerView Motorized Shades", slug: "why-we-love-hunter-douglas-powerview-motorized-shades" }]} />
+    <InlineQuickQuote contextLabel="Hunter Douglas Window Treatments" contextKind="product" market="all" />
     <section className="container-luxe py-14 md:py-20 max-w-4xl"><h2 className="font-serif text-3xl sm:text-4xl text-charcoal mb-8">A few questions, answered.</h2>{HD_FAQS.map(f => <details key={f.question} className="border-b border-warm-gray-200 py-5"><summary className="cursor-pointer text-charcoal font-semibold text-lg pr-4">{f.question}</summary><p className="mt-4 text-warm-gray-700 leading-relaxed">{f.answer}</p></details>)}</section>
     <section className="bg-cream py-14 md:py-20 text-center"><div className="container-luxe max-w-3xl"><h2 className="font-serif text-3xl sm:text-4xl text-charcoal">Let’s find your kind of beautiful.</h2><p className="mt-6 text-lg text-warm-gray-700 leading-relaxed">See the fabrics. Compare the options. In your own home.<br />Serving North Idaho, Seattle’s Eastside, and the Salt Lake area.</p><Link href="/book" className="inline-block mt-8 rounded-full bg-charcoal text-white font-semibold px-8 py-4">Schedule a Free In-Home Consultation</Link><p className="mt-5"><a href={BUSINESS.phoneHref} className="text-charcoal underline underline-offset-4">Call {BUSINESS.phone}</a></p><p className="text-xs text-warm-gray-700 mt-10">Collection photography courtesy of Hunter Douglas. Featured Luxe installation identified separately.</p></div></section>
   </>;

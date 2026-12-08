@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { JsonLd } from "@/components/JsonLd";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import { InlineQuickQuote } from "@/components/InlineQuickQuote";
 import { BUSINESS } from "@/lib/constants";
 import { areaPages } from "@/lib/area-data";
 import { cityRef, kootenaiCountyNode, northIdahoNode } from "@/lib/cities";
@@ -225,6 +226,8 @@ export default function AreasHubPage() {
           </p>
         </div>
       </section>
+
+      <InlineQuickQuote market="all" />
 
       {/* CTA */}
       <section className="py-20 md:py-28 bg-charcoal text-white">

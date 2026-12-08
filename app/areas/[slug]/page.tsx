@@ -8,10 +8,15 @@ import CdaClientReviews from "@/components/CdaClientReviews";
 import CdaBuyingGuide from "@/components/CdaBuyingGuide";
 import PostFallsClientReviews from "@/components/PostFallsClientReviews";
 import HaydenClientReview from "@/components/HaydenClientReview";
+import NorthIdahoReviewsStrip from "@/components/NorthIdahoReviewsStrip";
+import UtahReviewsStrip from "@/components/UtahReviewsStrip";
+import EastsideReviewsStrip from "@/components/EastsideReviewsStrip";
+import { InlineQuickQuote } from "@/components/InlineQuickQuote";
 import { ConsultationExpect } from "@/components/ConsultationExpect";
 import { TrackedCta } from "@/components/TrackedCta";
 import { CONVERSION_EVENTS } from "@/lib/conversion-events";
 import { BUSINESS, PRODUCTS } from "@/lib/constants";
+import { buildCitySmsHref } from "@/lib/sms";
 import { areaPages } from "@/lib/area-data";
 import { ALTA_BRAND, NORMAN_BRAND } from "@/lib/brands";
 import { cityPlaceNode, cityRef } from "@/lib/cities";
@@ -225,22 +230,36 @@ export default async function AreaPage({ params }: Props) {
           <p className="mt-6 text-lg md:text-xl text-warm-gray-200 leading-relaxed">
             {area.subheadline}
           </p>
-          <div className="mt-8 flex flex-col sm:flex-row gap-4">
+          <div className="mt-8 flex flex-col sm:flex-row sm:flex-wrap sm:items-center gap-4">
             <TrackedCta
-              href="/book"
+              href="#quick-quote"
               event={CONVERSION_EVENTS.ConsultCtaClick}
               className="inline-flex items-center justify-center gap-2 bg-gold hover:bg-gold-dark text-charcoal font-semibold px-8 py-4 rounded-full text-lg transition-all hover:shadow-lg"
             >
-              Start Your Consultation
+              Get a Free Quote or Ballpark
             </TrackedCta>
             <TrackedCta
               href={BUSINESS.phoneHref}
               event={CONVERSION_EVENTS.PhoneClick}
               className="inline-flex items-center justify-center gap-2 border-2 border-white text-white hover:bg-white hover:text-charcoal font-semibold px-8 py-4 rounded-full text-lg transition-all"
             >
-              Call Us: {BUSINESS.phone}
+              Call {BUSINESS.phone}
+            </TrackedCta>
+            <TrackedCta
+              href={buildCitySmsHref(area.name)}
+              event={CONVERSION_EVENTS.TextClick}
+              className="inline-flex items-center justify-center px-3 py-2 font-semibold text-white underline underline-offset-4 hover:text-gold transition-colors text-base"
+            >
+              Text a Window Photo
             </TrackedCta>
           </div>
+          <p className="mt-4 text-sm text-warm-gray-200">
+            {isUtah
+              ? `Direct specialist line for ${area.name} & Utah consultations — call, text a window photo, or request a callback below.`
+              : isEastside
+                ? `Direct specialist line for ${area.name} & Eastside consultations — call, text a window photo, or request a callback below.`
+                : `Local North Idaho specialist line — call, text a window photo, or request a callback below.`}
+          </p>
         </div>
       </section>
 
@@ -259,6 +278,9 @@ export default async function AreaPage({ params }: Props) {
       {slug === "coeur-d-alene" && <><CdaBuyingGuide /><CdaClientReviews /></>}
       {slug === "post-falls" && <PostFallsClientReviews />}
       {slug === "hayden" && <HaydenClientReview />}
+      {(slug === "rathdrum" || slug === "sandpoint") && <NorthIdahoReviewsStrip />}
+      {isUtah && <UtahReviewsStrip />}
+      {isEastside && <EastsideReviewsStrip />}
 
       {/* Neighborhoods & Housing */}
       <section className="py-16 md:py-20 bg-cream/50">
@@ -436,7 +458,14 @@ export default async function AreaPage({ params }: Props) {
         </div>
       </section>
 
-      <ConsultationExpect city={area.name} showCtas={false} />
+      <ConsultationExpect city={area.name} />
+
+      <InlineQuickQuote
+        defaultCity={`${area.name}, ${isUtah ? "UT" : isEastside ? "WA" : "ID"}`}
+        contextLabel={area.name}
+        contextKind="city"
+        market={isUtah ? "utah" : isEastside ? "eastside" : "north-idaho"}
+      />
 
       {/* CTA */}
       <section className="py-20 md:py-28 bg-charcoal text-white">
@@ -444,13 +473,13 @@ export default async function AreaPage({ params }: Props) {
           <h2 className="font-serif text-3xl sm:text-4xl leading-tight">
             {area.localCTA}
           </h2>
-          <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+          <div className="mt-10 flex flex-col sm:flex-row flex-wrap items-center justify-center gap-4">
             <TrackedCta
               href="/book"
               event={CONVERSION_EVENTS.ConsultCtaClick}
               className="inline-flex items-center justify-center gap-2 bg-gold hover:bg-gold-dark text-charcoal font-semibold px-8 py-4 rounded-full text-lg transition-all hover:shadow-lg"
             >
-              Start Your Free Consultation
+              Book Your Free Consultation
             </TrackedCta>
             <TrackedCta
               href={BUSINESS.phoneHref}
@@ -458,6 +487,13 @@ export default async function AreaPage({ params }: Props) {
               className="inline-flex items-center justify-center gap-2 border-2 border-warm-gray-600 text-white hover:border-white font-semibold px-8 py-4 rounded-full text-lg transition-all"
             >
               Call {BUSINESS.phone}
+            </TrackedCta>
+            <TrackedCta
+              href={buildCitySmsHref(area.name)}
+              event={CONVERSION_EVENTS.TextClick}
+              className="px-3 py-2 font-semibold text-white underline underline-offset-4 hover:text-gold transition-colors text-base"
+            >
+              Text a Window Photo
             </TrackedCta>
           </div>
           <div className="mt-8 flex items-center justify-center gap-6 text-sm text-warm-gray-300">

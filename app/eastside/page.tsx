@@ -3,9 +3,11 @@ import Image from "next/image";
 import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import EastsideReviewsStrip from "@/components/EastsideReviewsStrip";
+import { InlineQuickQuote } from "@/components/InlineQuickQuote";
 import { JsonLd } from "@/components/JsonLd";
 import { TrackedCta } from "@/components/TrackedCta";
 import { BUSINESS } from "@/lib/constants";
+import { buildCitySmsHref } from "@/lib/sms";
 import { ALTA_BRAND } from "@/lib/brands";
 import { cityRef } from "@/lib/cities";
 import { HUNTER_DOUGLAS } from "@/lib/hunter-douglas";
@@ -69,8 +71,9 @@ export default function EastsidePage() {
             <h1 className="font-serif text-4xl leading-[1.1] text-white text-balance sm:text-5xl lg:text-6xl">Hunter Douglas Window Treatments for Seattle’s Eastside</h1>
             <p className="mt-6 max-w-xl text-base leading-relaxed text-white sm:text-lg">Compare Hunter Douglas blinds, shades, and shutters in your own Eastside home. Your consultation is with a dealer who has sold Hunter Douglas for 20 years, and measuring and installation are handled by Hunter Douglas’s own certified installation service.</p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
-              <TrackedCta href="/book" event="ConsultCtaClick" className="inline-flex items-center justify-center rounded-full bg-gold px-7 py-4 font-semibold text-charcoal hover:bg-gold-dark">Request a Free Consultation</TrackedCta>
-              <a href="#cities" className="px-2 py-4 font-semibold text-white underline underline-offset-4">Find your city ↓</a>
+              <TrackedCta href="#quick-quote" event="ConsultCtaClick" className="inline-flex items-center justify-center rounded-full bg-gold px-7 py-4 font-semibold text-charcoal [text-shadow:none] hover:bg-gold-dark">Get a Free Quote or Ballpark</TrackedCta>
+              <TrackedCta href={BUSINESS.phoneHref} event="PhoneClick" className="inline-flex items-center justify-center rounded-full border-2 border-white bg-black/30 px-6 py-3.5 font-semibold text-white [text-shadow:none] hover:bg-white hover:text-charcoal transition-colors">Call {BUSINESS.phone}</TrackedCta>
+              <TrackedCta href={buildCitySmsHref("Seattle's Eastside")} event="TextClick" className="px-2 py-2 font-semibold text-white underline underline-offset-4 hover:text-gold">Text a Window Photo</TrackedCta>
             </div>
             <p className="mt-6 text-sm text-white/85">20 years as a Hunter Douglas dealer · Measured and installed by Hunter Douglas Installation Services</p>
           </div>
@@ -101,8 +104,9 @@ export default function EastsidePage() {
     </section>
 
     <EastsideReviewsStrip />
+    <InlineQuickQuote contextLabel="Seattle’s Eastside" contextKind="city" market="eastside" />
     <section className="container-luxe max-w-4xl py-14 md:py-20"><h2 className="mb-8 font-serif text-3xl text-charcoal sm:text-4xl">Your Eastside Hunter Douglas questions, answered.</h2>{faqs.map(f => <details key={f.question} className="border-b border-warm-gray-200 py-5"><summary className="cursor-pointer pr-4 text-lg font-semibold text-charcoal">{f.question}</summary><p className="mt-4 leading-relaxed text-warm-gray-700">{f.answer}</p></details>)}</section>
 
-    <section className="bg-cream py-14 text-center md:py-20"><div className="container-luxe max-w-3xl"><h2 className="font-serif text-3xl text-charcoal sm:text-4xl">Let’s find the right light for your Eastside home.</h2><p className="mt-5 text-lg leading-relaxed text-warm-gray-700">Book your free Hunter Douglas consultation on the Eastside. We’ll bring the samples and help you take the next step.</p><div className="mt-8"><BookButton /></div><p className="mt-5"><TrackedCta href={BUSINESS.phoneHref} event="PhoneClick" className="underline underline-offset-4">Call {BUSINESS.phone}</TrackedCta></p><p className="mt-8 text-sm text-warm-gray-700"><Link href="/areas" className="underline underline-offset-4">See all the areas we serve</Link> · Start with our flagship city: <Link href="/hunter-douglas-bellevue" className="underline underline-offset-4">Hunter Douglas in Bellevue</Link></p></div></section>
+    <section className="bg-cream py-14 text-center md:py-20"><div className="container-luxe max-w-3xl"><h2 className="font-serif text-3xl text-charcoal sm:text-4xl">Let’s find the right light for your Eastside home.</h2><p className="mt-5 text-lg leading-relaxed text-warm-gray-700">Book your free Hunter Douglas consultation on the Eastside. We’ll bring the samples and help you take the next step.</p><div className="mt-8"><BookButton /></div><p className="mt-5 text-sm text-warm-gray-700">Direct appointment line for Eastside consultations: <TrackedCta href={BUSINESS.phoneHref} event="PhoneClick" className="font-semibold text-charcoal underline underline-offset-4">Call {BUSINESS.phone}</TrackedCta> or <TrackedCta href={buildCitySmsHref("Seattle's Eastside")} event="TextClick" className="font-semibold text-charcoal underline underline-offset-4">text a photo of your window</TrackedCta>.</p><p className="mt-8 text-sm text-warm-gray-700"><Link href="/areas" className="underline underline-offset-4">See all the areas we serve</Link> · Start with our flagship city: <Link href="/hunter-douglas-bellevue" className="underline underline-offset-4">Hunter Douglas in Bellevue</Link></p></div></section>
   </>;
 }

@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { JsonLd } from "@/components/JsonLd";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import { InlineQuickQuote } from "@/components/InlineQuickQuote";
 import { BUSINESS, PRODUCTS } from "@/lib/constants";
 import { HD_URL } from "@/lib/hunter-douglas";
 import { NORMAN_URL } from "@/lib/norman";
@@ -273,6 +274,8 @@ export default function ProductsHubPage() {
           </p>
         </div>
       </section>
+
+      <InlineQuickQuote market="all" />
 
       {/* CTA */}
       <section className="py-20 md:py-28 bg-charcoal text-white">

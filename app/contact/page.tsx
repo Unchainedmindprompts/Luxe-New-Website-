@@ -5,6 +5,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { TrackedCta } from "@/components/TrackedCta";
 import { CONVERSION_EVENTS } from "@/lib/conversion-events";
 import { BUSINESS } from "@/lib/constants";
+import { buildSmsHref } from "@/lib/sms";
 import ContactForm from "./ContactForm";
 
 const PAGE_URL = `${BUSINESS.url}/contact`;
@@ -119,7 +120,7 @@ export default function ContactPage() {
                     >
                       {BUSINESS.phone}
                     </TrackedCta>
-                    <TrackedCta href={`sms:${BUSINESS.phoneE164}`} event={CONVERSION_EVENTS.TextClick} className="block mt-1.5 text-sm font-semibold underline underline-offset-4 text-charcoal hover:text-gold-ink py-1">Text a Question or Window Photo →</TrackedCta>
+                    <TrackedCta href={buildSmsHref()} event={CONVERSION_EVENTS.TextClick} className="block mt-1.5 text-sm font-semibold underline underline-offset-4 text-charcoal hover:text-gold-ink py-1">Text a Question or Window Photo →</TrackedCta>
                   </div>
                 </div>
 

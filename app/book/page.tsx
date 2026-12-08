@@ -9,6 +9,7 @@ import { CONVERSION_EVENTS, trackConversionEvent } from "@/lib/conversion-events
 import { readOriginatingPath } from "@/lib/originating-path";
 import { BUSINESS, REVIEWS } from "@/lib/constants";
 import { isValidInquiryEmail, isValidInquiryPhone } from "@/lib/inquiry-validation";
+import { buildSmsHref } from "@/lib/sms";
 import { CalendlyScheduleTracker } from "./CalendlyScheduleTracker";
 import { CalendlyEmbed } from "./CalendlyEmbed";
 
@@ -162,7 +163,7 @@ export default function BookPage() {
               Request a Quick Call / Text
             </a>
             <TrackedCta
-              href={`sms:${BUSINESS.phoneE164}`}
+              href={buildSmsHref()}
               event={CONVERSION_EVENTS.TextClick}
               className="rounded-full border border-white/35 bg-white/5 hover:bg-white/15 px-5 py-3 font-semibold text-white transition-colors"
             >
@@ -422,7 +423,7 @@ export default function BookPage() {
             </p>
             <div className="mt-5 grid grid-cols-2 gap-2.5">
               <TrackedCta
-                href={`sms:${BUSINESS.phoneE164}`}
+                href={buildSmsHref()}
                 event={CONVERSION_EVENTS.TextClick}
                 className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-charcoal hover:bg-black px-3.5 py-3 text-xs sm:text-sm font-semibold text-white transition-colors"
               >

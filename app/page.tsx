@@ -15,7 +15,9 @@ import { TrackedCta } from "@/components/TrackedCta";
 import { CONVERSION_EVENTS } from "@/lib/conversion-events";
 import { BUSINESS, REVIEWS, SERVICE_AREAS } from "@/lib/constants";
 import HunterDouglasFeature from "@/components/HunterDouglasFeature";
+import { InlineQuickQuote } from "@/components/InlineQuickQuote";
 import { buildPageGraph } from "@/lib/schema";
+import { buildSmsHref } from "@/lib/sms";
 
 function StarIcon() {
   return (
@@ -159,13 +161,13 @@ export default function HomePage() {
               <h1 id="hero-title" className="font-serif text-4xl sm:text-5xl lg:text-6xl leading-[1.1] text-white text-balance">Beautiful options.<br />Personal service.<br />That’s Luxe.</h1>
               <p className="mt-6 max-w-xl text-base sm:text-lg leading-relaxed text-white">Compare flagship Hunter Douglas alongside smart value-minded collections in your own light—from a single tricky window to your whole home, with personal guidance from first samples to final installation.</p>
               <div className="mt-8 flex flex-col sm:flex-row sm:flex-wrap gap-3">
-                <TrackedCta href="/book" event={CONVERSION_EVENTS.ConsultCtaClick} className="inline-flex items-center justify-center bg-gold hover:bg-gold-dark text-charcoal rounded-full px-7 py-4 font-semibold [text-shadow:none] transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">Get a Free Quote or Consultation</TrackedCta>
+                <TrackedCta href="#quick-quote" event={CONVERSION_EVENTS.ConsultCtaClick} className="inline-flex items-center justify-center bg-gold hover:bg-gold-dark text-charcoal rounded-full px-7 py-4 font-semibold [text-shadow:none] transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">Get a Free Quote or Ballpark</TrackedCta>
                 <TrackedCta href={BUSINESS.phoneHref} event={CONVERSION_EVENTS.PhoneClick} className="inline-flex items-center justify-center gap-2 border-2 border-white bg-black/30 hover:bg-white hover:text-charcoal text-white rounded-full px-7 py-4 font-semibold [text-shadow:none] transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">Call {BUSINESS.phone}</TrackedCta>
               </div>
               <p className="mt-4 text-sm text-white/95">
                 Have a quick question first?{" "}
                 <TrackedCta
-                  href={`sms:${BUSINESS.phoneE164}`}
+                  href={buildSmsHref()}
                   event={CONVERSION_EVENTS.TextClick}
                   className="font-semibold underline underline-offset-4 hover:text-gold transition-colors"
                 >
@@ -517,7 +519,7 @@ export default function HomePage() {
           </div>
           <Link
             href="/eastside"
-            className="shrink-0 bg-charcoal hover:bg-gold text-charcoal px-6 py-3 rounded-full font-medium transition-all hover:shadow-md"
+            className="shrink-0 bg-charcoal hover:bg-black text-white px-6 py-3 rounded-full font-medium transition-all hover:shadow-md"
           >
             Explore Eastside Service →
           </Link>
@@ -537,12 +539,14 @@ export default function HomePage() {
           </div>
           <Link
             href="/utah"
-            className="shrink-0 bg-charcoal hover:bg-gold text-charcoal px-6 py-3 rounded-full font-medium transition-all hover:shadow-md"
+            className="shrink-0 bg-charcoal hover:bg-black text-white px-6 py-3 rounded-full font-medium transition-all hover:shadow-md"
           >
             Explore Utah Service →
           </Link>
         </div>
       </section>
+
+      <InlineQuickQuote market="all" />
 
       {/* FAQ */}
       <section className="py-16 md:py-20 bg-cream">
@@ -595,7 +599,7 @@ export default function HomePage() {
           <p className="mt-5 text-sm text-warm-gray-300">
             Or{" "}
             <TrackedCta
-              href={`sms:${BUSINESS.phoneE164}`}
+              href={buildSmsHref()}
               event={CONVERSION_EVENTS.TextClick}
               className="font-semibold text-white underline underline-offset-4 hover:text-gold transition-colors"
             >

@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { ArticlePathway as ArticlePathwayData } from "@/lib/article-pathways";
 import { BUSINESS } from "@/lib/constants";
 import { CONVERSION_EVENTS } from "@/lib/conversion-events";
+import { buildSmsHref } from "@/lib/sms";
 import { TrackedCta } from "./TrackedCta";
 
 export function ArticlePathway({
@@ -50,7 +51,7 @@ export function ArticlePathway({
         </TrackedCta>{" "}
         or{" "}
         <TrackedCta
-          href={`sms:${BUSINESS.phoneE164}`}
+          href={buildSmsHref()}
           event={CONVERSION_EVENTS.TextClick}
           className="font-semibold text-charcoal underline underline-offset-4 hover:text-gold-ink"
         >

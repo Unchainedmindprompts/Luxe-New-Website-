@@ -5,6 +5,7 @@ import Image from "next/image";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { JsonLd } from "@/components/JsonLd";
 import { ConsultationExpect } from "@/components/ConsultationExpect";
+import { InlineQuickQuote } from "@/components/InlineQuickQuote";
 import { RelatedDecisionArticles } from "@/components/RelatedDecisionArticles";
 import { ExteriorShadeOptions } from "@/components/ExteriorShadeOptions";
 import { ProductBuyingGuide } from "@/components/ProductBuyingGuide";
@@ -19,6 +20,7 @@ import { TrackedCta } from "@/components/TrackedCta";
 import { CONVERSION_EVENTS } from "@/lib/conversion-events";
 import { PRODUCT_DECISION_ARTICLES } from "@/lib/article-pathways";
 import { BUSINESS, SERVICE_AREAS } from "@/lib/constants";
+import { buildProductSmsHref } from "@/lib/sms";
 import { cityRef } from "@/lib/cities";
 import { CUSTOM_WINDOW_TREATMENTS } from "@/lib/schema";
 import { productPages } from "@/lib/product-data";
@@ -232,18 +234,22 @@ export default async function ProductPage({ params }: Props) {
           </p>
           <div className="mt-8 flex flex-col sm:flex-row gap-4">
             <TrackedCta
-              href="/book"
+              href="#quick-quote"
               event={CONVERSION_EVENTS.ProductCtaClick}
               className="inline-flex items-center justify-center gap-2 bg-gold hover:bg-gold-dark text-charcoal font-semibold px-8 py-4 rounded-full text-lg transition-all hover:shadow-lg"
             >
-              {isExterior ? "Request an Exterior Shade Quote" : "Get Expert Recommendations"}
+              {isExterior ? "Request an Exterior Shade Quote" : "Get a Quick Quote or Ballpark"}
             </TrackedCta>
             <Link href={isExterior ? "#exterior-options" : "#pricing-guide"} className="inline-flex items-center justify-center gap-2 bg-charcoal hover:bg-warm-gray-800 text-white font-semibold px-8 py-4 rounded-full text-lg transition-all hover:shadow-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold">
               {isExterior ? "Compare Exterior Shade Options" : PRICING_GUIDANCE_LABELS[slug] ?? "See Pricing Guidance"} <span aria-hidden="true">→</span>
             </Link>
           </div>
           <p className="mt-4 text-sm text-warm-gray-600">{isExterior ? "Exterior shades receive a project-specific quote after we review the opening, fabric, mounting, and controls. The consultation is free; your project quote includes professional measuring and installation." : slug === "shutters" ? "Shutters are quoted after we confirm your windows, frames, materials, and panel layout. Professional measuring and installation included." : "Priced for your home after we confirm your windows, fabrics, and operating choices during a free in-home consultation. Professional measuring and installation included."}</p>
-          <TrackedCta href={BUSINESS.phoneHref} event={CONVERSION_EVENTS.PhoneClick} className="inline-block mt-3 text-sm underline underline-offset-4">Questions? Call {BUSINESS.phone}</TrackedCta>
+          <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-charcoal">
+            <TrackedCta href={BUSINESS.phoneHref} event={CONVERSION_EVENTS.PhoneClick} className="font-semibold underline underline-offset-4 hover:text-gold-ink">Call {BUSINESS.phone}</TrackedCta>
+            <span className="text-warm-gray-600" aria-hidden="true">&middot;</span>
+            <TrackedCta href={buildProductSmsHref(product.name)} event={CONVERSION_EVENTS.TextClick} className="font-semibold underline underline-offset-4 hover:text-gold-ink">Text a Window Photo for Quick Feedback</TrackedCta>
+          </div>
         </div>
       </section>
 
@@ -304,7 +310,7 @@ export default async function ProductPage({ params }: Props) {
         )}
       </section>
 
-      <ProductBuyingGuide guide={product.buyingGuide} />
+      <ProductBuyingGuide guide={product.buyingGuide} productName={product.name} />
 
       {/* Beside the buying guide's Hunter Douglas mention, on the pages
           that have one. The remaining categories carry the block ahead of
@@ -475,6 +481,12 @@ export default async function ProductPage({ params }: Props) {
 
       <ConsultationExpect productName={product.name} outdoor={isExterior} />
 
+      <InlineQuickQuote
+        contextLabel={product.name}
+        contextKind="product"
+        market={isExterior ? "north-idaho" : "all"}
+      />
+
       {/* FAQ */}
       <section className="py-16 md:py-20 bg-cream/50">
         <div className="container-luxe max-w-3xl">
@@ -521,13 +533,13 @@ export default async function ProductPage({ params }: Props) {
             Start with our free concierge consultation to get personalized recommendations,
             or call us directly to schedule a free in-home visit.
           </p>
-          <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+          <div className="mt-10 flex flex-col sm:flex-row flex-wrap items-center justify-center gap-4">
             <TrackedCta
               href="/book"
               event={CONVERSION_EVENTS.ProductCtaClick}
               className="inline-flex items-center justify-center gap-2 bg-gold hover:bg-gold-dark text-charcoal font-semibold px-8 py-4 rounded-full text-lg transition-all hover:shadow-lg"
             >
-              Start the Consultation
+              Book Your Free Consultation
             </TrackedCta>
             <TrackedCta
               href={BUSINESS.phoneHref}
@@ -535,6 +547,13 @@ export default async function ProductPage({ params }: Props) {
               className="inline-flex items-center justify-center gap-2 border-2 border-warm-gray-600 text-white hover:border-white font-semibold px-8 py-4 rounded-full text-lg transition-all"
             >
               Call {BUSINESS.phone}
+            </TrackedCta>
+            <TrackedCta
+              href={buildProductSmsHref(product.name)}
+              event={CONVERSION_EVENTS.TextClick}
+              className="px-3 py-2 font-semibold text-white underline underline-offset-4 hover:text-gold transition-colors text-base"
+            >
+              Text a Window Photo
             </TrackedCta>
           </div>
         </div>

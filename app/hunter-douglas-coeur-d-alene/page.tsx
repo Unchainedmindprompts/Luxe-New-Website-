@@ -3,8 +3,11 @@ import Image from "next/image";
 import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import HdCategoryStrip from "@/components/HdCategoryStrip";
+import NorthIdahoReviewsStrip from "@/components/NorthIdahoReviewsStrip";
 import { JsonLd } from "@/components/JsonLd";
+import { InlineQuickQuote } from "@/components/InlineQuickQuote";
 import { TrackedCta } from "@/components/TrackedCta";
+import { buildCitySmsHref } from "@/lib/sms";
 import { BUSINESS } from "@/lib/constants";
 import { cityRef } from "@/lib/cities";
 import { HUNTER_DOUGLAS } from "@/lib/hunter-douglas";
@@ -65,7 +68,7 @@ export default function HunterDouglasCoeurDAlenePage() {
         <p className="text-xs uppercase tracking-[.18em] text-warm-gray-700">Your authorized Hunter Douglas dealer</p>
         <h1 className="mt-5 font-serif text-4xl leading-[1.1] text-charcoal sm:text-5xl xl:text-6xl">Hunter Douglas Window Treatments in Coeur d’Alene</h1>
         <p className="mt-6 max-w-xl text-lg leading-relaxed text-warm-gray-700">Compare Hunter Douglas blinds, shades, and shutters in your own Coeur d’Alene home. Luxe Window Works brings samples to you and handles the details from product selection through professional installation.</p>
-        <div className="mt-8 flex flex-wrap items-center gap-4"><BookButton /><TrackedCta href={BUSINESS.phoneHref} event="PhoneClick" className="inline-block rounded-full border-2 border-charcoal px-6 py-3.5 font-semibold text-charcoal hover:bg-charcoal hover:text-white transition-colors">Call {BUSINESS.phone}</TrackedCta><TrackedCta href={`sms:${BUSINESS.phoneE164}`} event="TextClick" className="font-semibold text-charcoal underline underline-offset-4 hover:text-gold-ink">Text a Window Photo</TrackedCta></div>
+        <div className="mt-8 flex flex-wrap items-center gap-4"><TrackedCta href="#quick-quote" event="ConsultCtaClick" className="inline-block rounded-full bg-gold hover:bg-gold-dark px-7 py-4 text-center font-semibold text-charcoal transition-colors">Get a Free Quote or Ballpark</TrackedCta><TrackedCta href={BUSINESS.phoneHref} event="PhoneClick" className="inline-block rounded-full border-2 border-charcoal px-6 py-3.5 font-semibold text-charcoal hover:bg-charcoal hover:text-white transition-colors">Call {BUSINESS.phone}</TrackedCta><TrackedCta href={buildCitySmsHref("Coeur d’Alene")} event="TextClick" className="font-semibold text-charcoal underline underline-offset-4 hover:text-gold-ink">Text a Window Photo</TrackedCta></div>
         <p className="mt-6 text-sm text-warm-gray-700">24 years of experience · Lifetime installation guarantee</p>
       </div>
       <div className="relative min-h-[300px] sm:min-h-[420px] lg:min-h-[640px]"><Image src={`${MEDIA}/light-filtering-window-wall.webp`} alt="Hunter Douglas fabric shades along a window wall beside a stone fireplace" fill priority sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover object-center" /></div>
@@ -91,6 +94,8 @@ export default function HunterDouglasCoeurDAlenePage() {
 
     <section className="bg-cream py-14 md:py-20"><div className="container-luxe max-w-3xl"><h2 className="font-serif text-3xl text-charcoal sm:text-4xl">Hunter Douglas pricing for your CDA home</h2><p className="mt-5 text-lg leading-relaxed text-warm-gray-700">Your window sizes, fabric, collection and controls determine the price. We’ll talk through your priorities, measure professionally and prepare a quote that includes installation.</p><p className="mt-4 leading-relaxed text-warm-gray-700">Focusing on one room first? Comparing manual and motorized options? We can help you decide where to start and where added features will make the most difference to your day.</p><div className="mt-7"><BookButton>Compare Options at Home</BookButton></div></div></section>
 
+    <NorthIdahoReviewsStrip />
+    <InlineQuickQuote defaultCity="Coeur d’Alene, ID" contextLabel="Coeur d’Alene" contextKind="city" market="north-idaho" />
     <section className="container-luxe max-w-4xl py-14 md:py-20"><h2 className="mb-8 font-serif text-3xl text-charcoal sm:text-4xl">Your Hunter Douglas questions, answered.</h2>{faqs.map(f => <details key={f.question} className="border-b border-warm-gray-200 py-5"><summary className="cursor-pointer pr-4 text-lg font-semibold text-charcoal">{f.question}</summary><p className="mt-4 leading-relaxed text-warm-gray-700">{f.answer}</p></details>)}</section>
     <section className="bg-cream py-14 text-center md:py-20"><div className="container-luxe max-w-3xl"><h2 className="font-serif text-3xl text-charcoal sm:text-4xl">Let’s find the right light for your home.</h2><p className="mt-5 text-lg leading-relaxed text-warm-gray-700">Book your free Hunter Douglas consultation in Coeur d’Alene. We’ll bring the samples and help you take the next step.</p><div className="mt-8"><BookButton /></div><p className="mt-5"><TrackedCta href={BUSINESS.phoneHref} event="PhoneClick" className="underline underline-offset-4">Call {BUSINESS.phone}</TrackedCta></p><p className="mt-8 text-sm text-warm-gray-700"><Link href="/areas/coeur-d-alene" className="underline underline-offset-4">More window treatment options in Coeur d’Alene</Link></p><p className="mt-4 text-sm text-warm-gray-700">Hunter Douglas in other North Idaho cities we serve: {siblings.map((s, i) => <span key={s.href}>{i > 0 && " · "}<Link href={s.href} className="underline underline-offset-4">{s.label}</Link></span>)}</p></div></section>
   </>;

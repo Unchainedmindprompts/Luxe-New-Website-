@@ -2,9 +2,12 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { RelatedDecisionArticles } from "@/components/RelatedDecisionArticles";
+import { InlineQuickQuote } from "@/components/InlineQuickQuote";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { JsonLd } from "@/components/JsonLd";
+import { TrackedCta } from "@/components/TrackedCta";
 import { BUSINESS, SERVICE_AREAS } from "@/lib/constants";
+import { buildProductSmsHref } from "@/lib/sms";
 import { cityRef } from "@/lib/cities";
 import { NORMAN_BRAND, NORMAN_CATEGORIES, NORMAN_FAQS, NORMAN_URL } from "@/lib/norman";
 
@@ -31,7 +34,8 @@ export default function NormanPage() {
         <p className="text-xs uppercase tracking-[.18em] text-warm-gray-700">Your Norman dealer since 2009</p>
         <h1 className="font-serif text-4xl sm:text-5xl xl:text-6xl leading-[1.08] text-charcoal mt-5">Norman.<br /><span className="text-warm-gray-700">The personal<br className="hidden xl:block" /> touch of Luxe.</span></h1>
         <p className="mt-7 text-lg text-warm-gray-700 leading-relaxed max-w-xl">Shutters built to last decades, measured to fit your exact opening, and finished with the kind of care North Idaho homes deserve. Let us find the Norman line that fits each room.</p>
-        <div className="mt-8 flex flex-wrap gap-4"><Link href="/book" className="rounded-full bg-charcoal text-white px-7 py-4 font-semibold">Book Your Free Consultation</Link><a href="#collections" className="px-2 py-4 font-semibold text-charcoal underline underline-offset-4">Explore the lines ↓</a></div>
+        <div className="mt-8 flex flex-wrap items-center gap-4"><a href="#quick-quote" className="rounded-full bg-gold hover:bg-gold-dark text-charcoal px-7 py-4 font-semibold transition-colors">Get a Free Quote or Ballpark</a><a href="#collections" className="px-2 py-4 font-semibold text-charcoal underline underline-offset-4">Explore the lines ↓</a></div>
+        <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-charcoal"><TrackedCta href={BUSINESS.phoneHref} event="PhoneClick" className="font-semibold underline underline-offset-4 hover:text-gold-ink">Call {BUSINESS.phone}</TrackedCta><span className="text-warm-gray-600" aria-hidden="true">&middot;</span><TrackedCta href={buildProductSmsHref("Norman shutters and blinds")} event="TextClick" className="font-semibold underline underline-offset-4 hover:text-gold-ink">Text a Window Photo</TrackedCta></div>
       </div>
       <figure className="relative min-h-[340px] sm:min-h-[460px] lg:min-h-[640px]">
         <Image src="/images/norman-shutters-living-room.jpeg" alt="Norman shutters installed in a bright North Idaho living room by Luxe Window Works" fill priority sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover" />
@@ -90,6 +94,7 @@ export default function NormanPage() {
       </div>
     </section>
     <RelatedDecisionArticles articles={[{ title: "Norman Shutters in North Idaho: Premium Craftsmanship from Luxe Window Works", slug: "norman-shutters-in-north-idaho-premium-craftsmanship-from-luxe-window-works" }, { title: "The Ultimate Shutter Guide for Northern Idaho Homes: Choosing the Right Frame, Material & Configuration", slug: "the-ultimate-shutter-guide-for-northern-idaho-homes-choosing-the-right-frame-material-configuration" }, { title: "Woodlore Plus Shutters in North Idaho: Why Composite Beats Wood for Coeur d'Alene Homes", slug: "woodlore-plus-shutters-north-idaho" }, { title: "Why the Norman® Shutter BiFold 180 Is the Perfect Solution for Bi-Folding Doors", slug: "norman-bifold-180-shutters-for-bi-folding-doors-in-north-idaho" }, { title: "Why Norman PerfectSheer Shades Are the Ultimate Window Treatment for Luxury Living", slug: "norman-perfectsheer-shades-for-luxury-homes-in-north-idaho" }, { title: "The Hidden Value of Plantation Shutters: Why They’re the Smartest Upgrade for Luxury Homes in Northern Idaho", slug: "the-hidden-value-of-plantation-shutters-in-northern-idaho-homes" }]} />
+    <InlineQuickQuote contextLabel="Norman Shutters & Blinds" contextKind="product" market="north-idaho" />
     <section className="container-luxe py-14 md:py-20 max-w-4xl"><h2 className="font-serif text-3xl sm:text-4xl text-charcoal mb-8">A few questions, answered.</h2>{NORMAN_FAQS.map(f => <details key={f.question} className="border-b border-warm-gray-200 py-5"><summary className="cursor-pointer text-charcoal font-semibold text-lg pr-4">{f.question}</summary><p className="mt-4 text-warm-gray-700 leading-relaxed">{f.answer}</p></details>)}</section>
     <section className="bg-cream py-14 md:py-20 text-center"><div className="container-luxe max-w-3xl"><h2 className="font-serif text-3xl sm:text-4xl text-charcoal">Let’s find the right Norman line for your home.</h2><p className="mt-6 text-lg text-warm-gray-700 leading-relaxed">See the finishes. Compare the louver sizes. In your own home.<br />Serving Coeur d’Alene, Post Falls, Hayden, Rathdrum and Sandpoint.</p><Link href="/book" className="inline-block mt-8 rounded-full bg-charcoal text-white font-semibold px-8 py-4">Schedule a Free In-Home Consultation</Link><p className="mt-5"><a href={BUSINESS.phoneHref} className="text-charcoal underline underline-offset-4">Call {BUSINESS.phone}</a></p></div></section>
   </>;

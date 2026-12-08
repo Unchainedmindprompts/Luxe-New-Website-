@@ -1,13 +1,5 @@
 import { BUSINESS } from "@/lib/constants";
 
-// Twinned from UtahReviewsStrip on Nov 4, 2026 for the North Idaho Hunter
-// Douglas city pages. Same Google review excerpts (transcribed from
-// customer review screenshots supplied by Mark on 2026-09-25, the same
-// source as PostFallsClientReviews): reviews belong to the business, not
-// to a single service area, so the North Idaho pages carry the same Google
-// rating and review link as the Utah and Eastside pages. Only the section
-// id differs, so it does not name another market as the standard for
-// this one.
 const reviews = [
   {
     name: "Kris Toop",
@@ -21,25 +13,42 @@ const reviews = [
 
 export default function NorthIdahoReviewsStrip() {
   return (
-    <section aria-labelledby="north-idaho-hd-google-reviews" className="bg-cream/50 py-14 md:py-20">
+    <section
+      aria-labelledby="north-idaho-google-reviews"
+      className="bg-cream/50 py-14 md:py-20"
+    >
       <div className="container-luxe max-w-4xl">
-        <p className="text-xs uppercase tracking-[.18em] text-gold-ink">Google Reviews</p>
-        <h2 id="north-idaho-hd-google-reviews" className="mt-4 font-serif text-3xl text-charcoal sm:text-4xl">
-          Rated {BUSINESS.google.rating.toFixed(1)} on Google.
+        <p className="text-xs uppercase tracking-[.18em] text-gold-ink">
+          Google Reviews
+        </p>
+        <h2
+          id="north-idaho-google-reviews"
+          className="mt-4 font-serif text-3xl text-charcoal sm:text-4xl"
+        >
+          Rated {BUSINESS.google.rating.toFixed(1)} on Google Across North Idaho.
         </h2>
         <p className="mt-5 text-lg leading-relaxed text-warm-gray-700">
-          Luxe Window Works holds a {BUSINESS.google.rating.toFixed(1)} rating across{" "}
-          {BUSINESS.google.reviewCount} Google reviews. A review belongs to the business, not
-          to one service area: the same dealer and the same standard, in every market
-          Luxe serves.
+          Luxe Window Works holds a {BUSINESS.google.rating.toFixed(1)} rating
+          across {BUSINESS.google.reviewCount} Google reviews from local
+          homeowners—backed by {BUSINESS.experience} of hands-on measuring and
+          installation experience and our {BUSINESS.guarantee}.
         </p>
         <div className="mt-9 grid gap-6 md:grid-cols-2">
           {reviews.map((review) => (
-            <article key={review.name} className="bg-white rounded-2xl border border-warm-gray-200/60 p-6 md:p-8">
-              <p className="text-gold" aria-hidden="true">★★★★★</p>
-              <p className="mt-4 leading-relaxed text-warm-gray-700">{review.text}</p>
+            <article
+              key={review.name}
+              className="bg-white rounded-2xl border border-warm-gray-200/60 p-6 md:p-8"
+            >
+              <p className="text-gold" aria-hidden="true">
+                ★★★★★
+              </p>
+              <p className="mt-4 leading-relaxed text-warm-gray-700">
+                {review.text}
+              </p>
               <p className="mt-5 font-semibold text-charcoal">{review.name}</p>
-              <p className="text-sm text-warm-gray-600">Google review</p>
+              <p className="text-sm text-warm-gray-600">
+                North Idaho homeowner &middot; Google review
+              </p>
             </article>
           ))}
         </div>

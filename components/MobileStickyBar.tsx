@@ -4,6 +4,20 @@ import { usePathname } from "next/navigation";
 import { TrackedCta } from "@/components/TrackedCta";
 import { CONVERSION_EVENTS } from "@/lib/conversion-events";
 import { BUSINESS } from "@/lib/constants";
+import { buildSmsHref } from "@/lib/sms";
+
+function hasInlineQuickQuote(pathname: string): boolean {
+  return (
+    pathname === "/" ||
+    pathname === "/products" ||
+    pathname === "/areas" ||
+    pathname.startsWith("/areas/") ||
+    pathname.startsWith("/products/") ||
+    pathname.startsWith("/hunter-douglas-") ||
+    pathname === "/utah" ||
+    pathname === "/eastside"
+  );
+}
 
 /**
  * Thumb-zone mobile action bar (`< 1024px`) giving homeowners immediate
@@ -12,7 +26,12 @@ import { BUSINESS } from "@/lib/constants";
  */
 export function MobileStickyBar() {
   const pathname = usePathname() ?? "/";
-  const quoteHref = pathname === "/book" ? "#callback" : "/book#callback";
+  const quoteHref =
+    pathname === "/book"
+      ? "#callback"
+      : hasInlineQuickQuote(pathname)
+        ? "#quick-quote"
+        : "/book#callback";
 
   return (
     <div
@@ -33,7 +52,7 @@ export function MobileStickyBar() {
         </TrackedCta>
 
         <TrackedCta
-          href={`sms:${BUSINESS.phoneE164}`}
+          href={buildSmsHref()}
           event={CONVERSION_EVENTS.TextClick}
           className="inline-flex min-h-11 items-center justify-center gap-1.5 rounded-full border border-white/25 bg-white/5 px-3 py-2 text-xs sm:text-sm font-semibold text-white hover:bg-white/15 transition-colors"
         >

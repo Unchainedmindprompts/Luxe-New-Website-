@@ -4,10 +4,12 @@ import Image from "next/image";
 import ReactMarkdown, { defaultUrlTransform } from "react-markdown";
 import rehypeRaw from "rehype-raw";
 import { ArticlePathway } from "@/components/ArticlePathway";
+import { BlogQuickCta } from "@/components/BlogQuickCta";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { JsonLd } from "@/components/JsonLd";
 import { TrackedCta } from "@/components/TrackedCta";
 import { CONVERSION_EVENTS } from "@/lib/conversion-events";
+import { buildSmsHref } from "@/lib/sms";
 import { ARTICLE_PATHWAYS } from "@/lib/article-pathways";
 import { BUSINESS, SERVICE_AREAS } from "@/lib/constants";
 import { NORMAN_BRAND, ALTA_BRAND, HUNTER_DOUGLAS } from "@/lib/brands";
@@ -817,7 +819,7 @@ export default async function BlogPostPage({ params }: Props) {
 
         {/* Featured Image */}
         {post.featuredImage && (
-          <section className="container-luxe max-w-3xl -mt-2 mb-8">
+          <section className="container-luxe max-w-3xl -mt-2 mb-6">
             <Image
               src={post.featuredImage}
               alt={post.featuredImageAlt || post.title}
@@ -829,6 +831,9 @@ export default async function BlogPostPage({ params }: Props) {
             />
           </section>
         )}
+
+        {/* Top-of-article specialist ballpark / text-a-photo card */}
+        <BlogQuickCta slug={slug} title={post.title} />
 
         {/* Content */}
         <section className="py-12 md:py-16 bg-warm-white">
@@ -939,7 +944,7 @@ export default async function BlogPostPage({ params }: Props) {
                 Call {BUSINESS.phone}
               </TrackedCta>
               <TrackedCta
-                href={`sms:${BUSINESS.phoneE164}`}
+                href={buildSmsHref()}
                 event={CONVERSION_EVENTS.TextClick}
                 className="text-charcoal font-semibold underline underline-offset-4 hover:text-gold-ink transition-colors"
               >

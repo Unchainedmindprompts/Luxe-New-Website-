@@ -6,6 +6,7 @@ import Image from "next/image";
 import { TrackedCta } from "@/components/TrackedCta";
 import { CONVERSION_EVENTS } from "@/lib/conversion-events";
 import { BUSINESS, NAV_LINKS } from "@/lib/constants";
+import { buildSmsHref } from "@/lib/sms";
 
 export default function Header() {
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -237,7 +238,7 @@ export default function Header() {
               Call Us: {BUSINESS.phone}
             </TrackedCta>
             <TrackedCta
-              href={`sms:${BUSINESS.phoneE164}`}
+              href={buildSmsHref()}
               event={CONVERSION_EVENTS.TextClick}
               className="flex items-center justify-center gap-2 border border-white/25 text-white font-medium py-3 rounded-full mt-2"
             >

@@ -5,7 +5,9 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import NorthIdahoReviewsStrip from "@/components/NorthIdahoReviewsStrip";
 import HdCategoryStrip from "@/components/HdCategoryStrip";
 import { JsonLd } from "@/components/JsonLd";
+import { InlineQuickQuote } from "@/components/InlineQuickQuote";
 import { TrackedCta } from "@/components/TrackedCta";
+import { buildCitySmsHref } from "@/lib/sms";
 import { BUSINESS } from "@/lib/constants";
 import { cityRef } from "@/lib/cities";
 import { HUNTER_DOUGLAS } from "@/lib/hunter-douglas";
@@ -74,7 +76,7 @@ export default function HunterDouglasPostFallsPage() {
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
               <TrackedCta href="/book" event="ConsultCtaClick" className="inline-flex items-center justify-center rounded-full bg-gold px-7 py-4 font-semibold text-charcoal [text-shadow:none] hover:bg-gold-dark">Request a Free Consultation</TrackedCta>
               <TrackedCta href={BUSINESS.phoneHref} event="PhoneClick" className="inline-flex items-center justify-center rounded-full border-2 border-white bg-black/30 px-6 py-3.5 font-semibold text-white [text-shadow:none] hover:bg-white hover:text-charcoal transition-colors">Call {BUSINESS.phone}</TrackedCta>
-              <TrackedCta href={`sms:${BUSINESS.phoneE164}`} event="TextClick" className="px-2 py-2 font-semibold text-white underline underline-offset-4 hover:text-gold">Text a Window Photo</TrackedCta>
+              <TrackedCta href={buildCitySmsHref("Post Falls")} event="TextClick" className="px-2 py-2 font-semibold text-white underline underline-offset-4 hover:text-gold">Text a Window Photo</TrackedCta>
             </div>
             <p className="mt-6 text-sm text-white/85">24 years of experience · Lifetime installation guarantee</p>
           </div>
@@ -108,6 +110,8 @@ export default function HunterDouglasPostFallsPage() {
     <section className="bg-cream py-14 md:py-20"><div className="container-luxe max-w-3xl"><h2 className="font-serif text-3xl text-charcoal sm:text-4xl">Hunter Douglas pricing for your Post Falls home</h2><p className="mt-5 text-lg leading-relaxed text-warm-gray-700">Your window sizes, fabric, collection and controls determine the price. We’ll talk through your priorities, measure professionally and prepare a quote that includes installation.</p><p className="mt-4 leading-relaxed text-warm-gray-700">Just moved into a new build? Most Post Falls buyers move in to bare windows and zero privacy, so we can prioritize the bedrooms and main living areas first, then finish the remaining rooms on your schedule.</p><div className="mt-7"><BookButton>Compare Options at Home</BookButton></div></div></section>
 
     <NorthIdahoReviewsStrip />
+    <NorthIdahoReviewsStrip />
+    <InlineQuickQuote defaultCity="Post Falls, ID" contextLabel="Post Falls" contextKind="city" market="north-idaho" />
     <section className="container-luxe max-w-4xl py-14 md:py-20"><h2 className="mb-8 font-serif text-3xl text-charcoal sm:text-4xl">Your Hunter Douglas questions, answered.</h2>{faqs.map(f => <details key={f.question} className="border-b border-warm-gray-200 py-5"><summary className="cursor-pointer pr-4 text-lg font-semibold text-charcoal">{f.question}</summary><p className="mt-4 leading-relaxed text-warm-gray-700">{f.answer}</p></details>)}</section>
     <section className="bg-cream py-14 text-center md:py-20"><div className="container-luxe max-w-3xl"><h2 className="font-serif text-3xl text-charcoal sm:text-4xl">Let’s find the right light for your home.</h2><p className="mt-5 text-lg leading-relaxed text-warm-gray-700">Book your free Hunter Douglas consultation in Post Falls. We’ll bring the samples and help you take the next step.</p><div className="mt-8"><BookButton /></div><p className="mt-5"><TrackedCta href={BUSINESS.phoneHref} event="PhoneClick" className="underline underline-offset-4">Call {BUSINESS.phone}</TrackedCta></p><p className="mt-8 text-sm text-warm-gray-700"><Link href="/areas/post-falls" className="underline underline-offset-4">More window treatment options in Post Falls</Link></p><p className="mt-4 text-sm text-warm-gray-700">Hunter Douglas in other North Idaho cities we serve: {siblings.map((s, i) => <span key={s.href}>{i > 0 && " · "}<Link href={s.href} className="underline underline-offset-4">{s.label}</Link></span>)}</p></div></section>
   </>;

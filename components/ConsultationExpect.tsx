@@ -1,5 +1,6 @@
 import { BUSINESS } from "@/lib/constants";
 import { CONVERSION_EVENTS } from "@/lib/conversion-events";
+import { buildCitySmsHref, buildProductSmsHref, buildSmsHref } from "@/lib/sms";
 import { TrackedCta } from "./TrackedCta";
 
 /**
@@ -57,9 +58,9 @@ export function ConsultationExpect({
             >
               Call {BUSINESS.phone}
             </TrackedCta>
-            <TrackedCta href={`sms:${BUSINESS.phoneE164}`} event={CONVERSION_EVENTS.TextClick}
+            <TrackedCta href={city ? buildCitySmsHref(city) : productName ? buildProductSmsHref(productName) : buildSmsHref()} event={CONVERSION_EVENTS.TextClick}
               className="inline-flex items-center justify-center border-2 border-charcoal text-charcoal hover:bg-charcoal hover:text-white font-semibold px-8 py-4 rounded-full text-base transition-all">
-              Text Us
+              Text a Window Photo
             </TrackedCta>
           </div>
         ) : null}
