@@ -22,7 +22,7 @@ export function BlogQuickCta({
 
   const body = isDiyOrRepair
     ? "If repairing an older blind isn’t worth the hassle, text us a quick photo of your window for honest ballpark pricing on modern cordless or motorized replacements across Post Falls, Coeur d’Alene, Hayden, Rathdrum, and Sandpoint."
-    : "Skip the guesswork—text a photo of your window or request a 30-second callback from a Post Falls-based, 24-year window treatment specialist serving North Idaho. Quality custom brands without showroom markup.";
+    : "Skip the guesswork—text a photo of your window or request a 30-second callback. Based in Post Falls with 24 years in window treatments, serving Coeur d’Alene, Hayden, Rathdrum, and Sandpoint without showroom markup.";
 
   const smsHref = buildSmsHref(
     isDiyOrRepair
@@ -65,7 +65,7 @@ export function BlogQuickCta({
                 Mark Abplanalp, Owner
               </span>
               <span aria-hidden="true">&middot;</span>
-              <span>{BUSINESS.experience} Experience</span>
+              <span>{BUSINESS.experience}</span>
               <span aria-hidden="true">&middot;</span>
               <span className="text-gold-ink" aria-hidden="true">
                 ★★★★★

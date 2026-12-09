@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     template: "%s",
   },
   description:
-    "Custom blinds, window shades, plantation shutters, and motorization based in Post Falls, ID — 24 years consulting, designing, and installing across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint.",
+    "Custom blinds, window shades, plantation shutters, and motorization based in Post Falls, ID — backed by 24 years in window treatments and serving Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint.",
   openGraph: {
     type: "website",
     locale: "en_US",

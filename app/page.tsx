@@ -36,7 +36,7 @@ const webpageNode = {
   url: BASE,
   name: "Custom Blinds, Window Shades & Plantation Shutters in Post Falls & Coeur d'Alene, ID | Luxe Window Works",
   description:
-    "Custom blinds, window shades, plantation shutters, and motorized window treatments based in Post Falls, ID. 24 years consulting, designing, and installing across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint.",
+    "Custom blinds, window shades, plantation shutters, and motorized window treatments based in Post Falls, ID — backed by 24 years in window treatments and serving Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint.",
   isPartOf: { "@id": `${BASE}/#website` },
   about: { "@id": `${BASE}/#window-treatments` },
   mainEntity: { "@id": `${BASE}/#business` },
@@ -174,7 +174,7 @@ export default function HomePage() {
                 Custom Blinds, Shades &amp; Shutters—Without the Showroom Markup.
               </h1>
               <p className="mt-6 max-w-xl text-base sm:text-lg leading-relaxed text-white">
-                Step up from big-box blinds without paying retail gallery overhead. Compare smart-value lines like Alta and Norman right alongside Hunter Douglas in your own daylight—measured and installed by a 24-year Post Falls specialist.
+                Step up from big-box blinds without paying retail gallery overhead. Compare smart-value lines like Alta and Norman right alongside Hunter Douglas in your own daylight—measured and installed directly by the owner, backed by 24 years in window treatments.
               </p>
               <div className="mt-8 flex flex-col sm:flex-row sm:flex-wrap gap-3">
                 <TrackedCta
@@ -413,7 +413,7 @@ export default function HomePage() {
             <div className="mx-auto w-48 sm:w-56 md:w-full">
               <Image
                 src="/images/mark-photo.webp"
-                alt="Mark Abplanalp, Owner and 24-Year Window Treatment Specialist at Luxe Window Works in Post Falls, ID"
+                alt="Mark Abplanalp, Owner of Luxe Window Works in Post Falls, ID — 24 Years in Window Treatments"
                 width={600}
                 height={700}
                 sizes="(min-width: 768px) 300px, 224px"
@@ -436,7 +436,10 @@ export default function HomePage() {
                 — Brad G., Verified North Idaho Google Review
               </p>
               <p className="mt-4 text-warm-gray-700 leading-relaxed">
-                Founded by <strong className="text-charcoal">Mark Abplanalp</strong> (in window treatments since 2002), Luxe Window Works is based right here in <strong className="text-charcoal">Post Falls</strong> and serves homeowners across Coeur d&apos;Alene, Hayden, Rathdrum, and Sandpoint. Whether you need durable faux-wood blinds for three bedrooms, Norman Woodlore plantation shutters, or motorized shades for a tall lake-view great room, you deal directly with the owner from first sample to final screw.
+                Founded by <strong className="text-charcoal">Mark Abplanalp</strong>{" "}
+                (in window treatments since 2002), Luxe Window Works is based right here in{" "}
+                <strong className="text-charcoal">Post Falls</strong>{" "}
+                and serves homeowners across Coeur d&rsquo;Alene, Hayden, Rathdrum, and Sandpoint. Whether you need durable faux-wood blinds for three bedrooms, Norman Woodlore plantation shutters, or motorized shades for a tall lake-view great room, you deal directly with the owner from first sample to final screw.
               </p>
               <div className="mt-6 flex flex-wrap items-center gap-3">
                 <TrackedCta
