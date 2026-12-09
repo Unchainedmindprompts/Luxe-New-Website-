@@ -1,5 +1,6 @@
 ---
 title: Why Your Patio Door is Bleeding Energy (And What Actually Works in Northern Idaho)
+seoTitle: "Best Insulating Shades & Shutters for Cold Sliding Glass Doors"
 slug: why-your-patio-door-is-bleeding-energy-and-what-actually-works-in-northern-idaho
 date: "2025-12-05T17:51:22.000Z"
 author: Mark Abplanalp
@@ -325,7 +326,7 @@ Schedule a free in-home consultation with Luxe Window Works. I'll measure your s
 <strong>Call or text: 208-660-8643</strong>
 <strong>Email: mark@luxewindowworks.com</strong>
 
-<strong>Serving Coeur d'Alene <a href="/areas/sandpoint">/areas/sandpoint</a>, Post Falls <a href="/areas/post-falls">/areas/post-falls</a>, Hayden,  <a href="/areas/hayden">/areas/hayden </a>Sandpoint, <a href="/areas/sandpoint">/areas/sandpoint</a>and surrounding areas</strong>
+<strong>Serving <a href="/areas/post-falls">Post Falls</a>, <a href="/areas/coeur-d-alene">Coeur d'Alene</a>, <a href="/areas/hayden">Hayden</a>, <a href="/areas/rathdrum">Rathdrum</a>, <a href="/areas/sandpoint">Sandpoint</a>, and surrounding North Idaho communities.</strong>
 
 <hr />
 

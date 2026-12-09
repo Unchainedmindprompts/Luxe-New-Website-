@@ -1,5 +1,6 @@
 ---
-title: "The Draft Trap: Why Your Beloved Craftsman Feels Cold, and How Energy Efficient Cellular Shades Coeur d'Alene Can Fix It"
+title: "Why Older & Craftsman Homes Feel Drafty—and How Insulating Cellular Shades Help"
+seoTitle: "Insulating Shades for Cold, Drafty Windows in Coeur d'Alene"
 slug: why-craftsman-homes-feel-cold-in-coeur-dalene-fixed
 date: "2025-10-08T13:36:01.000Z"
 author: Mark Abplanalp
@@ -57,9 +58,5 @@ wordCount: 1214
 <p>Your classic North Idaho home deserves to be enjoyed in total comfort, preserving its character without compromising on modern energy performance. Stop fighting the phantom draft. It’s time to equip your historic home with its number one defense.</p>
 <p><strong>Don't wait for the next cold snap. Contact Luxe Window Works today to schedule your FREE in-home audit and see how custom Energy Efficient Cellular Shades Coeur d'Alene can stop the draft and start saving you money.</strong></p>
 <p><strong>Proudly Serving Northern Idaho</strong></p>
-<p><a href="https://luxewindowworks.com/window-coverings-sandpoint-id/" data-type="link" data-id="https://luxewindowworks.com/window-coverings-sandpoint-id/">https://luxewindowworks.com/window-coverings-sandpoint-id/</a></p>
-<p><a href="https://luxewindowworks.com/window-coverings-coeur-d-alene/" data-type="link" data-id="https://luxewindowworks.com/window-coverings-coeur-d-alene/">https://luxewindowworks.com/window-coverings-coeur-d-alene/</a></p>
-<p><a href="https://luxewindowworks.com/window-coverings-post-falls-id/" data-type="link" data-id="https://luxewindowworks.com/window-coverings-post-falls-id/">https://luxewindowworks.com/window-coverings-post-falls-id/</a></p>
-<p><a href="https://luxewindowworks.com/window-coverings-hayden-id/" data-type="link" data-id="https://luxewindowworks.com/window-coverings-hayden-id/">https://luxewindowworks.com/window-coverings-hayden-id/</a></p>
-<p><a href="https://luxewindowworks.com/window-coverings-rathdrum-id/" data-type="link" data-id="https://luxewindowworks.com/window-coverings-rathdrum-id/">https://luxewindowworks.com/window-coverings-rathdrum-id/</a></p>
+<p>Explore local window treatment guides for <a href="/areas/post-falls">Post Falls</a>, <a href="/areas/coeur-d-alene">Coeur d'Alene</a>, <a href="/areas/hayden">Hayden</a>, <a href="/areas/rathdrum">Rathdrum</a>, and <a href="/areas/sandpoint">Sandpoint, ID</a>.</p>
 <p>&nbsp;</p>

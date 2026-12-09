@@ -14,7 +14,7 @@ const PAGE_URL = `${BUSINESS.url}/blog`;
 const DESCRIPTION = `Expert window treatment advice from ${BUSINESS.name}. Buying guides, product comparisons, and installation insights for homes in Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint, ID.`;
 
 export const metadata: Metadata = {
-  title: "Blog | Window Treatment Tips & Guides",
+  title: "Window Blinds, Shades & Shutters Buying Guides | North Idaho",
   description: DESCRIPTION,
   alternates: {
     canonical: PAGE_URL,

@@ -1,5 +1,6 @@
 ---
-title: "Stopping Fading on Log Home Interiors: Permanent Asset Protection for Your North Idaho Retreat"
+title: "How to Stop Sun Fading on Wood Floors, Furniture & Timber Homes in North Idaho"
+seoTitle: "UV Window Shades to Stop Sun Fading on Wood Floors & Homes"
 slug: stop-sun-fading-in-north-idaho-log-homes-with-uv-shades
 date: "2025-10-02T03:30:02.000Z"
 author: Mark Abplanalp
@@ -46,8 +47,4 @@ wordCount: 1000
 <p>At Luxe Window Works, we don't just sell shades; we deliver guaranteed results and a flawless, expert installation. We understand the specific <strong>UV protection CDA</strong> homes require. We know your windows are larger and your expectations are higher.</p>
 <p><strong>Call Luxe Window Works today to schedule your free custom consultation and UV assessment in the CDA/Post Falls area.</strong> We'll show you exactly how much UV light is damaging your interiors and design a solution with guaranteed R-Value performance.</p>
 <hr /><p><em>Proudly Serving Northern Idaho!</em> </p>
-<p><a href="https://luxewindowworks.com/window-coverings-sandpoint-id/" data-type="link" data-id="https://luxewindowworks.com/window-coverings-sandpoint-id/">https://luxewindowworks.com/window-coverings-sandpoint-id/</a></p>
-<p><a href="https://luxewindowworks.com/window-coverings-coeur-d-alene/" data-type="link" data-id="https://luxewindowworks.com/window-coverings-coeur-d-alene/">https://luxewindowworks.com/window-coverings-coeur-d-alene/</a></p>
-<p><a href="https://luxewindowworks.com/window-coverings-rathdrum-id/" data-type="link" data-id="https://luxewindowworks.com/window-coverings-rathdrum-id/">https://luxewindowworks.com/window-coverings-rathdrum-id/</a></p>
-<p><a href="https://luxewindowworks.com/window-coverings-rathdrum-id/" data-type="link" data-id="https://luxewindowworks.com/window-coverings-rathdrum-id/">https://luxewindowworks.com/window-coverings-rathdrum-id/</a></p>
-<p><a href="https://luxewindowworks.com/window-coverings-rathdrum-id/" data-type="link" data-id="https://luxewindowworks.com/window-coverings-rathdrum-id/">https://luxewindowworks.com/window-coverings-rathdrum-id/</a></p>
+<p>Explore local window treatment guides for <a href="/areas/post-falls">Post Falls</a>, <a href="/areas/coeur-d-alene">Coeur d'Alene</a>, <a href="/areas/hayden">Hayden</a>, <a href="/areas/rathdrum">Rathdrum</a>, and <a href="/areas/sandpoint">Sandpoint, ID</a>.</p>

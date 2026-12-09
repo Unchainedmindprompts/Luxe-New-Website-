@@ -1,5 +1,6 @@
 ---
-title: "Norman Shutters in North Idaho: Premium Craftsmanship from Luxe Window Works"
+title: "Norman Plantation Shutters in Post Falls & Coeur d'Alene: Complete Lineup"
+seoTitle: "Norman Plantation Shutters Dealer in Post Falls & CDA, Idaho"
 slug: norman-shutters-in-north-idaho-premium-craftsmanship-from-luxe-window-works
 date: "2026-01-23T17:30:27.000Z"
 dateModified: "2026-02-23"

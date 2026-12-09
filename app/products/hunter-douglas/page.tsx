@@ -16,7 +16,7 @@ import { videoRef, videosForService } from "@/lib/videos";
 const HD_PAGE = `${BUSINESS.url}/products/hunter-douglas`;
 
 export const metadata: Metadata = {
-  title: "Hunter Douglas Dealer in Post Falls & Coeur d'Alene, ID | Luxe Window Works",
+  title: "Hunter Douglas Blinds, Shades & PowerView in Post Falls, ID",
   description: "Explore Hunter Douglas shades, blinds, shutters, drapery and PowerView automation with Luxe Window Works. Free in-home consultations, custom measurements and installation across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint, ID.",
   alternates: { canonical: HD_URL },
   openGraph: { title: "Discover Hunter Douglas | Luxe Window Works", description: "Beautiful light. Personal service. Explore Hunter Douglas with your Hunter Douglas dealer.", url: HD_URL, images: [{ url: `${BUSINESS.url}/images/luxe-completed-installation.webp`, width: 2048, height: 1152, alt: "Hunter Douglas Vignette Roman Shades installed by Luxe Window Works" }] },
@@ -35,7 +35,7 @@ export default function HunterDouglasPage() {
     <section className="bg-cream grid lg:grid-cols-2">
       <div className="px-6 sm:px-10 lg:px-14 xl:px-20 py-12 sm:py-16 lg:py-20 flex flex-col justify-center">
         <p className="text-xs uppercase tracking-[.18em] text-warm-gray-700">Your Hunter Douglas dealer</p>
-        <h1 className="font-serif text-4xl sm:text-5xl xl:text-6xl leading-[1.08] text-charcoal mt-5">Hunter Douglas.<br /><span className="text-warm-gray-700">The personal<br className="hidden xl:block" /> touch of Luxe.</span></h1>
+        <h1 className="font-serif text-4xl sm:text-5xl xl:text-6xl leading-[1.08] text-charcoal mt-5">Hunter Douglas Shades,<br /><span className="text-warm-gray-700">Blinds &amp; Shutters.</span></h1>
         <p className="mt-7 text-lg text-warm-gray-700 leading-relaxed max-w-xl">The morning light. The view you love. The privacy you need at the end of the day. Let’s find the Hunter Douglas window treatments that make your home feel right.</p>
         <div className="mt-8 flex flex-wrap items-center gap-4"><a href="#quick-quote" className="rounded-full bg-gold hover:bg-gold-dark text-charcoal px-7 py-4 font-semibold transition-colors">Get a Free Quote or Ballpark</a><a href="#collections" className="px-2 py-4 font-semibold text-charcoal underline underline-offset-4">Explore the collection ↓</a></div>
         <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-charcoal"><TrackedCta href={BUSINESS.phoneHref} event="PhoneClick" className="font-semibold underline underline-offset-4 hover:text-gold-ink">Call {BUSINESS.phone}</TrackedCta><span className="text-warm-gray-600" aria-hidden="true">&middot;</span><TrackedCta href={buildProductSmsHref("Hunter Douglas window treatments")} event="TextClick" className="font-semibold underline underline-offset-4 hover:text-gold-ink">Text a Window Photo</TrackedCta></div>

@@ -17,7 +17,7 @@ const contactGraph = {
       "@type": "ContactPage",
       "@id": `${PAGE_URL}#webpage`,
       url: PAGE_URL,
-      name: "Contact | Free In-Home Consultation",
+      name: "Contact Luxe Window Works in Post Falls, ID | Free Quote",
       description: `Contact ${BUSINESS.name} in Post Falls for a free in-home consultation. Call ${BUSINESS.phone} or fill out our form. Serving Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint.`,
       isPartOf: { "@id": `${BUSINESS.url}/#website` },
       about: { "@id": `${BUSINESS.url}/#window-treatments` },
@@ -43,7 +43,7 @@ const contactGraph = {
 };
 
 export const metadata: Metadata = {
-  title: "Contact | Free In-Home Consultation",
+  title: "Contact Luxe Window Works in Post Falls, ID | Free Quote",
   description: `Contact ${BUSINESS.name} in Post Falls for a free in-home consultation. Call ${BUSINESS.phone} or fill out our form. Serving Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint.`,
   alternates: {
     canonical: PAGE_URL,

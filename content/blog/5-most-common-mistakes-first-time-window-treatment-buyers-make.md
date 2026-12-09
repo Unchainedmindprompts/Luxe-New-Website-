@@ -1,5 +1,6 @@
 ---
 title: 5 Most Common Mistakes First-Time Window Treatment Buyers Make
+seoTitle: "5 Common Mistakes First-Time Window Treatment Buyers Make"
 slug: 5-most-common-mistakes-first-time-window-treatment-buyers-make
 date: "2025-07-18T16:15:14.000Z"
 author: Mark Abplanalp

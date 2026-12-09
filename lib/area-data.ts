@@ -95,34 +95,34 @@ export const areaPages: Record<string, AreaPageData> = {
     ],
     relatedPosts: [
       {
-        title: "5 Biggest Window Treatment Fears Coeur d'Alene Homeowners Have — Solved",
+        title: "What Drives Plantation Shutter Cost in Post Falls & Coeur d'Alene? (Composite vs. Wood)",
+        slug: "how-much-do-plantation-shutters-cost-post-falls-coeur-dalene",
+      },
+      {
+        title: "Custom Blinds vs. Big-Box Store Blinds: What’s the Real Difference?",
+        slug: "custom-blinds-vs-big-box-store-blinds-north-idaho",
+      },
+      {
+        title: "5 Common Worries When Buying Custom Window Treatments in Coeur d'Alene & Post Falls",
         slug: "5-biggest-window-treatment-fears-in-coeur-dalene-solved",
       },
       {
-        title: "Why Your Craftsman Home Feels Cold — and How Cellular Shades Fix It",
+        title: "Why Older & Craftsman Homes Feel Drafty—and How Insulating Cellular Shades Help",
         slug: "why-craftsman-homes-feel-cold-in-coeur-dalene-fixed",
       },
       {
-        title: "Mermet KoolBlack® Solar Screens for Coeur d'Alene Lake Views",
+        title: "Dark vs. Light Solar Shades: Why Mermet KoolBlack Keeps Your View Clear",
         slug: "mermet-koolblack-solar-screens-for-coeur-dalene-homes",
       },
       {
-        title: "Moisture-Proof Window Treatments for Lake Homes, Kitchens & Bathrooms",
-        slug: "moisture-proof-window-treatments-kitchens-bathrooms-lake-homes",
-      },
-      {
-        title: "SmartDrape Patio-Door Shades in Coeur d'Alene and Post Falls",
+        title: "Norman SmartDrape Shades for Sliding Patio Doors in Post Falls & Coeur d'Alene",
         slug: "smartdrape-patio-door-shades-in-coeur-dalene-post-falls",
       },
-    {
-      title: "How Much Do Hunter Douglas Window Treatments Cost?",
-      slug: "how-much-do-hunter-douglas-window-treatments-cost",
-    },
     ],
     productIntro:
       "Lake views and big south-facing glass make solar shades and motorized shades the two we install most often in Coeur d'Alene. Plantation shutters are common in the older homes near downtown, and cellular shades handle the bedrooms in almost every project.",
     localCTA: "Ready to find the right window treatments for your Coeur d'Alene home? We offer free in-home consultations throughout the Coeur d'Alene area — from lakefront properties to downtown neighborhoods.",
-    metaTitle: "Custom Blinds, Motorized Shades & Plantation Shutters in Coeur d'Alene, ID | Luxe Window Works",
+    metaTitle: "Custom Blinds, Shades & Shutters in Coeur d'Alene, ID | Luxe",
     metaDescription: "Custom blinds, shades, shutters, and motorized treatments for Coeur d'Alene homes — lakefront, historic, and new construction. Free in-home consultation with Luxe Window Works.",
   },
   "post-falls": {
@@ -156,34 +156,34 @@ export const areaPages: Record<string, AreaPageData> = {
     ],
     relatedPosts: [
       {
-        title: "Window Coverings for New Construction in Coeur d'Alene & Rathdrum",
+        title: "Custom Blinds vs. Big-Box Store Blinds: What’s the Real Difference?",
+        slug: "custom-blinds-vs-big-box-store-blinds-north-idaho",
+      },
+      {
+        title: "What Drives Plantation Shutter Cost in Post Falls & Coeur d'Alene? (Composite vs. Wood)",
+        slug: "how-much-do-plantation-shutters-cost-post-falls-coeur-dalene",
+      },
+      {
+        title: "Window Coverings for New Construction Homes in Post Falls, Rathdrum & CDA",
         slug: "window-coverings-for-new-construction-in-coeur-dalene-rathdrum",
       },
       {
-        title: "Cellular Shades for Energy Savings in Coeur d'Alene & Post Falls",
+        title: "Do Cellular Shades Really Save Energy in Post Falls & Coeur d'Alene Winters?",
         slug: "cellular-shades-for-energy-savings-in-coeur-dalene-post-falls",
       },
       {
-        title: "The Science of Savings: Energy-Efficient Window Treatments for Northern Idaho",
-        slug: "energy-efficient-window-treatments-for-northern-idaho-homes",
-      },
-      {
-        title: "How Much Does Battery-Operated Motorized Shade Installation Cost in Post Falls?",
+        title: "How Much Do Motorized Shades Cost in Post Falls and Coeur d’Alene?",
         slug: "how-much-does-battery-operated-motorized-shades-installation-cost-in-post-falls-coeur-dalene-id",
       },
       {
-        title: "Faux Wood vs. Composite Blinds: Which Holds Up Better in Northern Idaho?",
+        title: "Composite vs. Faux Wood Blinds: Which Holds Up Better in Real Heat & Sun?",
         slug: "faux-wood-vs-composite-blinds-which-holds-up-better-in-northern-idaho",
       },
-    {
-      title: "How Much Do Hunter Douglas Window Treatments Cost?",
-      slug: "how-much-do-hunter-douglas-window-treatments-cost",
-    },
     ],
     productIntro:
       "Post Falls homes usually start with cellular shades, because the temperature swings here are sharper without the lake to moderate them. Motorized shades follow close behind — new construction favors tall windows and wide spans that are awkward to reach. Plantation shutters and roman shades round out most whole-home projects.",
     localCTA: "We know these Post Falls neighborhoods well. Schedule a free in-home consultation — we can usually reach Post Falls homes quickly.",
-    metaTitle: "Custom Blinds, Window Shades & Plantation Shutters in Post Falls, ID | Luxe Window Works",
+    metaTitle: "Custom Blinds, Shades & Shutters in Post Falls, ID | Luxe",
     metaDescription: "Luxe Window Works brings samples to your Post Falls home, measures every window, and installs custom blinds, shades, and shutters. Free in-home consultation.",
   },
   "hayden": {
@@ -218,30 +218,30 @@ export const areaPages: Record<string, AreaPageData> = {
     ],
     relatedPosts: [
       {
-        title: "Smart Shade Motorization Guide for Northern Idaho Homes",
+        title: "What Drives Plantation Shutter Cost in Post Falls & Coeur d'Alene? (Composite vs. Wood)",
+        slug: "how-much-do-plantation-shutters-cost-post-falls-coeur-dalene",
+      },
+      {
+        title: "Hardwired vs. Battery Motorized Shades: Smart Home Guide for North Idaho",
         slug: "smart-shade-motorization-guide-for-northern-idaho-homes",
       },
       {
-        title: "Layered Shutters & Motorized Shades for Northern Idaho Homes",
+        title: "Can You Layer Plantation Shutters With Blackout or Motorized Shades?",
         slug: "layered-shutters-motorized-shades-for-northern-idaho-homes",
       },
       {
-        title: "The Hidden Value of Plantation Shutters in Northern Idaho Homes",
+        title: "Are Plantation Shutters Worth It for North Idaho Homes? Value, Privacy & Resale",
         slug: "the-hidden-value-of-plantation-shutters-in-northern-idaho-homes",
       },
       {
-        title: "The Smart Shade Showdown: Hardwired vs RF vs IR vs Z-Wave",
-        slug: "smart-shade-motorization-guide-for-northern-idaho-homes",
+        title: "Custom Blinds vs. Big-Box Store Blinds: What’s the Real Difference?",
+        slug: "custom-blinds-vs-big-box-store-blinds-north-idaho",
       },
-    {
-      title: "How Much Do Hunter Douglas Window Treatments Cost?",
-      slug: "how-much-do-hunter-douglas-window-treatments-cost",
-    },
     ],
     productIntro:
       "Hayden splits two ways. Lake properties need solar shades for glare and heat off the water, while the family homes along Government Way are mostly cellular shades and wood blinds. Plantation shutters show up in the newer builds on the north end.",
     localCTA: "Whether you're on Hayden Lake or in one of the family neighborhoods, we provide free in-home consultations throughout the Hayden area. Let's find the right solution for your space.",
-    metaTitle: "Custom Window Treatments, Shades & Shutters in Hayden, ID | Luxe Window Works",
+    metaTitle: "Custom Blinds, Shades & Shutters in Hayden, ID | Luxe",
     metaDescription: "Custom window treatments for Hayden, ID homes — including Hayden Lake properties. Free in-home consultation. 24 years consulting, designing, and installing window treatments.",
   },
   "rathdrum": {
@@ -275,30 +275,30 @@ export const areaPages: Record<string, AreaPageData> = {
     ],
     relatedPosts: [
       {
-        title: "STOP LEAKING MONEY: The Expert's Guide to Choosing Cellular Shades for Maximum ROI",
-        slug: "cellular-shades-for-energy-savings-in-coeur-dalene-post-falls",
-      },
-      {
-        title: "Window Coverings for New Construction in Coeur d'Alene & Rathdrum",
+        title: "Window Coverings for New Construction Homes in Post Falls, Rathdrum & CDA",
         slug: "window-coverings-for-new-construction-in-coeur-dalene-rathdrum",
       },
       {
-        title: "Why Performance Solar Shade Fabrics Are Worth Every Penny",
+        title: "Custom Blinds vs. Big-Box Store Blinds: What’s the Real Difference?",
+        slug: "custom-blinds-vs-big-box-store-blinds-north-idaho",
+      },
+      {
+        title: "Do Cellular Shades Really Save Energy in Post Falls & Coeur d'Alene Winters?",
+        slug: "cellular-shades-for-energy-savings-in-coeur-dalene-post-falls",
+      },
+      {
+        title: "Cheap vs. Performance Solar Shade Fabrics: What Actually Blocks Heat & Glare?",
         slug: "why-performance-solar-shade-fabrics-are-worth-every-penny-a-window-pros-honest-take",
       },
       {
-        title: "Energy-Efficient Window Treatments for Northern Idaho Homes",
+        title: "Best Energy-Efficient Window Treatments for North Idaho Winters & Summers",
         slug: "energy-efficient-window-treatments-for-northern-idaho-homes",
       },
-    {
-      title: "How Much Do Hunter Douglas Window Treatments Cost?",
-      slug: "how-much-do-hunter-douglas-window-treatments-cost",
-    },
     ],
     productIntro:
       "Rathdrum's new subdivisions mean a lot of bare windows at once, so cellular shades and roller shades cover a whole house without the budget getting away from you. Motorized shades are worth it on anything above a stairwell or out of easy reach.",
     localCTA: "Rathdrum is growing fast, and we're growing with it. Whether you're in a brand-new subdivision or one of the established neighborhoods, we offer free in-home consultations throughout the Rathdrum area.",
-    metaTitle: "Custom Window Treatments, Blinds & Shades in Rathdrum, ID | Luxe Window Works",
+    metaTitle: "Custom Blinds, Shades & Shutters in Rathdrum, ID | Luxe",
     metaDescription: "Custom window treatments for Rathdrum, ID homes — new construction and growing neighborhoods. Free in-home consultation. 24 years consulting, designing, and installing window treatments.",
   },
   "sandpoint": {
@@ -332,30 +332,30 @@ export const areaPages: Record<string, AreaPageData> = {
     ],
     relatedPosts: [
       {
-        title: "Stop Sun Fading in North Idaho Log Homes with UV Shades",
+        title: "How to Stop Sun Fading on Wood Floors, Furniture & Timber Homes in North Idaho",
         slug: "stop-sun-fading-in-north-idaho-log-homes-with-uv-shades",
       },
       {
-        title: "Smart Shade Motorization Guide for Northern Idaho Homes",
+        title: "Hardwired vs. Battery Motorized Shades: Smart Home Guide for North Idaho",
         slug: "smart-shade-motorization-guide-for-northern-idaho-homes",
       },
       {
-        title: "The Science of Savings: Energy-Efficient Window Treatments for Northern Idaho",
+        title: "Best Energy-Efficient Window Treatments for North Idaho Winters & Summers",
         slug: "energy-efficient-window-treatments-for-northern-idaho-homes",
       },
       {
-        title: "Why Performance Solar Shade Fabrics Are Worth Every Penny",
+        title: "Cheap vs. Performance Solar Shade Fabrics: What Actually Blocks Heat & Glare?",
         slug: "why-performance-solar-shade-fabrics-are-worth-every-penny-a-window-pros-honest-take",
       },
-    {
-      title: "How Much Do Hunter Douglas Window Treatments Cost?",
-      slug: "how-much-do-hunter-douglas-window-treatments-cost",
-    },
+      {
+        title: "What Drives Plantation Shutter Cost in Post Falls & Coeur d'Alene? (Composite vs. Wood)",
+        slug: "how-much-do-plantation-shutters-cost-post-falls-coeur-dalene",
+      },
     ],
     productIntro:
       "Sandpoint homes lean toward big glass and long views, so solar shades and motorized shades lead here — you want the view preserved and the glare gone. Plantation shutters suit the architecture on the older streets above the lake, and cellular shades earn their keep through a Sandpoint winter.",
     localCTA: "We serve the greater Sandpoint area including lakefront properties, downtown homes, and the Schweitzer corridor. Schedule a free in-home consultation — the drive to Sandpoint is one of our favorites.",
-    metaTitle: "Custom Window Treatments, Solar Shades & Shutters in Sandpoint, ID | Luxe Window Works",
+    metaTitle: "Custom Blinds, Shades & Shutters in Sandpoint, ID | Luxe",
     metaDescription: "Luxury window treatments for Sandpoint, ID — Lake Pend Oreille waterfront and mountain homes. Free consultation. 24 years consulting, designing, and installing window treatments.",
   },
 };

@@ -12,7 +12,7 @@ import { buildSmsHref } from "@/lib/sms";
 
 export const metadata: Metadata = {
   title:
-    "Custom Blinds, Window Shades & Plantation Shutters in Post Falls & Coeur d'Alene, ID | Luxe Window Works",
+    "Blinds, Shades & Shutters in Post Falls & Coeur d'Alene, ID",
   description:
     "Based in Post Falls, ID with 24 years of experience. Custom wood & faux-wood blinds, cellular & solar shades, motorized shades, and plantation shutters across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint — quality brands without showroom markup.",
   alternates: {
@@ -34,7 +34,7 @@ const webpageNode = {
   "@type": "WebPage",
   "@id": `${BASE}/#webpage`,
   url: BASE,
-  name: "Custom Blinds, Window Shades & Plantation Shutters in Post Falls & Coeur d'Alene, ID | Luxe Window Works",
+  name: "Blinds, Shades & Shutters in Post Falls & Coeur d'Alene, ID",
   description:
     "Custom blinds, window shades, plantation shutters, and motorized window treatments based in Post Falls, ID — backed by 24 years in window treatments and serving Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint.",
   isPartOf: { "@id": `${BASE}/#website` },

@@ -11,7 +11,7 @@ import { cityRef } from "@/lib/cities";
 import { CUSTOM_WINDOW_TREATMENTS } from "@/lib/schema";
 import { TWO_RANGES as ranges, TWO_URL as url, twoProductRef, twoImage, COLOURVUE_IMAGE } from "@/lib/two";
 export const metadata: Metadata = {
-  title: "TWO Shutters & Shades | Luxe Window Works",
+  title: "TWO Shutters, Shades & Patio Screens in Post Falls & CDA, ID",
   description: "Explore the TWO collection with Luxe Window Works: interior shutters, roller shades, Weatherwell aluminum shutters, outdoor shades and automation. Free in-home consultation.",
   alternates: { canonical: url },
   openGraph: {
@@ -89,7 +89,7 @@ export default function TwoCollection() {
       <div className="grid lg:grid-cols-2 max-w-8xl mx-auto">
         <div className="px-6 sm:px-10 lg:px-16 py-12 lg:py-20 flex flex-col justify-center">
           <p className="text-xs font-semibold uppercase tracking-[.22em] text-warm-gray-700">Luxe Window Works · The TWO Collection</p>
-          <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl leading-[1.12] text-charcoal mt-5">Beautiful indoors.<br /><span className="italic">More possibilities outside.</span></h1>
+          <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl leading-[1.12] text-charcoal mt-5">TWO Shutters &amp; Shades.<br /><span className="italic">Indoor &amp; Outdoor Living.</span></h1>
           <p className="text-lg leading-relaxed text-warm-gray-700 mt-7 max-w-xl">A little more privacy on the patio. Softer light in the living room. Shutters that feel like they belong to the architecture. Discover the TWO collection, with personal guidance from Luxe Window Works.</p>
           <div className="flex flex-wrap gap-3 mt-8"><Link href="/book" className="rounded-full bg-charcoal text-white px-6 py-4 font-medium">Book a Free Consultation</Link><a href="#collection" className="rounded-full border border-charcoal/30 px-6 py-4 text-charcoal">Explore the Collection ↓</a></div>
           <p className="mt-6 text-sm text-warm-gray-700">Custom measured · Professionally installed</p>

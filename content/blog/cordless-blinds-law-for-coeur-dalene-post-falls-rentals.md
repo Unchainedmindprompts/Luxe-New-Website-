@@ -1,5 +1,6 @@
 ---
 title: "No, Corded Blinds Aren't Illegal in Idaho Rentals — Here's Why I'd Replace Them Anyway"
+seoTitle: "Are Corded Blinds Illegal in Idaho Rentals? What to Know"
 slug: cordless-blinds-law-for-coeur-dalene-post-falls-rentals
 date: "2025-10-03T13:07:40.000Z"
 dateModified: "2026-08-04T00:00:00.000Z"

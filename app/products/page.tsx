@@ -42,7 +42,7 @@ function getProductCardImage(slug: string): string {
 const PAGE_URL = `${BUSINESS.url}/products`;
 
 export const metadata: Metadata = {
-  title: "Custom Blinds, Shades & Shutters in Post Falls & Coeur d'Alene, ID | Luxe Window Works",
+  title: "Custom Blinds, Shades & Shutters in Post Falls & CDA | Luxe",
   description:
     "Every window covering we install — blinds, cellular shades, solar shades, roller shades, Roman shades, plantation shutters, and motorization. Custom measured and professionally installed across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint. Free in-home consultation.",
   alternates: { canonical: PAGE_URL },
@@ -159,7 +159,7 @@ export default function ProductsHubPage() {
             Products
           </p>
           <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl text-charcoal leading-tight text-balance">
-            Window treatments and window coverings for your home.
+            Custom Blinds, Shades &amp; Plantation Shutters in North Idaho.
           </h1>
           <p className="mt-6 text-lg md:text-xl text-warm-gray-600 leading-relaxed">
             Blinds, shades, plantation shutters, and motorization — every one

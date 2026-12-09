@@ -1,5 +1,6 @@
 ---
-title: The Patio Door Problem Nobody Warned You About (And Why Northern Idaho Homeowners Are Switching to Norman SmartDrape Vertical Sheer Shades)
+title: "Norman SmartDrape Shades for Sliding Patio Doors in Post Falls & Coeur d'Alene"
+seoTitle: "Norman SmartDrape Sliding Patio Door Shades | Post Falls ID"
 slug: smartdrape-patio-door-shades-in-coeur-dalene-post-falls
 date: "2025-10-21T05:22:38.000Z"
 author: Mark Abplanalp
@@ -92,9 +93,5 @@ wordCount: 3827
 <p>If you're tired of compromising with cheap vertical blinds that break within two years, frustrated with impractical curtains that turn door access into daily hassle, or want patio door coverage that looks like designer drapery but functions like a modern shade system optimized for constant use—let's discuss whether SmartDrape fits your specific home and lifestyle.</p>
 <p><strong>By Mark Abplanalp, Owner of Luxe Window Works</strong></p>
 <hr /><p><strong>Proudly serving Northern Idaho homeowners in Coeur d'Alene, Post Falls, Hayden, Hayden Lake, Rathdrum, Sandpoint, and throughout Kootenai County.</strong></p>
-<p><a href="https://luxewindowworks.com/window-coverings-sandpoint-id/" data-type="link" data-id="https://luxewindowworks.com/window-coverings-sandpoint-id/">https://luxewindowworks.com/window-coverings-sandpoint-id/</a></p>
-<p><a href="https://luxewindowworks.com/window-coverings-coeur-d-alene/" data-type="link" data-id="https://luxewindowworks.com/window-coverings-coeur-d-alene/">https://luxewindowworks.com/window-coverings-coeur-d-alene/</a></p>
-<p><a href="https://luxewindowworks.com/window-coverings-post-falls-id/" data-type="link" data-id="https://luxewindowworks.com/window-coverings-post-falls-id/">https://luxewindowworks.com/window-coverings-post-falls-id/</a></p>
-<p><a href="https://luxewindowworks.com/window-coverings-hayden-id/" data-type="link" data-id="https://luxewindowworks.com/window-coverings-hayden-id/">https://luxewindowworks.com/window-coverings-hayden-id/</a></p>
-<p><a href="https://luxewindowworks.com/window-coverings-rathdrum-id/" data-type="link" data-id="https://luxewindowworks.com/window-coverings-rathdrum-id/">https://luxewindowworks.com/window-coverings-rathdrum-id/</a></p>
+<p>Explore local window treatment guides for <a href="/areas/post-falls">Post Falls</a>, <a href="/areas/coeur-d-alene">Coeur d'Alene</a>, <a href="/areas/hayden">Hayden</a>, <a href="/areas/rathdrum">Rathdrum</a>, and <a href="/areas/sandpoint">Sandpoint, ID</a>.</p>
 <p>Installed by Luxe Window Works — based in Post Falls and serving Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint.</p>

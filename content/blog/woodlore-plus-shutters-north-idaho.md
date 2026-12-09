@@ -1,5 +1,6 @@
 ---
 title: "Woodlore Plus Shutters in North Idaho: Why Composite Beats Wood for Coeur d'Alene Homes"
+seoTitle: "Norman Woodlore Plus Composite Shutters Review | North Idaho"
 slug: woodlore-plus-shutters-north-idaho
 date: 2026-05-21T08:00:00-07:00
 dateModified: 2026-10-02T07:58:00-07:00

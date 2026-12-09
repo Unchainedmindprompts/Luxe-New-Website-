@@ -1,5 +1,6 @@
 ---
-title: "The Ultimate Shutter Guide for Northern Idaho Homes: Choosing the Right Frame, Material & Configuration"
+title: "How to Choose Plantation Shutters: Composite vs. Wood, Frames & Louver Sizes"
+seoTitle: "How to Choose Plantation Shutters: Frames, Louvers & Wood"
 slug: the-ultimate-shutter-guide-for-northern-idaho-homes-choosing-the-right-frame-material-configuration
 date: "2025-10-30T00:00:00-07:00"
 dateModified: "2026-02-21T00:00:00-07:00"

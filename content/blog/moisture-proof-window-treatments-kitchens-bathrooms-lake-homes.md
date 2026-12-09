@@ -1,5 +1,6 @@
 ---
 title: "Moisture-Proof Window Treatments for Kitchens, Bathrooms, and Lake Homes in Northern Idaho"
+seoTitle: "Best Moisture-Proof Blinds & Shades for Bathrooms & Kitchens"
 slug: moisture-proof-window-treatments-kitchens-bathrooms-lake-homes
 date: "2026-01-26T00:00:00.000Z"
 author: Mark Abplanalp

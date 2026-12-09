@@ -1,7 +1,7 @@
 ---
 title: "Moving Into a New Home? Nobody Warns You About the Window Coverings"
 slug: moving-into-a-new-home-window-coverings-north-idaho
-seoTitle: "Moving Into a New Home? Nobody Warns You About the Window Coverings"
+seoTitle: "New Home Window Treatments in Post Falls & CDA: Buyer Guide"
 date: "2026-08-02T00:00:00.000Z"
 dateModified: "2026-09-09"
 author: Mark Abplanalp

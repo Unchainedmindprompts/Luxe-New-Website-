@@ -1,7 +1,7 @@
 ---
 title: "How Much Do Hunter Douglas Window Treatments Cost?"
 slug: "how-much-do-hunter-douglas-window-treatments-cost"
-seoTitle: "How Much Do Hunter Douglas Window Treatments Cost? | Luxe Window Works"
+seoTitle: "How Much Do Hunter Douglas Window Treatments Cost? | Luxe"
 date: "2026-10-19T11:20:00-07:00"
 dateModified: "2026-10-21T10:46:00-07:00"
 author: "Mark Abplanalp"

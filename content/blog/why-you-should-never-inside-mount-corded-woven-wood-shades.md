@@ -1,5 +1,6 @@
 ---
 title: "Design Tip: Why You Should Never Inside-Mount a Waterfall Woven Wood Shade with Cords"
+seoTitle: "Inside vs. Outside Mount Woven Wood Shades: Avoid This Error"
 slug: why-you-should-never-inside-mount-corded-woven-wood-shades
 date: "2025-08-29T22:17:50.000Z"
 author: Mark Abplanalp

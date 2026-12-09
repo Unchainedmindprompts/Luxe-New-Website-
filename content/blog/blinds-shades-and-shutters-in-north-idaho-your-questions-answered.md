@@ -1,5 +1,6 @@
 ---
 title: "Blinds, Shades, and Shutters in North Idaho: Your Questions Answered"
+seoTitle: "Custom Blinds, Shades & Shutters FAQ: North Idaho Guide"
 slug: blinds-shades-and-shutters-in-north-idaho-your-questions-answered
 date: "2026-01-20T16:30:18.000Z"
 author: Mark Abplanalp

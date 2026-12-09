@@ -1,5 +1,6 @@
 ---
 title: Why High-Pressure Window Treatment Sales Hurt Homeowners (And How to Spot Them)
+seoTitle: "How to Spot High-Pressure Window Treatment Sales Quotes"
 slug: stop-selling-shades-like-youre-at-a-car-dealership-why-high-pressure-sales-hurt-homeowners-and-the-industry
 date: "2025-10-29T16:27:29.000Z"
 author: Mark Abplanalp

@@ -1,5 +1,6 @@
 ---
 title: "Roman Shades: The Complete Buyer's Guide for Northern Idaho Homes"
+seoTitle: "Custom Roman Shades Buyer's Guide for North Idaho Homes"
 slug: roman-shades-buyers-guide-northern-idaho
 date: "2026-04-13T00:00:00.000Z"
 dateModified: "2026-04-13"

@@ -1,7 +1,7 @@
 ---
 title: "Custom Window Coverings Near Post Falls and Coeur d'Alene: Why Local Expertise Makes All the Difference"
 slug: custom-window-coverings-near-post-falls-coeur-dalene-local-expertise
-seoTitle: "Custom Window Coverings Near Post Falls & Coeur d'Alene"
+seoTitle: "Custom Window Coverings Near Post Falls & Coeur d'Alene, ID"
 date: "2026-04-16T00:00:00.000Z"
 dateModified: "2026-04-16"
 author: Mark Abplanalp

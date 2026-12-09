@@ -1,7 +1,7 @@
 ---
 title: 'Designer Window Treatments in Coeur d'Alene and Post Falls: What "Custom" Actually Means'
 slug: designer-window-treatments-coeur-dalene-post-falls
-seoTitle: "Designer Window Treatments, Coeur d'Alene & Post Falls"
+seoTitle: "Designer Window Treatments in Coeur d'Alene & Post Falls"
 date: "2026-05-09T00:00:00.000Z"
 dateModified: "2026-05-09"
 author: Mark Abplanalp

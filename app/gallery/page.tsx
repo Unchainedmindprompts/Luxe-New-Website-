@@ -7,7 +7,7 @@ import { BUSINESS } from "@/lib/constants";
 import { LUXE_VIDEOS, videoRef } from "@/lib/videos";
 
 export const metadata: Metadata = {
-  title: "Our Work | Custom Window Treatment Projects",
+  title: "Installed Blinds, Shades & Shutters Gallery | Post Falls, ID",
   description:
     "Explore completed blinds, shades, shutters, and outdoor screen projects from 24 years in the window treatment business.",
   alternates: { canonical: `${BUSINESS.url}/gallery` },

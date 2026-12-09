@@ -1,5 +1,6 @@
 ---
 title: "How to Restring Blinds: The Complete DIY Guide from a Pro"
+seoTitle: "How to Restring Blinds: The Complete DIY Guide from a Pro"
 slug: how-to-restring-blinds-like-a-pro-step-by-step-guide
 date: "2025-10-01T03:45:56.000Z"
 author: Mark Abplanalp
@@ -20,7 +21,7 @@ wordCount: 1344
 <li><strong>Eco-Friendly:</strong> By repairing your existing blinds, you're keeping perfectly good materials out of a landfill.</li>
 <li><strong>Keeps Your Style:</strong> If you love the blinds you have—the color, the style, the way they match your décor—restringing them allows you to keep the look you already have.</li>
 </ul>
-<h2><strong>Gathering Your Tools to Restrin</strong>g Blinds</h2>
+<h2><strong>Gathering Your Tools to Restring Blinds</strong></h2>
 <p><a href="https://blindparts.com/" data-type="link" data-id="https://blindparts.com/">https://blindparts.com/</a></p>
 <p>Before you start, make sure you have everything you need. Having the right tools on hand will make the process much smoother.</p>
 <ul><li><strong>New Blind Cord:</strong> It's crucial to get the right thickness. Most blinds use a cord between 0.9mm and 1.8mm. A new spool is best so you have plenty to work with.</li>

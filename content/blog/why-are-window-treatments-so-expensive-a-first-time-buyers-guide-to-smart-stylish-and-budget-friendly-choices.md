@@ -1,5 +1,6 @@
 ---
 title: "Why Are Window Treatments So Expensive? How to Get the Right Fit for Your Budget"
+seoTitle: "Why Are Custom Window Treatments So Expensive? Budget Guide"
 slug: why-are-window-treatments-so-expensive-a-first-time-buyers-guide-to-smart-stylish-and-budget-friendly-choices
 date: "2025-10-31T16:35:52.000Z"
 dateModified: "2026-09-09"

@@ -1,5 +1,6 @@
 ---
-title: "The Layered Luxe Look: Combining Shutters with Motorized Shades for Ultimate Light Control and Energy Efficiency"
+title: "Can You Layer Plantation Shutters With Blackout or Motorized Shades?"
+seoTitle: "Layering Plantation Shutters With Motorized Blackout Shades"
 slug: layered-shutters-motorized-shades-for-northern-idaho-homes
 date: "2025-10-16T14:36:46.000Z"
 author: Mark Abplanalp
@@ -66,11 +67,7 @@ wordCount: 2091
 <p>It's not the cheapest window treatment option. But if you're building or remodeling a home in Coeur d'Alene or Post Falls and you're serious about design <em>and</em> performance, it's the smartest one.</p>
 <p><strong>Ready to stop compromising? Schedule your free in-home con</strong><a href="https://luxewindowworks.com/explore-motorized-shades-plantation-shutters-have-a-question-lets-start-the-conversation/" data-type="link" data-id="https://luxewindowworks.com/explore-motorized-shades-plantation-shutters-have-a-question-lets-start-the-conversation/">https://luxewindowworks.com/explore-motorized-shades-plantation-shutters-have-a-question-lets-start-the-conversation/</a><strong>sultation and let's design a layered solution that works for your home, your windows, and your life in Northern Idaho.</strong></p>
 <p><strong>Proudly serving Northern Idaho! </strong></p>
-<p><a href="https://luxewindowworks.com/window-coverings-sandpoint-id/" data-type="link" data-id="https://luxewindowworks.com/window-coverings-sandpoint-id/">https://luxewindowworks.com/window-coverings-sandpoint-id/</a></p>
-<p><a href="https://luxewindowworks.com/window-coverings-coeur-d-alene/" data-type="link" data-id="https://luxewindowworks.com/window-coverings-coeur-d-alene/">https://luxewindowworks.com/window-coverings-coeur-d-alene/</a></p>
-<p><a href="https://luxewindowworks.com/window-coverings-post-falls-id/" data-type="link" data-id="https://luxewindowworks.com/window-coverings-post-falls-id/">https://luxewindowworks.com/window-coverings-post-falls-id/</a></p>
-<p><a href="https://luxewindowworks.com/window-coverings-hayden-id/" data-type="link" data-id="https://luxewindowworks.com/window-coverings-hayden-id/">https://luxewindowworks.com/window-coverings-hayden-id/</a></p>
-<p><a href="https://luxewindowworks.com/window-coverings-rathdrum-id/" data-type="link" data-id="https://luxewindowworks.com/window-coverings-rathdrum-id/">https://luxewindowworks.com/window-coverings-rathdrum-id/</a></p>
+<p>Explore local window treatment guides for <a href="/areas/post-falls">Post Falls</a>, <a href="/areas/coeur-d-alene">Coeur d'Alene</a>, <a href="/areas/hayden">Hayden</a>, <a href="/areas/rathdrum">Rathdrum</a>, and <a href="/areas/sandpoint">Sandpoint, ID</a>.</p>
 <p><strong>Luxe's Favorite Brands! </strong></p>
 <p><a href="https://www.lafvb.com/" data-type="link" data-id="https://www.lafvb.com/">https://www.lafvb.com/</a></p>
 <p><a href="https://two-usa.com/" data-type="link" data-id="https://two-usa.com/">https://two-usa.com/</a></p>

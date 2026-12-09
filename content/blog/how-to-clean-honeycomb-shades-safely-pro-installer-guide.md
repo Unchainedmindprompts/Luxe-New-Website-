@@ -1,5 +1,6 @@
 ---
-title: "How to Clean Honeycomb Shades: The Complete Guide from a Pro Installer"
+title: "How to Clean Honeycomb (Cellular) Shades Safely: An Installer's Guide"
+seoTitle: "How to Clean Honeycomb & Cellular Shades Safely (Pro Guide)"
 slug: how-to-clean-honeycomb-shades-safely-pro-installer-guide
 date: "2025-08-24T18:17:35.000Z"
 author: Mark Abplanalp

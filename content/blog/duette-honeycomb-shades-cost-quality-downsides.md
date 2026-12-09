@@ -1,7 +1,7 @@
 ---
 title: "Duette Honeycomb Shades: Cost, Quality, and the Downsides"
 slug: "duette-honeycomb-shades-cost-quality-downsides"
-seoTitle: "Duette Honeycomb Shades: Cost, Quality, Downsides | Luxe Window Works"
+seoTitle: "Duette Honeycomb Shades: Cost, Quality & Downsides | Luxe"
 date: "2026-11-05T09:30:00-08:00"
 dateModified: "2026-11-05T09:30:00-08:00"
 author: "Mark Abplanalp"

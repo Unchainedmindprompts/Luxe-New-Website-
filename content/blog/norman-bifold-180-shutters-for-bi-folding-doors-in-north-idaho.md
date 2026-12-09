@@ -1,5 +1,6 @@
 ---
-title: Why the Norman® Shutter BiFold 180 Is the Perfect Solution for Bi-Folding Doors
+title: "Shutters for Bi-Fold & Sliding Patio Doors: Norman BiFold 180 Guide"
+seoTitle: "Norman BiFold 180 Shutters for Patio & Bi-Fold Doors | ID"
 slug: norman-bifold-180-shutters-for-bi-folding-doors-in-north-idaho
 date: "2025-08-29T22:31:14.000Z"
 author: Mark Abplanalp
@@ -51,4 +52,3 @@ wordCount: 1357
 <p>Ready to see how the Norman® BiFold 180 can transform your space? Contact us today to schedule your personalized consultation.</p>
 <p>&nbsp;</p>
 <p><a href="https://normanusa.com/window-treatments/shutters/" data-type="link" data-id="https://normanusa.com/window-treatments/shutters/">https://normanusa.com/window-treatments/shutters/</a></p>
-<p>https://luxewindowworks.com/trends-in-window-coverings-2025/</p>

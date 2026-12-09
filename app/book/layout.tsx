@@ -7,13 +7,13 @@ const DESCRIPTION =
   "Schedule your free in-home window treatment consultation in Post Falls, Coeur d'Alene, Hayden, Rathdrum, or Sandpoint, ID. 24 years consulting, designing, and installing — no showroom markup, no pressure.";
 
 export const metadata: Metadata = {
-  title: "Book a Free Consultation | Luxe Window Works",
+  title: "Free In-Home Blinds & Shades Quote in Post Falls & CDA | Luxe",
   description: DESCRIPTION,
   alternates: {
     canonical: PAGE_URL,
   },
   openGraph: {
-    title: "Book a Free Consultation | Luxe Window Works",
+    title: "Free In-Home Blinds & Shades Quote in Post Falls & CDA | Luxe",
     description:
       "Schedule your free in-home window treatment consultation in Post Falls, Coeur d'Alene, Hayden, Rathdrum, or Sandpoint, ID — 24 years of hands-on expertise.",
     url: PAGE_URL,
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Book a Free Consultation | Luxe Window Works",
+    title: "Free In-Home Blinds & Shades Quote in Post Falls & CDA | Luxe",
     description:
       "Schedule your free in-home window treatment consultation in Post Falls, Coeur d'Alene, Hayden, Rathdrum, or Sandpoint, ID.",
     images: [`${BUSINESS.url}/images/hero-modern-living.webp`],

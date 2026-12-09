@@ -22,7 +22,7 @@
 export interface ArticlePathway {
   heading: string;
   body: string;
-  productHref: "/products/blinds" | "/products/motorization" | "/products/roller-shades" | "/products/cellular-shades" | "/products/hunter-douglas" | "/products/roman-shades";
+  productHref: "/products/blinds" | "/products/shutters" | "/products/motorization" | "/products/roller-shades" | "/products/cellular-shades" | "/products/hunter-douglas" | "/products/roman-shades";
   productLabel: string;
   bookHref: "/book";
   bookLabel: string;
@@ -177,6 +177,28 @@ export const ARTICLE_PATHWAYS: Record<string, ArticlePathway> = {
     bookLabel: "Request a free in-home consultation",
     placement: "bottom-only",
   },
+  "how-much-do-plantation-shutters-cost-post-falls-coeur-dalene": {
+    heading: "Want an honest written quote for your actual windows?",
+    body: "We bring Norman Woodlore Plus composite and hardwood shutter samples to your home, measure every opening, and price your project without retail showroom markup. The consultation is free.",
+    productHref: "/products/shutters",
+    productLabel: "Explore plantation shutters",
+    bookHref: "/book",
+    bookLabel: "Request a free in-home quote",
+    areaHref: "/areas/post-falls",
+    areaLabel: "Custom shutters & blinds in Post Falls",
+    placement: "after-content",
+  },
+  "custom-blinds-vs-big-box-store-blinds-north-idaho": {
+    heading: "Want to compare custom slat samples in your own daylight?",
+    body: "Hold 2.5-inch composite, wood, and SmartPrivacy samples up against your trim and see what custom blinds actually cost without showroom rent. The consultation is free.",
+    productHref: "/products/blinds",
+    productLabel: "Explore custom blinds",
+    bookHref: "/book",
+    bookLabel: "Request a free in-home quote",
+    areaHref: "/areas/post-falls",
+    areaLabel: "Custom blinds & shades in Post Falls",
+    placement: "after-content",
+  },
 };
 
 export const PRODUCT_DECISION_ARTICLES: Record<
@@ -185,24 +207,28 @@ export const PRODUCT_DECISION_ARTICLES: Record<
 > = {
   blinds: [
     {
-      title: "Faux Wood vs. Composite Blinds: Which Holds Up Better in Northern Idaho?",
+      title: "Custom Blinds vs. Big-Box Store Blinds: What’s the Real Difference?",
+      slug: "custom-blinds-vs-big-box-store-blinds-north-idaho",
+    },
+    {
+      title: "Composite vs. Faux Wood Blinds: Which Holds Up Better in Real Heat & Sun?",
       slug: "faux-wood-vs-composite-blinds-which-holds-up-better-in-northern-idaho",
     },
     {
-      title: "Why Are Window Treatments So Expensive?",
+      title: "2.5-Inch vs. 2-Inch Wood & Faux Wood Blinds: Which Looks Better?",
+      slug: "2-5-inch-wood-vs-2-inch-blinds-the-smarter-upgrade-for-idaho-homes",
+    },
+    {
+      title: "Why Are Window Treatments So Expensive? How to Fit Your Budget",
       slug: "why-are-window-treatments-so-expensive-a-first-time-buyers-guide-to-smart-stylish-and-budget-friendly-choices",
     },
     {
-      title: "How Much Do Hunter Douglas Window Treatments Cost?",
-      slug: "how-much-do-hunter-douglas-window-treatments-cost",
+      title: "Alta vs. Hunter Douglas: Which Belongs in Your Home?",
+      slug: "alta-vs-hunter-douglas",
     },
     {
       title: "What Blinds Are Better Than Hunter Douglas?",
       slug: "what-blinds-are-better-than-hunter-douglas",
-    },
-    {
-      title: "Does Costco Sell Hunter Douglas Shades?",
-      slug: "does-costco-sell-hunter-douglas",
     },
   ],
   motorization: [
@@ -279,19 +305,23 @@ export const PRODUCT_DECISION_ARTICLES: Record<
   ],
   shutters: [
     {
-      title: "The Hidden Value of Plantation Shutters in Northern Idaho Homes",
+      title: "What Drives Plantation Shutter Cost in Post Falls & Coeur d'Alene? (Composite vs. Wood)",
+      slug: "how-much-do-plantation-shutters-cost-post-falls-coeur-dalene",
+    },
+    {
+      title: "Are Plantation Shutters Worth It for North Idaho Homes? Value, Privacy & Resale",
       slug: "the-hidden-value-of-plantation-shutters-in-northern-idaho-homes",
     },
     {
-      title: "The Ultimate Shutter Guide for Northern Idaho Homes: Choosing the Right Frame, Material & Configuration",
+      title: "How to Choose Plantation Shutters: Composite vs. Wood, Frames & Louver Sizes",
       slug: "the-ultimate-shutter-guide-for-northern-idaho-homes-choosing-the-right-frame-material-configuration",
     },
     {
-      title: "Woodlore Plus Shutters in North Idaho: Why Composite Beats Wood for Coeur d'Alene Homes",
+      title: "Woodlore Plus Shutters in North Idaho: Why Composite Beats Wood",
       slug: "woodlore-plus-shutters-north-idaho",
     },
     {
-      title: "Norman Shutters in North Idaho: Premium Craftsmanship from Luxe Window Works",
+      title: "Norman Plantation Shutters in Post Falls & Coeur d'Alene: Complete Lineup",
       slug: "norman-shutters-in-north-idaho-premium-craftsmanship-from-luxe-window-works",
     },
   ],
@@ -331,58 +361,62 @@ export const PRODUCT_DECISION_ARTICLES: Record<
   ],
   "solar-shades": [
     {
+      title: "Cheap vs. Performance Solar Shade Fabrics: What Actually Blocks Heat & Glare?",
+      slug: "why-performance-solar-shade-fabrics-are-worth-every-penny-a-window-pros-honest-take",
+    },
+    {
+      title: "Dark vs. Light Solar Shades: Why Mermet KoolBlack Keeps Your View Clear",
+      slug: "mermet-koolblack-solar-screens-for-coeur-dalene-homes",
+    },
+    {
+      title: "How to Stop Sun Fading on Wood Floors, Furniture & Timber Homes in North Idaho",
+      slug: "stop-sun-fading-in-north-idaho-log-homes-with-uv-shades",
+    },
+    {
       title: "How Much Do Hunter Douglas Window Treatments Cost?",
       slug: "how-much-do-hunter-douglas-window-treatments-cost",
-    },
-    {
-      title: "What Blinds Are Better Than Hunter Douglas?",
-      slug: "what-blinds-are-better-than-hunter-douglas",
-    },
-    {
-      title: "Does Costco Sell Hunter Douglas Shades?",
-      slug: "does-costco-sell-hunter-douglas",
     },
   ],
   "banded-shades": [
     {
-      title: "How Much Do Hunter Douglas Window Treatments Cost?",
-      slug: "how-much-do-hunter-douglas-window-treatments-cost",
+      title: "Lafayette Allure Transitional (Banded) Shades for North Idaho Homes",
+      slug: "lafayette-allure-transitional-shades-for-coeur-dalene-homes",
     },
     {
-      title: "What Blinds Are Better Than Hunter Douglas?",
-      slug: "what-blinds-are-better-than-hunter-douglas",
+      title: "Best Modern Window Shades for Coeur d’Alene & Post Falls Homes",
+      slug: "top-modern-window-shades-for-coeur-dalene-homes",
     },
     {
-      title: "Does Costco Sell Hunter Douglas Shades?",
-      slug: "does-costco-sell-hunter-douglas",
+      title: "Alta vs. Hunter Douglas: Which Belongs in Your Home?",
+      slug: "alta-vs-hunter-douglas",
     },
   ],
   "roman-shades": [
     {
+      title: "Roman Shades: The Complete Buyer's Guide for Northern Idaho Homes",
+      slug: "roman-shades-buyers-guide-northern-idaho",
+    },
+    {
+      title: "Are Hunter Douglas Silhouette Shades Worth It?",
+      slug: "are-hunter-douglas-silhouette-shades-worth-it",
+    },
+    {
       title: "How Much Do Hunter Douglas Window Treatments Cost?",
       slug: "how-much-do-hunter-douglas-window-treatments-cost",
-    },
-    {
-      title: "What Blinds Are Better Than Hunter Douglas?",
-      slug: "what-blinds-are-better-than-hunter-douglas",
-    },
-    {
-      title: "Does Costco Sell Hunter Douglas Shades?",
-      slug: "does-costco-sell-hunter-douglas",
     },
   ],
   "exterior-solar-shades": [
     {
-      title: "How Much Do Hunter Douglas Window Treatments Cost?",
-      slug: "how-much-do-hunter-douglas-window-treatments-cost",
+      title: "Lockable Exterior Aluminum Shutters for 4-Season Patios in North Idaho",
+      slug: "lockable-aluminum-shutters-for-4-season-patios-in-north-idaho",
     },
     {
-      title: "What Blinds Are Better Than Hunter Douglas?",
-      slug: "what-blinds-are-better-than-hunter-douglas",
+      title: "Cheap vs. Performance Solar Shade Fabrics: What Actually Blocks Heat & Glare?",
+      slug: "why-performance-solar-shade-fabrics-are-worth-every-penny-a-window-pros-honest-take",
     },
     {
-      title: "Does Costco Sell Hunter Douglas Shades?",
-      slug: "does-costco-sell-hunter-douglas",
+      title: "How to Stop Sun Fading on Wood Floors, Furniture & Timber Homes in North Idaho",
+      slug: "stop-sun-fading-in-north-idaho-log-homes-with-uv-shades",
     },
   ],
   "specialty-shades": [

@@ -1,5 +1,6 @@
 ---
 title: How to Measure and Install Plantation Shutters Like a Pro
+seoTitle: "How to Measure and Install Plantation Shutters Like a Pro"
 slug: how-to-measure-and-install-plantation-shutters-like-a-pro
 date: "2025-08-27T15:15:47.000Z"
 author: Mark Abplanalp

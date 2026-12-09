@@ -1,5 +1,6 @@
 ---
-title: "Making a New House a Home: Your Guide to Window Coverings for New Construction in Coeur d'Alene &amp; Rathdrum"
+title: "Window Coverings for New Construction Homes in Post Falls, Rathdrum & CDA"
+seoTitle: "Window Treatments for New Construction in Post Falls & CDA"
 slug: window-coverings-for-new-construction-in-coeur-dalene-rathdrum
 date: "2025-09-01T14:31:50.000Z"
 dateModified: "2026-03-15"
