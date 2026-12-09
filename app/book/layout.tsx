@@ -4,7 +4,7 @@ import { BUSINESS } from "@/lib/constants";
 
 const PAGE_URL = `${BUSINESS.url}/book`;
 const DESCRIPTION =
-  "Schedule your free in-home window treatment consultation with us. 24 years consulting, designing, and installing. Serving North Idaho, Seattle's Eastside, and the Salt Lake area — no pressure.";
+  "Schedule your free in-home window treatment consultation in Post Falls, Coeur d'Alene, Hayden, Rathdrum, or Sandpoint, ID. 24 years consulting, designing, and installing — no showroom markup, no pressure.";
 
 export const metadata: Metadata = {
   title: "Book a Free Consultation | Luxe Window Works",
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Book a Free Consultation | Luxe Window Works",
     description:
-      "Schedule your free in-home window treatment consultation with us. Serving North Idaho, Seattle's Eastside, and the Salt Lake area, with 24 years of hands-on expertise.",
+      "Schedule your free in-home window treatment consultation in Post Falls, Coeur d'Alene, Hayden, Rathdrum, or Sandpoint, ID — 24 years of hands-on expertise.",
     url: PAGE_URL,
     type: "website",
     images: [
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Book a Free Consultation | Luxe Window Works",
     description:
-      "Schedule your free in-home window treatment consultation with us. Serving North Idaho, Seattle's Eastside, and the Salt Lake area.",
+      "Schedule your free in-home window treatment consultation in Post Falls, Coeur d'Alene, Hayden, Rathdrum, or Sandpoint, ID.",
     images: [`${BUSINESS.url}/images/hero-modern-living.webp`],
   },
   robots: {

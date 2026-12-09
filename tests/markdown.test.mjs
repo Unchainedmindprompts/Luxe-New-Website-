@@ -28,8 +28,6 @@ const ALL_INDEXABLE_ROUTES = [
   ...Object.keys(productPages).map((s) => `/products/${s}`),
   "/areas",
   ...SERVICE_AREAS.map((a) => `/areas/${a.slug}`),
-  "/eastside",
-  "/utah",
   ...SERVICE_AREAS.map((a) => `/hunter-douglas-${a.slug}`),
   "/book",
   "/contact",
@@ -41,8 +39,8 @@ const ALL_INDEXABLE_ROUTES = [
   ...blogIndex.map((p) => `/blog/${p.slug}`),
 ];
 
-test("all 125 indexable routes render 200 Markdown with YAML frontmatter and H1", () => {
-  assert.equal(ALL_INDEXABLE_ROUTES.length, 125, "expected 125 indexable routes");
+test("all 93 indexable routes render 200 Markdown with YAML frontmatter and H1", () => {
+  assert.equal(ALL_INDEXABLE_ROUTES.length, 93, "expected 93 indexable routes");
 
   for (const route of ALL_INDEXABLE_ROUTES) {
     assert.equal(isNegotiablePath(route), true, `${route} must be negotiable`);

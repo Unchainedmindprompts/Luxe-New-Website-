@@ -63,7 +63,7 @@ export const productPages: Record<string, ProductPageData> = {
     name: "Blinds",
     image: "/images/wood-blinds.jpeg",
     headline: "Custom Blinds in Coeur d’Alene & Post Falls.",
-    subheadline: "Real wood, faux wood, and composite blinds — matched to the right room so they look sharp and stay straight for years. Custom-fit and professionally installed across North Idaho, Seattle's Eastside, and the Salt Lake area.",
+    subheadline: "Real wood, faux wood, and composite blinds — matched to the right room so they look sharp and stay straight for years. Custom-fit and professionally installed across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint.",
     problem: "Most blinds don't fail because blinds are a bad product — they fail because the wrong material went into the wrong room. Big-box stores sell one-size-fits-all faux wood and let you sort out the rest. Then a few seasons later, the slats on that big south-facing window have bowed in the heat, the budget vinyl has yellowed, or real wood blinds in the bathroom have swelled and stopped tilting. North Idaho is especially hard on the wrong choice: freezing dry winters, intense summer sun on lake-facing glass, and 60-degree temperature swings between January and July.",
     solution: "The fix is matching the material to the window. Faux wood blinds (PVC or vinyl) are lightweight and shrug off moisture — the right call for bathrooms, kitchens, and standard windows. Composite blinds (wood fiber blended with polymer) are heavier and more rigid, holding their shape under heat and UV on large, sunny windows where faux wood would eventually sag. Real wood blinds deliver the warmth and natural grain nothing else matches, ideal for dry living rooms and bedrooms. We carry premium lines from Norman, Alta, and Lafayette, in 2-inch and 2.5-inch slat sizes, with cordless and child-safe lift options. Every set is custom-measured to your exact opening and installed precisely.",
     expertInsight: "After 24 years installing blinds across the Pacific Northwest, here's what I tell every client: the slickest catalog photo doesn't matter if the material is wrong for your window. I've pulled faux wood blinds out of west-facing living rooms that developed a visible bow after just 3-5 summers — the PVC softens in the heat and gravity does the rest. On those big, bright windows I steer people to composite; I've taken composite slats out after 10-plus summers of direct sun and they were still dead straight. For bathrooms and kitchens it flips — faux wood's moisture resistance is unbeatable and you won't overload the lift mechanism with weight. And one upgrade most people overlook: 2.5-inch slats instead of the standard 2-inch. Fewer, wider slats mean a clearer view, a lower stack height when raised (2-3 more inches of exposed glass), and a clean, plantation-shutter look at a fraction of the cost.",
@@ -133,7 +133,7 @@ export const productPages: Record<string, ProductPageData> = {
       },
     ],
     metaTitle: "Custom Wood, Faux Wood & Composite Blinds in Coeur d'Alene & Post Falls, ID | Luxe Window Works",
-    metaDescription: "Custom wood, faux wood, and composite blinds measured and installed for your home. We bring samples to you. Free in-home consultation in North Idaho, on Seattle's Eastside, and in the Salt Lake area.",
+    metaDescription: "Custom wood, faux wood, and composite blinds measured and installed for your home. We bring samples to you. Free in-home consultation across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint.",
   },
   "cellular-shades": {
     slug: "cellular-shades",
@@ -209,8 +209,8 @@ export const productPages: Record<string, ProductPageData> = {
         answer: "Yes, in two ways. Lighter colors reflect more heat back into the room during winter, which can slightly reduce their insulating benefit. Darker colors absorb more solar heat in summer, which can be an advantage or drawback depending on the window's orientation. More practically: lighter fabrics show dust more readily. For Northern Idaho homes with intense sun exposure, a mid-tone fabric in the color family that works with your interior is usually the best balance of performance and maintenance.",
       },
     ],
-    metaTitle: "Cellular Honeycomb Shades in Coeur d'Alene, Post Falls & Utah | Luxe Window Works",
-    metaDescription: "Custom cellular honeycomb shades for homes in North Idaho, on Seattle's Eastside, and in the Salt Lake area. Insulation at the glass, measured and installed by us. Free in-home consultation.",
+    metaTitle: "Cellular Honeycomb Shades in Post Falls & Coeur d'Alene, ID | Luxe Window Works",
+    metaDescription: "Custom cellular honeycomb shades for homes across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint. Insulation at the glass, measured and installed by us. Free in-home consultation.",
   },
   "solar-shades": {
     slug: "solar-shades",
@@ -284,8 +284,8 @@ export const productPages: Record<string, ProductPageData> = {
         answer: "Very well. Solar shade fabrics are typically woven from fiberglass or polyester coated to resist UV degradation — the same sun that damages your floors won't break down the fabric. Northern Idaho's freeze-thaw cycles don't affect them the way they affect wood products. The bigger maintenance consideration is dust: in drier summer months, a light vacuuming with a brush attachment every few months keeps them looking sharp.",
       },
     ],
-    metaTitle: "Custom Solar Shades in Coeur d'Alene, Post Falls & Salt Lake | Luxe Window Works",
-    metaDescription: "Custom solar shades for lake homes and bright west-facing glass. Cut glare, UV, and heat gain while keeping your view. Free consultation in North Idaho, on Seattle's Eastside, and in the Salt Lake area.",
+    metaTitle: "Custom Solar Shades in Post Falls & Coeur d'Alene, ID | Luxe Window Works",
+    metaDescription: "Custom solar shades for lake homes and bright west-facing glass. Cut glare, UV, and heat gain while keeping your view. Free consultation across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint.",
   },
   "roller-shades": {
     slug: "roller-shades",
@@ -361,8 +361,8 @@ export const productPages: Record<string, ProductPageData> = {
         answer: "Light dusting with a soft brush or vacuum brush attachment handles most routine maintenance. For spot cleaning, blot — don't scrub — with a lightly dampened cloth and mild soap. Never soak the fabric or submerge it in water, which can damage the finish and corrode the roller hardware. The specialty textured fabrics we carry are all treated for durability, but professional cleaning is worth considering for heavily soiled shades rather than risking damage with DIY methods.",
       },
     ],
-    metaTitle: "Custom Roller & Blackout Shades in Coeur d'Alene, Post Falls & Utah | Luxe Window Works",
-    metaDescription: "Custom roller shades for homes in North Idaho, on Seattle's Eastside, and in the Salt Lake area. Precise measurement, premium fabrics, and professional installation. Free in-home consultation.",
+    metaTitle: "Custom Roller & Blackout Shades in Post Falls & Coeur d'Alene, ID | Luxe Window Works",
+    metaDescription: "Custom roller shades for homes across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint. Precise measurement, premium fabrics, and professional installation. Free in-home consultation.",
   },
   "banded-shades": {
     slug: "banded-shades",
@@ -428,8 +428,8 @@ export const productPages: Record<string, ProductPageData> = {
         answer: "Yes, and motorization pairs especially well with banded shades because the adjustment is so nuanced. Manually finding the exact alignment where the bands are perfectly open or closed requires a little practice. With motorization, you set the precise positions once — fully open, privacy mode, fully closed — and recall them with one tap. It removes any guesswork and makes the light-control flexibility that defines banded shades effortless to use every day.",
       },
     ],
-    metaTitle: "Banded & Zebra Shades in Coeur d'Alene, Post Falls & Salt Lake | Luxe Window Works",
-    metaDescription: "Custom banded (zebra) shades for homes in North Idaho, on Seattle's Eastside, and in the Salt Lake area. Flexible light control with a modern look. Free in-home consultation.",
+    metaTitle: "Banded & Zebra Shades in Post Falls & Coeur d'Alene, ID | Luxe Window Works",
+    metaDescription: "Custom banded (zebra) shades for homes across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint. Flexible light control with a modern look. Free in-home consultation.",
   },
   "roman-shades": {
     slug: "roman-shades",
@@ -495,8 +495,8 @@ export const productPages: Record<string, ProductPageData> = {
         answer: "Roman shades involve a fabric and a mechanical lift system, which means the fabric will show wear before composite or aluminum products do. That said, quality Roman shades from reputable manufacturers last 10–15 years with normal use. The failure points are typically the lift cords and the lining — both repairable. The fabric itself, if it's a quality woven or linen-type material, holds up well. Where Roman shades genuinely underperform hard blinds is in high-humidity rooms like bathrooms; for those spaces, a moisture-resistant alternative is a smarter call.",
       },
     ],
-    metaTitle: "Custom Roman & Sheer Shades in Coeur d'Alene, Post Falls & Utah | Luxe Window Works",
-    metaDescription: "Custom Roman shades for homes in North Idaho, on Seattle's Eastside, and in the Salt Lake area. Premium fabrics, expert installation. Free in-home consultation.",
+    metaTitle: "Custom Roman & Sheer Shades in Post Falls & Coeur d'Alene, ID | Luxe Window Works",
+    metaDescription: "Custom Roman shades for homes across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint. Premium fabrics, expert installation. Free in-home consultation.",
   },
   "shutters": {
     slug: "shutters",
@@ -627,7 +627,7 @@ export const productPages: Record<string, ProductPageData> = {
       "Large or hard-to-reach openings where motorized operation helps",
       "Homeowners who want fabric shading they can retract when conditions allow",
     ],
-    localContext: "Luxe Window Works serves North Idaho, Seattle's Eastside, and the Salt Lake area. For a lake-facing window or a covered outdoor space, we assess the actual exposure and mounting conditions rather than using one fabric or system everywhere. Your quote follows a review of the opening, fabric, hardware, power, and controls.",
+    localContext: "Luxe Window Works serves Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint. For a lake-facing window or a covered outdoor space, we assess the actual exposure and mounting conditions rather than using one fabric or system everywhere. Your quote follows a review of the opening, fabric, hardware, power, and controls.",
     faqs: [
       {
         question: "How are exterior solar shades different from interior solar shades?",
@@ -647,7 +647,7 @@ export const productPages: Record<string, ProductPageData> = {
       },
       {
         question: "Do you install exterior shades for Coeur d’Alene patios and covered decks?",
-        answer: "Yes. We offer free in-home consultations, custom measurements, and professional exterior shade installation in North Idaho, on Seattle's Eastside, and in the Salt Lake area. We check the opening, mounting surfaces, exposure, and how you use the outdoor space. Fabric shades can help manage sun, glare, and daytime privacy; insect screening depends on the fabric and side-guide configuration, and rain protection should not be assumed.",
+        answer: "Yes. We offer free in-home consultations, custom measurements, and professional exterior shade installation across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint. We check the opening, mounting surfaces, exposure, and how you use the outdoor space. Fabric shades can help manage sun, glare, and daytime privacy; insect screening depends on the fabric and side-guide configuration, and rain protection should not be assumed.",
       },
       {
         question: "How much UV do exterior solar shades block?",
@@ -655,7 +655,7 @@ export const productPages: Record<string, ProductPageData> = {
       },
     ],
     metaTitle: "Exterior Solar & Patio Shades in Coeur d'Alene & Post Falls, ID | Luxe Window Works",
-    metaDescription: "Custom exterior and patio shades in North Idaho, on Seattle's Eastside, and in the Salt Lake area. Compare Corradi and TWO Shadesol with free in-home guidance, measuring, and installation.",
+    metaDescription: "Custom exterior and patio shades across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint. Compare Corradi and TWO Shadesol with free in-home guidance, measuring, and installation.",
   },
   "motorization": {
     slug: "motorization",
@@ -664,7 +664,7 @@ export const productPages: Record<string, ProductPageData> = {
       idSlug: "video-motorization-overview",
       youtubeId: "BTVQo6bRGEw",
       title: "Motorized Window Treatments — Luxe Window Works",
-      description: "See motorized window treatments in action — installed by Luxe Window Works in Northern Idaho. One tap controls every shade in the room. Battery-powered motors, no hardwiring required. Serving North Idaho, Seattle's Eastside, and the Salt Lake area.",
+      description: "See motorized window treatments in action — installed by Luxe Window Works in Northern Idaho. One tap controls every shade in the room. Battery-powered motors, no hardwiring required. Serving Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint.",
       uploadDate: "2025-08-30T00:00:00-07:00",
       duration: "PT53S",
     },
@@ -672,7 +672,7 @@ export const productPages: Record<string, ProductPageData> = {
       idSlug: "video-motorization-2025-08-22",
       youtubeId: "nY_XVjk9Bco",
       title: "The Dog Days Of Summer!",
-      description: "Motorized window shades from Luxe Window Works. Push-button operation, no cords, safe for kids and pets, and perfect for hard-to-reach windows. Serving North Idaho, Seattle's Eastside, and the Salt Lake area. Free in-home consultations and 24 years consulting, designing, and installing window treatments.",
+      description: "Motorized window shades from Luxe Window Works. Push-button operation, no cords, safe for kids and pets, and perfect for hard-to-reach windows. Serving Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint. Free in-home consultations and 24 years consulting, designing, and installing window treatments.",
       uploadDate: "2025-08-22T00:00:00-07:00",
       duration: "PT9S",
     },
@@ -729,7 +729,7 @@ export const productPages: Record<string, ProductPageData> = {
     },
     faqs: [
       {"question": "How much do motorized blinds and shades cost with installation?", "answer": "The total depends on your window sizes, shade style, motor, and controls. During your free consultation we compare select products supplied through Premier Blinds & Shades with cordless or motorized operation. Consultation, measurements, and installation are included; sales tax and any applicable shipping or tariff surcharges are additional. Hunter Douglas, Alta, and Norman are quoted separately."},
-      {"question": "Do you offer Hunter Douglas PowerView motorized shades?", "answer": "Yes. Luxe Window Works is a Hunter Douglas dealer serving North Idaho, Seattle's Eastside, and the Salt Lake area. We help you choose compatible shades, power options, and controls, then handle professional measurements and installation. PowerView products and any required accessories receive a separate quote during your free consultation."},
+      {"question": "Do you offer Hunter Douglas PowerView motorized shades?", "answer": "Yes. Luxe Window Works is a Hunter Douglas dealer serving Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint. We help you choose compatible shades, power options, and controls, then handle professional measurements and installation. PowerView products and any required accessories receive a separate quote during your free consultation."},
 
       {
         // Buyers search this product under five different names and the page
@@ -759,7 +759,7 @@ export const productPages: Record<string, ProductPageData> = {
         answer: "Check the battery or power supply and follow the manufacturer’s troubleshooting instructions. Manual operation is not available on every motorized shade, so do not force it by hand. Contact Luxe for help with a system we installed; we can identify the issue and review the applicable manufacturer warranty.",
       },
     ],
-    metaTitle: "Motorized Window Shades & Blinds in Coeur d'Alene, Post Falls & Park City | Luxe Window Works",
+    metaTitle: "Motorized Window Shades & Blinds in Post Falls & Coeur d'Alene, ID | Luxe Window Works",
     metaDescription: "Motorized shades, blinds, and drapery installed across Coeur d'Alene, Post Falls, Hayden, Rathdrum, and Sandpoint. We program the system in your home. Free in-home consultation.",
   },
 };

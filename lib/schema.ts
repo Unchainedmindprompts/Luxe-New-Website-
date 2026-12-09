@@ -43,7 +43,7 @@ export const businessEntity = {
   legalName: BUSINESS.legalName,
   url: BUSINESS.url,
   description:
-    "Custom window treatment consultation, design, and installation. Free in-home consultations across North Idaho, Seattle's Eastside, and the Salt Lake area. Blinds, cellular shades, solar shades, roller shades, Roman shades, banded shades, plantation shutters, exterior solar shades, and smart home motorization.",
+    "Custom blinds, shades, plantation shutters, exterior solar shades, and motorized window treatments headquartered in Post Falls, Idaho. Free in-home consultations and professional installation across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint — backed by 24 years of experience and our Lifetime Installation Guarantee.",
   foundingDate: BUSINESS.foundingYear,
   publicAccess: BUSINESS.publicAccess,
   telephone: BUSINESS.phoneE164,
@@ -105,7 +105,7 @@ export const businessEntity = {
       telephone: BUSINESS.phoneE164,
       email: BUSINESS.email,
       url: `${BUSINESS.url}/contact`,
-      areaServed: ["ID", "WA", "UT"],
+      areaServed: ["ID"],
       availableLanguage: ["en"],
     },
   ],
@@ -196,7 +196,7 @@ export const websiteEntity = {
   url: BUSINESS.url,
   name: BUSINESS.name,
   description:
-    "Custom window treatments — blinds, shades, shutters, and motorized systems. Free in-home consultation in North Idaho, on Seattle's Eastside, and in the Salt Lake area.",
+    "Custom blinds, window shades, plantation shutters, and motorized window treatments in Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint, Idaho. Free in-home consultation and professional installation.",
   publisher: { "@id": `${BUSINESS.url}/#business` },
   inLanguage: "en-US",
 } as const;
@@ -205,7 +205,7 @@ export const ownerEntity = {
   ...OWNER_STUB,
   jobTitle: BUSINESS.ownerTitle,
   description:
-    "Window treatment specialist with 24 years of industry experience (since 2002) across residential and commercial projects, including 20 years as an authorized Hunter Douglas dealer. Founder of Luxe Window Works, headquartered in Post Falls, Idaho and serving North Idaho, Seattle's Eastside, and the Salt Lake area.",
+    "Window treatment specialist with 24 years of industry experience (since 2002) across residential and commercial projects, including 20 years as an authorized Hunter Douglas dealer. Founder of Luxe Window Works, based in Post Falls, Idaho and serving Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint.",
   knowsAbout: [
     "Custom window treatments",
     "Hunter Douglas window treatments",

@@ -191,8 +191,8 @@ await test("5  custom drapery → accepted without Service identity", async (t) 
   const { result } = await runAgent(
     agentBase({
       productInterests: ["custom draperies"],
-      city: "Liberty Lake",
-      postalCode: "99019",
+      city: "Post Falls",
+      postalCode: "83854",
     })
   );
   t.equal(result.body.status, "accepted", "drapery is a real consult category");
@@ -205,7 +205,7 @@ await test("5  custom drapery → accepted without Service identity", async (t) 
 
 await test("6  commercial → soft_accepted / commercial_review", async (t) => {
   const { result, mail } = await runAgent(
-    agentBase({ intent: "commercial_project", city: "Spokane", postalCode: "99201" })
+    agentBase({ intent: "commercial_project", city: "Coeur d'Alene", postalCode: "83814" })
   );
   t.equal(result.body.status, "soft_accepted", "status");
   t.equal(result.body.reason_code, "commercial_review", "reason");
@@ -237,7 +237,7 @@ await test("9  missing phone → rejected / incomplete_request", async (t) => {
   t.equal(mail.sent.length, 0, "no email");
 });
 
-await test("10  nearby ambiguous 838/990/992 → soft_accepted / edge_geography", async (t) => {
+await test("10  nearby ambiguous 838xx North Idaho → soft_accepted / edge_geography", async (t) => {
   const { result, mail } = await runAgent(
     agentBase({ city: "Spirit Lake", postalCode: "83869" })
   );
@@ -245,18 +245,13 @@ await test("10  nearby ambiguous 838/990/992 → soft_accepted / edge_geography"
   t.equal(result.body.reason_code, "edge_geography", "reason");
   t.equal(mail.sent.length, 1, "geo review reaches Mark");
 
-  const wa = await runAgent(agentBase({ city: "Airway Heights", postalCode: "99001" }));
-  t.equal(wa.result.body.reason_code, "edge_geography", "990xx");
+  const priestRiver = await runAgent(agentBase({ city: "Priest River", postalCode: "83856" }));
+  t.equal(priestRiver.result.body.status, "soft_accepted", "838xx Priest River");
+  t.equal(priestRiver.result.body.reason_code, "edge_geography", "838xx reason");
 
-  const spokane = await runAgent(agentBase({ city: "Cheney", postalCode: "99004" }));
-  t.equal(spokane.result.body.status, "soft_accepted", "990xx Cheney");
-
-  const inner = await runAgent(agentBase({ city: "Nine Mile Falls", postalCode: "99026" }));
-  t.equal(inner.result.body.reason_code, "edge_geography", "990xx Nine Mile Falls");
-
-  const zip992 = await runAgent(agentBase({ city: "Country Homes", postalCode: "99208" }));
-  t.equal(zip992.result.body.status, "soft_accepted", "992xx unrecognized city");
-  t.equal(zip992.result.body.reason_code, "edge_geography", "992xx reason");
+  const harrison = await runAgent(agentBase({ city: "Harrison", postalCode: "83833" }));
+  t.equal(harrison.result.body.status, "soft_accepted", "838xx Harrison");
+  t.equal(harrison.result.body.reason_code, "edge_geography", "838xx Harrison reason");
 });
 
 await test("11  Boise / 837xx → rejected / out_of_area", async (t) => {
@@ -1080,7 +1075,19 @@ await test("37  preview Redis verify skips locally and fails closed in preview w
   );
 });
 
-await test("39  Seattle Eastside & Utah expansion hubs accepted; nearby hub ZIPs soft_accepted", async (t) => {
+await test("39  out-of-state Spokane, Seattle Eastside & Utah requests are rejected as out_of_area", async (t) => {
+  const spokane = await runAgent(
+    agentBase({
+      city: "Spokane",
+      state: "WA",
+      postalCode: "99201",
+      productInterests: ["blinds"],
+    })
+  );
+  t.equal(spokane.result.body.status, "rejected", "Spokane rejected");
+  t.equal(spokane.result.body.reason_code, "out_of_area", "Spokane out_of_area");
+  t.equal(spokane.mail.sent.length, 0, "Spokane sends 0 emails");
+
   const bellevue = await runAgent(
     agentBase({
       city: "Bellevue",
@@ -1089,20 +1096,9 @@ await test("39  Seattle Eastside & Utah expansion hubs accepted; nearby hub ZIPs
       productInterests: ["roller-shades"],
     })
   );
-  t.equal(bellevue.result.status, 200, "Bellevue HTTP 200");
-  t.equal(bellevue.result.body.status, "accepted", "Bellevue accepted");
-  t.equal(bellevue.result.body.reason_code, "in_service_area", "Bellevue in_service_area");
-  t.equal(bellevue.mail.sent.length, 1, "Bellevue sends 1 email");
-
-  const medinaEdge = await runAgent(
-    agentBase({
-      city: "Medina",
-      state: "WA",
-      postalCode: "98039",
-    })
-  );
-  t.equal(medinaEdge.result.body.status, "soft_accepted", "Medina 980xx soft_accepted");
-  t.equal(medinaEdge.result.body.reason_code, "edge_geography", "Medina edge_geography");
+  t.equal(bellevue.result.body.status, "rejected", "Bellevue rejected");
+  t.equal(bellevue.result.body.reason_code, "out_of_area", "Bellevue out_of_area");
+  t.equal(bellevue.mail.sent.length, 0, "Bellevue sends 0 emails");
 
   const slc = await runAgent(
     agentBase({
@@ -1111,8 +1107,8 @@ await test("39  Seattle Eastside & Utah expansion hubs accepted; nearby hub ZIPs
       postalCode: "84103",
     })
   );
-  t.equal(slc.result.body.status, "accepted", "Salt Lake City accepted");
-  t.equal(slc.result.body.reason_code, "in_service_area", "Salt Lake City in_service_area");
+  t.equal(slc.result.body.status, "rejected", "Salt Lake City rejected");
+  t.equal(slc.result.body.reason_code, "out_of_area", "Salt Lake City out_of_area");
 
   const parkCity = await runAgent(
     agentBase({
@@ -1121,8 +1117,8 @@ await test("39  Seattle Eastside & Utah expansion hubs accepted; nearby hub ZIPs
       postalCode: "84060",
     })
   );
-  t.equal(parkCity.result.body.status, "accepted", "Park City accepted");
-  t.equal(parkCity.result.body.reason_code, "in_service_area", "Park City in_service_area");
+  t.equal(parkCity.result.body.status, "rejected", "Park City rejected");
+  t.equal(parkCity.result.body.reason_code, "out_of_area", "Park City out_of_area");
 
   const stGeorgeOut = await runAgent(
     agentBase({

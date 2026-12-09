@@ -16,7 +16,7 @@ export default function Footer() {
                 Luxe Window Works
               </span>
               <span className="block text-xs text-warm-gray-400 tracking-widest uppercase mt-0.5">
-                Hunter Douglas
+                Custom Blinds &middot; Shades &middot; Shutters
               </span>
             </Link>
             <FooterBlurb />
@@ -65,42 +65,16 @@ export default function Footer() {
           {/* Service Areas */}
           <div>
             <h3 className="text-white font-semibold text-sm uppercase tracking-wider mb-4">
-              Service Areas
+              North Idaho Areas
             </h3>
             <ul className="space-y-2.5">
-              {SERVICE_AREAS.filter((area) => area.state === "ID").map((area) => (
+              {SERVICE_AREAS.map((area) => (
                 <li key={area.slug}>
                   <Link
                     href={`/areas/${area.slug}`}
                     className="text-sm text-warm-gray-400 hover:text-gold transition-colors"
                   >
-                    {area.name}
-                  </Link>
-                </li>
-              ))}
-              <li className="pt-2 text-xs font-semibold uppercase tracking-wider text-warm-gray-400">
-                Seattle Eastside
-              </li>
-              {SERVICE_AREAS.filter((area) => area.state === "WA").map((area) => (
-                <li key={area.slug}>
-                  <Link
-                    href={`/areas/${area.slug}`}
-                    className="text-sm text-warm-gray-400 hover:text-gold transition-colors"
-                  >
-                    {area.name}
-                  </Link>
-                </li>
-              ))}
-              <li className="pt-2 text-xs font-semibold uppercase tracking-wider text-warm-gray-400">
-                Utah
-              </li>
-              {SERVICE_AREAS.filter((area) => area.state === "UT").map((area) => (
-                <li key={area.slug}>
-                  <Link
-                    href={`/areas/${area.slug}`}
-                    className="text-sm text-warm-gray-400 hover:text-gold transition-colors"
-                  >
-                    {area.name}
+                    {area.name}, ID
                   </Link>
                 </li>
               ))}
@@ -200,7 +174,7 @@ export default function Footer() {
             <Link href="/privacy" className="hover:text-gold transition-colors">
               Privacy Policy
             </Link>
-            <span>Custom window treatments for homes in North Idaho, on Seattle&apos;s Eastside, and in the Salt Lake area.</span>
+            <span>Based in Post Falls, ID &middot; Custom blinds, shades &amp; shutters across Post Falls, Coeur d&apos;Alene, Hayden, Rathdrum &amp; Sandpoint.</span>
           </div>
         </div>
       </div>

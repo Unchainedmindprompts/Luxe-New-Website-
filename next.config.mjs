@@ -267,6 +267,25 @@ const nextConfig = {
         destination: '/',
         permanent: true,
       },
+      // Retired Utah & Seattle Eastside expansion routes — consolidated 100% into North Idaho
+      ...['/utah', '/eastside',
+        '/areas/bellevue', '/areas/kirkland', '/areas/sammamish', '/areas/issaquah', '/areas/renton', '/areas/maple-valley',
+        '/areas/salt-lake-city', '/areas/millcreek', '/areas/holladay', '/areas/draper', '/areas/south-jordan', '/areas/park-city', '/areas/heber-city', '/areas/midway',
+      ].map((source) => ({ source, destination: '/areas', permanent: true })),
+      ...[
+        '/hunter-douglas-bellevue', '/hunter-douglas-kirkland', '/hunter-douglas-sammamish', '/hunter-douglas-issaquah', '/hunter-douglas-renton', '/hunter-douglas-maple-valley',
+        '/hunter-douglas-salt-lake-city', '/hunter-douglas-millcreek', '/hunter-douglas-holladay', '/hunter-douglas-draper', '/hunter-douglas-south-jordan', '/hunter-douglas-park-city', '/hunter-douglas-heber-city', '/hunter-douglas-midway',
+      ].map((source) => ({ source, destination: '/products/hunter-douglas', permanent: true })),
+      {
+        source: '/blog/motorized-shades-park-city-deer-valley-wasatch-back-second-homes',
+        destination: '/blog/smart-shade-motorization-guide-for-northern-idaho-homes',
+        permanent: true,
+      },
+      {
+        source: '/blog/sheer-roman-and-motorized-shades-for-salt-lake-east-bench-holladay-and-south-jordan',
+        destination: '/blog/alta-vs-hunter-douglas',
+        permanent: true,
+      },
     ];
 
     return [

@@ -42,14 +42,14 @@ function getProductCardImage(slug: string): string {
 const PAGE_URL = `${BUSINESS.url}/products`;
 
 export const metadata: Metadata = {
-  title: "Window Treatments & Window Coverings | Luxe Window Works",
+  title: "Custom Blinds, Shades & Shutters in Post Falls & Coeur d'Alene, ID | Luxe Window Works",
   description:
-    "Every window covering we install — blinds, cellular shades, solar shades, roller shades, Roman shades, plantation shutters, and motorization. Custom measured and professionally installed across North Idaho, Seattle's Eastside, and the Salt Lake area. Free in-home consultation.",
+    "Every window covering we install — blinds, cellular shades, solar shades, roller shades, Roman shades, plantation shutters, and motorization. Custom measured and professionally installed across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint. Free in-home consultation.",
   alternates: { canonical: PAGE_URL },
   openGraph: {
-    title: "Window Treatments & Window Coverings | Luxe Window Works",
+    title: "Custom Blinds, Shades & Shutters in North Idaho | Luxe Window Works",
     description:
-      "Blinds, shades, plantation shutters, and motorization — custom measured and installed across North Idaho, Seattle's Eastside, and the Salt Lake area.",
+      "Blinds, shades, plantation shutters, and motorization — custom measured and installed across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint.",
     type: "website",
     url: PAGE_URL,
   },
@@ -63,7 +63,7 @@ function ProductsHubSchema() {
     url: PAGE_URL,
     name: "Window Treatments & Window Coverings — Luxe Window Works",
     description:
-      "The full range of window treatments Luxe Window Works measures and installs across North Idaho, Seattle's Eastside, and the Salt Lake area.",
+      "The full range of window treatments Luxe Window Works measures and installs across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint, ID.",
     isPartOf: { "@id": `${BUSINESS.url}/#website` },
     about: { "@id": `${BUSINESS.url}/#business` },
     breadcrumb: { "@id": `${PAGE_URL}#breadcrumb` },
@@ -263,8 +263,8 @@ export default function ProductsHubPage() {
             Where we install
           </h2>
           <p className="text-warm-gray-600 leading-relaxed text-lg">
-            Everything above is measured and installed across North Idaho, on
-            Seattle&apos;s Eastside, and in the Salt Lake area. Each community
+            Everything above is measured and installed directly by us across
+            Post Falls, Coeur d&apos;Alene, Hayden, Rathdrum, and Sandpoint. Each community
             we serve has its own page covering what tends to work in that
             town&apos;s homes and climate. See them all on our{" "}
             <Link href="/areas" className="text-gold-ink underline underline-offset-4 hover:text-charcoal font-medium">

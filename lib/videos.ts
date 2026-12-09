@@ -37,7 +37,7 @@ export const LUXE_VIDEOS: readonly LuxeVideo[] = [
     serviceSlugs: ["exterior-solar-shades"],
     subject: "Corradi louvered patio roof and exterior side shade",
     breadcrumb: { label: "Exterior Solar Shades", href: "/products/exterior-solar-shades" },
-    ctaDescription: "We help homeowners throughout North Idaho, on Seattle's Eastside, and in the Salt Lake area explore outdoor shade solutions. We can help you compare options for your own space and how you enjoy being outside.",
+    ctaDescription: "We help homeowners throughout Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint explore outdoor shade solutions. We can help you compare options for your own space and how you enjoy being outside.",
     details: [
       { label: "Brand", value: "Corradi" },
       { label: "Overhead", value: "Adjustable patio roof louvers" },

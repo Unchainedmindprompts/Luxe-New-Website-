@@ -11,14 +11,14 @@ import { BUSINESS } from "@/lib/constants";
 import { isValidInquiryEmail, isValidInquiryPhone } from "@/lib/inquiry-validation";
 import { buildCitySmsHref, buildProductSmsHref, buildSmsHref } from "@/lib/sms";
 
-export type InlineQuoteMarket = "north-idaho" | "utah" | "eastside" | "all";
+export type InlineQuoteMarket = "north-idaho" | "all";
 
 interface InlineQuickQuoteProps {
   /** Pre-populates city so city-page visitors do not need to re-type it */
   defaultCity?: string;
-  /** Human-readable context shown in heading (e.g. "Park City", "Motorized Shades") */
+  /** Human-readable context shown in heading (e.g. "Post Falls", "Motorized Shades") */
   contextLabel?: string;
-  /** Controls accurate regional brand & installation trust bullets */
+  /** Controls North Idaho trust bullets */
   market?: InlineQuoteMarket;
   /** Distinguishes city vs product SMS prompt */
   contextKind?: "city" | "product" | "general";
@@ -32,31 +32,17 @@ const MARKET_COPY: Record<
   }
 > = {
   "north-idaho": {
-    lineNote: "Direct local specialist line for North Idaho consultations.",
+    lineNote: "Local Post Falls & North Idaho specialist line — call or text anytime.",
     bullets: [
-      "Compare Hunter Douglas, Norman, Alta & TWO samples in your own light",
-      "Measured & installed by Luxe Window Works · Lifetime Installation Guarantee",
-    ],
-  },
-  utah: {
-    lineNote: "Direct specialist line for Salt Lake & Wasatch Back consultations.",
-    bullets: [
-      "Compare Hunter Douglas & Alta Window Fashions samples in your own light",
-      "Measured & installed locally by Hunter Douglas Installation Services",
-    ],
-  },
-  eastside: {
-    lineNote: "Direct specialist line for Seattle’s Eastside consultations.",
-    bullets: [
-      "Compare Hunter Douglas & Alta Window Fashions samples in your own light",
-      "Measured & installed locally by Hunter Douglas Installation Services",
+      "Compare smart-value Alta & Norman alongside Hunter Douglas & TWO in your own light",
+      "Based in Post Falls · Measured & installed directly by Luxe · Lifetime Installation Guarantee",
     ],
   },
   all: {
-    lineNote: "Direct specialist line for North Idaho, Utah & Seattle’s Eastside.",
+    lineNote: "Local Post Falls & North Idaho specialist line — call or text anytime.",
     bullets: [
-      "Compare flagship Hunter Douglas alongside high-value custom collections",
-      "Transparent written pricing — single room to whole home, no sales pressure",
+      "Compare smart-value Alta & Norman alongside Hunter Douglas & TWO in your own light",
+      "No showroom markup · Measured & installed directly by Luxe · Lifetime Installation Guarantee",
     ],
   },
 };
@@ -349,7 +335,7 @@ export function InlineQuickQuote({
                       onChange={(e) =>
                         setForm((f) => ({ ...f, city: e.target.value }))
                       }
-                      placeholder="e.g. Coeur d'Alene, Park City, Bellevue"
+                      placeholder="e.g. Post Falls, Coeur d'Alene, Hayden, Rathdrum, Sandpoint"
                       className="w-full bg-white border border-warm-gray-200 rounded-lg px-3.5 py-2.5 text-sm text-charcoal placeholder:text-warm-gray-600 focus:outline-none focus:ring-2 focus:ring-gold/30 focus:border-gold"
                     />
                   </div>

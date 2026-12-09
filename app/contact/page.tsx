@@ -18,7 +18,7 @@ const contactGraph = {
       "@id": `${PAGE_URL}#webpage`,
       url: PAGE_URL,
       name: "Contact | Free In-Home Consultation",
-      description: `Contact ${BUSINESS.name} for a free in-home consultation. Call ${BUSINESS.phone} or fill out our form. Serving North Idaho, Seattle's Eastside, and the Salt Lake area.`,
+      description: `Contact ${BUSINESS.name} in Post Falls for a free in-home consultation. Call ${BUSINESS.phone} or fill out our form. Serving Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint.`,
       isPartOf: { "@id": `${BUSINESS.url}/#website` },
       about: { "@id": `${BUSINESS.url}/#window-treatments` },
       mainEntity: { "@id": `${BUSINESS.url}/#business` },
@@ -44,13 +44,13 @@ const contactGraph = {
 
 export const metadata: Metadata = {
   title: "Contact | Free In-Home Consultation",
-  description: `Contact ${BUSINESS.name} for a free in-home consultation. Call ${BUSINESS.phone} or fill out our form. Serving North Idaho, Seattle's Eastside, and the Salt Lake area.`,
+  description: `Contact ${BUSINESS.name} in Post Falls for a free in-home consultation. Call ${BUSINESS.phone} or fill out our form. Serving Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint.`,
   alternates: {
     canonical: PAGE_URL,
   },
   openGraph: {
     title: "Contact Luxe Window Works",
-    description: "Schedule your free in-home window treatment consultation in North Idaho, on Seattle's Eastside, or in the Salt Lake area.",
+    description: "Schedule your free in-home window treatment consultation in Post Falls, Coeur d'Alene, Hayden, Rathdrum, or Sandpoint, ID.",
     url: PAGE_URL,
     type: "website",
     images: [
@@ -151,7 +151,7 @@ export default function ContactPage() {
                     <p className="font-medium text-charcoal">Location</p>
                     <p className="text-warm-gray-600">{BUSINESS.address.full}</p>
                     <p className="text-sm text-warm-gray-600 mt-1">
-                      Serving North Idaho, Seattle&apos;s Eastside &amp; the Salt Lake area
+                      Based in Post Falls &middot; Serving Coeur d&apos;Alene, Hayden, Rathdrum &amp; Sandpoint
                     </p>
                   </div>
                 </div>

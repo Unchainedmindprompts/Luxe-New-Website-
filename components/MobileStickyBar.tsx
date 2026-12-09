@@ -13,9 +13,7 @@ function hasInlineQuickQuote(pathname: string): boolean {
     pathname === "/areas" ||
     pathname.startsWith("/areas/") ||
     pathname.startsWith("/products/") ||
-    pathname.startsWith("/hunter-douglas-") ||
-    pathname === "/utah" ||
-    pathname === "/eastside"
+    pathname.startsWith("/hunter-douglas-")
   );
 }
 

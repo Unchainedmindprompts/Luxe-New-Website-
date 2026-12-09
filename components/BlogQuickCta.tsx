@@ -21,8 +21,8 @@ export function BlogQuickCta({
     : "Want a quick ballpark or straight answer for your windows?";
 
   const body = isDiyOrRepair
-    ? "If repairing an older blind isn’t worth the hassle, text us a quick photo of your window for honest ballpark pricing on modern cordless or motorized replacements across North Idaho, Utah, and Seattle’s Eastside."
-    : "Skip the guesswork—text a photo of your window or request a 30-second callback from a 24-year window treatment specialist across North Idaho, Utah, and Seattle’s Eastside. Luxury and value-minded budgets welcome.";
+    ? "If repairing an older blind isn’t worth the hassle, text us a quick photo of your window for honest ballpark pricing on modern cordless or motorized replacements across Post Falls, Coeur d’Alene, Hayden, Rathdrum, and Sandpoint."
+    : "Skip the guesswork—text a photo of your window or request a 30-second callback from a Post Falls-based, 24-year window treatment specialist serving North Idaho. Quality custom brands without showroom markup.";
 
   const smsHref = buildSmsHref(
     isDiyOrRepair

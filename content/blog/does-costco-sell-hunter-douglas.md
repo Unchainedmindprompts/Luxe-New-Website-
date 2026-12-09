@@ -59,6 +59,6 @@ One honest exception. [Costco Canada](https://www.costco.ca/p/-/hunter-douglas-w
 
 Hunter Douglas sells only through its network of authorized dealers, in [its own words](https://www.hunterdouglas.ca/faqs/does-hunter-douglas-sell-directly-to-consumers) because its products are sold through professionally trained specialists and are not sold online. That is deliberate. These are made-to-measure products, and the measuring, the fabric choice in your own light, and the installation are part of what you are paying for.
 
-Luxe Window Works is one of those dealers. We bring the samples to your home, measure every window, and hold the same standard of service in every market we serve, North Idaho, Seattle's Eastside, and the Salt Lake area. A consultation is free, and it starts with the full Hunter Douglas line Costco cannot sell you, including an honest read on [what Hunter Douglas window treatments cost](/blog/how-much-do-hunter-douglas-window-treatments-cost) before you commit to anything.
+Luxe Window Works is one of those dealers. We bring the samples to your home, measure every window, and hold the same standard of service across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint. A consultation is free, and it starts with the full Hunter Douglas line Costco cannot sell you, including an honest read on [what Hunter Douglas window treatments cost](/blog/how-much-do-hunter-douglas-window-treatments-cost) before you commit to anything.
 
 [Book a free in-home consultation](/book).

@@ -63,7 +63,6 @@ Blackout cellular shades also pull double duty on energy. The same honeycomb con
 
 We serve homeowners in [Post Falls](/areas/post-falls), [Coeur d'Alene](/areas/coeur-d-alene), [Hayden](/areas/hayden), [Rathdrum](/areas/rathdrum), and [Sandpoint](/areas/sandpoint). North Idaho installations are handled by our own team, with a lifetime installation guarantee. [Book a free in-home consultation](/book) and we will measure your windows, find the light leaks, and show you the options in your own light.
 
-On Seattle's Eastside, we bring the same blackout lineup, including Duette with LightLock and PowerView, to [Bellevue](/hunter-douglas-bellevue), [Kirkland](/hunter-douglas-kirkland), [Issaquah](/hunter-douglas-issaquah), [Sammamish](/hunter-douglas-sammamish), [Renton](/hunter-douglas-renton), and [Maple Valley](/hunter-douglas-maple-valley) by appointment, with measuring and installation coordinated through Hunter Douglas Installation Services. [See how Eastside service works](/eastside).
 
 ## Sources and further reading
 

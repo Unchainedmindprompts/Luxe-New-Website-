@@ -179,12 +179,10 @@ export type ConsultCategoryId =
   | typeof CONSULT_DRAPERY_CATEGORY_ID;
 
 /**
- * Operational markets Mark will accept a consultation request from across all
- * three active Luxe Window Works hubs: North Idaho / Greater Spokane, Seattle's
- * Eastside (WA), and Utah's Salt Lake / Wasatch Back region.
+ * Operational North Idaho markets Mark will accept a consultation request from
+ * (Kootenai County and Bonner County, Idaho).
  */
 export const CONSULT_ELIGIBLE_MARKETS = [
-  // North Idaho & Greater Spokane
   { city: "Post Falls", state: "ID", aliases: ["post falls"] },
   {
     city: "Coeur d'Alene",
@@ -195,38 +193,38 @@ export const CONSULT_ELIGIBLE_MARKETS = [
   { city: "Rathdrum", state: "ID", aliases: ["rathdrum"] },
   { city: "Sandpoint", state: "ID", aliases: ["sandpoint"] },
   { city: "Athol", state: "ID", aliases: ["athol"] },
-  { city: "Liberty Lake", state: "WA", aliases: ["liberty lake"] },
-  { city: "Spokane Valley", state: "WA", aliases: ["spokane valley"] },
-  { city: "Spokane", state: "WA", aliases: ["spokane"] },
-  // Seattle Eastside (Washington)
-  { city: "Bellevue", state: "WA", aliases: ["bellevue"] },
-  { city: "Kirkland", state: "WA", aliases: ["kirkland"] },
-  { city: "Sammamish", state: "WA", aliases: ["sammamish"] },
-  { city: "Issaquah", state: "WA", aliases: ["issaquah"] },
-  { city: "Renton", state: "WA", aliases: ["renton"] },
-  { city: "Maple Valley", state: "WA", aliases: ["maple valley"] },
-  // Salt Lake Valley & Wasatch Back (Utah)
-  { city: "Salt Lake City", state: "UT", aliases: ["salt lake city", "slc"] },
-  { city: "Millcreek", state: "UT", aliases: ["millcreek", "mill creek"] },
-  { city: "Holladay", state: "UT", aliases: ["holladay"] },
-  { city: "Draper", state: "UT", aliases: ["draper"] },
-  { city: "South Jordan", state: "UT", aliases: ["south jordan", "daybreak"] },
-  { city: "Park City", state: "UT", aliases: ["park city"] },
-  { city: "Heber City", state: "UT", aliases: ["heber city", "heber"] },
-  { city: "Midway", state: "UT", aliases: ["midway"] },
 ] as const;
 
-export const CONSULT_DISTANT_CITIES = ["boise"] as const;
+export const CONSULT_DISTANT_CITIES = [
+  "boise",
+  "spokane",
+  "spokane valley",
+  "liberty lake",
+  "bellevue",
+  "kirkland",
+  "sammamish",
+  "issaquah",
+  "renton",
+  "maple valley",
+  "salt lake city",
+  "millcreek",
+  "holladay",
+  "draper",
+  "south jordan",
+  "park city",
+  "heber city",
+  "midway",
+] as const;
 
-export const CONSULT_NEARBY_POSTAL_PREFIXES = [
-  "838",
+export const CONSULT_NEARBY_POSTAL_PREFIXES = ["838"] as const;
+export const CONSULT_DISTANT_POSTAL_PREFIXES = [
+  "837",
   "990",
   "992",
   "980",
   "840",
   "841",
 ] as const;
-export const CONSULT_DISTANT_POSTAL_PREFIXES = ["837"] as const;
 
 export const CONSULT_IDEMPOTENCY_NAMESPACE = "consult:v1" as const;
 /** Redis + Resend windows are 24h. Repo previously reserved 7d for a store that did not exist. */

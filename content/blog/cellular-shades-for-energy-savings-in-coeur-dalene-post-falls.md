@@ -217,5 +217,5 @@ wordCount: 6320
 <p><a href="https://luxewindowworks.com/window-coverings-hayden-id/" data-type="link" data-id="https://luxewindowworks.com/window-coverings-hayden-id/">https://luxewindowworks.com/window-coverings-hayden-id/</a></p>
 <p><a href="https://luxewindowworks.com/window-coverings-rathdrum-id/" data-type="link" data-id="https://luxewindowworks.com/window-coverings-rathdrum-id/">https://luxewindowworks.com/window-coverings-rathdrum-id/</a></p>
 <p><strong>Mark Abplanalp</strong> is the owner and lead window treatment expert at <strong>Luxe Window Works</strong>, serving homeowners across Coeur d'Alene, Post Falls, and North Idaho. With 24 years of experience, Mark specializes in the <strong>thermal performance and mechanical longevity</strong> of custom window treatments.</p>
-<p>Installed by Luxe Window Works — serving North Idaho, Seattle's Eastside, and the Salt Lake area.</p>
+<p>Installed by Luxe Window Works — based in Post Falls and serving Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint.</p>
 <p>&nbsp;</p>

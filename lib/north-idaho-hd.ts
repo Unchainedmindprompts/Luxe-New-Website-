@@ -139,3 +139,14 @@ export const NORTH_IDAHO_HD: Record<string, NorthIdahoHdCategory> = {
       "Your shades carry the Hunter Douglas lifetime warranty, PowerView carries a five-year warranty, and Luxe's installation is covered by our lifetime installation guarantee.",
   },
 };
+
+export const HD_CATEGORY_STRIP = [
+  { label: "Blinds", detail: "Parkland® · EverWood®", anchor: "wood-blinds" },
+  { label: "Cellular Shades", detail: "Duette®", anchor: "duette" },
+  { label: "Roller Shades", detail: "Designer Roller", anchor: "roller-shades" },
+  { label: "Solar Shades", detail: "Designer Solar Shades", anchor: "solar-shades" },
+  { label: "Shutters", detail: "Heritance® · NewStyle®", anchor: "shutters" },
+  { label: "Roman Shades", detail: "Vignette®", anchor: "vignette" },
+  { label: "Banded Shades", detail: "Designer Banded", anchor: "banded-shades" },
+  { label: "Motorization", detail: "PowerView®", anchor: "powerview" },
+] as const;

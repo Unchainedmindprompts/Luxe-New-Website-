@@ -43,7 +43,7 @@ The Alta lineup covers the workhorse categories of a home: honeycomb shades, rol
 <figcaption style="color:#1f2937;font-size:0.9rem;margin-top:0.5rem;">Alta banded shades under BLISS Automation control. · Image courtesy of Alta Window Fashions.</figcaption>
 </figure>
 
-**The installation standard.** At Luxe, Alta is measured and installed through the same process as Hunter Douglas, including our partnership with Hunter Douglas Installation Services, and every installation carries our lifetime installation guarantee. The product choice changes. The standard of work does not.
+**The installation standard.** At Luxe, Alta is measured and installed directly by us using the exact same precision process as Hunter Douglas, and every installation carries our Lifetime Installation Guarantee. The product choice changes. The standard of work does not.
 
 ## What you give up
 
@@ -81,6 +81,6 @@ And because both brands live under the Hunter Douglas roof, the strategy stays s
 
 Neither brand publishes prices, and both are quoted after measuring, because window size and fabric move the number more than anything else. What I can tell you from selling both: for a comparable product, a honeycomb shade against a honeycomb shade, a roller shade against a roller shade, Alta lands meaningfully below Hunter Douglas, and the gap grows with the number of windows. Our [Hunter Douglas cost guide](/blog/how-much-do-hunter-douglas-window-treatments-cost) publishes the dealer ranges for the Hunter Douglas side, product by product. Alta is quoted in the same consultation, on the same visit, so the comparison for your actual windows is a real number, not a guess from the internet.
 
-## One service, wherever you are
+## Compare samples in your own North Idaho light
 
-Luxe Window Works serves North Idaho, Seattle's Eastside, and the Salt Lake area, and both brands are available in every market, measured and installed to the same standard. Consultations happen in your home, with Hunter Douglas and Alta samples side by side, because that is where this decision should be made: in your light, in your rooms, with your budget on the table. The installation itself is guaranteed by Hunter Douglas for the first year through our HDIS partnership, and Luxe's lifetime installation guarantee stands behind the work for as long as you own the home. See [window treatments in North Idaho](/areas), our [Eastside service area](/eastside), and our [Utah service area](/utah), or go straight to [booking a free in-home consultation](/book).
+Luxe Window Works is based in Post Falls and serves homeowners across [Post Falls](/areas/post-falls), [Coeur d'Alene](/areas/coeur-d-alene), [Hayden](/areas/hayden), [Rathdrum](/areas/rathdrum), and [Sandpoint](/areas/sandpoint). Consultations happen in your home with real samples in your own daylight, and we handle precision laser measuring and installation directly — backed by our Lifetime Installation Guarantee. [Request a free in-home consultation](/book) to get started.

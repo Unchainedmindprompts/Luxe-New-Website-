@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { HD_CATEGORY_STRIP } from "@/lib/eastside-hd";
+import { HD_CATEGORY_STRIP } from "@/lib/north-idaho-hd";
 
 /**
  * "Shop Hunter Douglas by category" strip for the Hunter Douglas location

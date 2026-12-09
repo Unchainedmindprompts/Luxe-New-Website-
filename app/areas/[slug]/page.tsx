@@ -9,8 +9,6 @@ import CdaBuyingGuide from "@/components/CdaBuyingGuide";
 import PostFallsClientReviews from "@/components/PostFallsClientReviews";
 import HaydenClientReview from "@/components/HaydenClientReview";
 import NorthIdahoReviewsStrip from "@/components/NorthIdahoReviewsStrip";
-import UtahReviewsStrip from "@/components/UtahReviewsStrip";
-import EastsideReviewsStrip from "@/components/EastsideReviewsStrip";
 import { InlineQuickQuote } from "@/components/InlineQuickQuote";
 import { ConsultationExpect } from "@/components/ConsultationExpect";
 import { TrackedCta } from "@/components/TrackedCta";
@@ -65,9 +63,6 @@ function AreaSchema({ area, slug }: { area: AreaPageData, slug: string }) {
   const areaName = area.name;
   const areaUrl = `${BUSINESS.url}/areas/${slug}`;
   const state = area.state ?? "Idaho";
-  const isEastside = Boolean(area.hdPage) && state === "Washington";
-  const isUtah = state === "Utah";
-  const isHdis = isEastside || isUtah;
   const hasVisibleFaqs = Boolean(area.faqs && area.faqs.length > 0);
   const placeSchema = cityPlaceNode(areaName);
 
@@ -104,37 +99,24 @@ function AreaSchema({ area, slug }: { area: AreaPageData, slug: string }) {
     url: areaUrl,
     name: `Custom Window Treatments in ${areaName}, ${state}`,
     serviceType: CUSTOM_WINDOW_TREATMENTS,
-    brand: isHdis
-      ? [{ "@id": HUNTER_DOUGLAS["@id"] }, { "@id": ALTA_BRAND["@id"] }]
-      : [
-          { "@id": HUNTER_DOUGLAS["@id"] },
-          { "@id": NORMAN_BRAND["@id"] },
-          { "@id": ALTA_BRAND["@id"] },
-        ],
-    description: isEastside
-      ? `Hunter Douglas and Alta Window Fashions window treatment consultation and in-home sales in ${areaName}, Washington. Luxe Window Works offers cellular shades, sheer shades, roller shades, shutters, and PowerView motorized window treatments in ${areaName} by appointment, with measuring and installation performed through Hunter Douglas Installation Services.`
-      : isUtah
-        ? `Hunter Douglas and Alta Window Fashions window treatment consultation and in-home sales in ${areaName}, Utah. Luxe Window Works offers cellular shades, sheer shades, roller shades, shutters, and motorized window treatments from Hunter Douglas and Alta Window Fashions in ${areaName} by appointment, with measuring and installation performed through Hunter Douglas Installation Services.`
-        : `Custom window treatment consultation, design, and installation in ${areaName}, Idaho. Luxe Window Works offers cellular shades, plantation shutters, solar shades, roller shades, motorized window treatments, exterior solar shades, and free in-home consultations throughout ${areaName} and surrounding Northern Idaho communities.`,
+    brand: [
+      { "@id": HUNTER_DOUGLAS["@id"] },
+      { "@id": NORMAN_BRAND["@id"] },
+      { "@id": ALTA_BRAND["@id"] },
+    ],
+    description: `Custom window treatment consultation, design, and installation in ${areaName}, Idaho. Luxe Window Works offers custom blinds, cellular shades, plantation shutters, solar shades, roller shades, motorized window treatments, exterior solar shades, and free in-home consultations throughout ${areaName} and surrounding Northern Idaho communities.`,
     provider: { "@id": `${BUSINESS.url}/#business` },
     areaServed: cityRef(areaName),
     mainEntityOfPage: { "@id": `${areaUrl}#webpage` },
     hasOfferCatalog: {
       "@type": "OfferCatalog",
-      name: isHdis
-        ? `Hunter Douglas & Alta Window Treatments in ${areaName}`
-        : `Window Treatment Services in ${areaName}`,
-      itemListElement: isHdis
-        ? [
-            { "@type": "Offer", itemOffered: productServiceRef("hunter-douglas") },
-            ...interiorProductOffers,
-          ]
-        : [
-            { "@type": "Offer", itemOffered: productServiceRef("hunter-douglas") },
-            { "@type": "Offer", itemOffered: productServiceRef("norman") },
-            { "@type": "Offer", itemOffered: productServiceRef("exterior-solar-shades") },
-            ...interiorProductOffers,
-          ],
+      name: `Window Treatment Services in ${areaName}`,
+      itemListElement: [
+        { "@type": "Offer", itemOffered: productServiceRef("hunter-douglas") },
+        { "@type": "Offer", itemOffered: productServiceRef("norman") },
+        { "@type": "Offer", itemOffered: productServiceRef("exterior-solar-shades") },
+        ...interiorProductOffers,
+      ],
     },
     offers: { "@id": `${BUSINESS.url}/#free-consultation-offer` },
   };
@@ -186,9 +168,6 @@ export default async function AreaPage({ params }: Props) {
   const { slug } = await params;
   const area = areaPages[slug];
   if (!area) notFound();
-  const isEastside = Boolean(area.hdPage) && area.state === "Washington";
-  const isUtah = area.state === "Utah";
-  const isHdis = isEastside || isUtah;
 
   return (
     <>
@@ -254,11 +233,7 @@ export default async function AreaPage({ params }: Props) {
             </TrackedCta>
           </div>
           <p className="mt-4 text-sm text-warm-gray-200">
-            {isUtah
-              ? `Direct specialist line for ${area.name} & Utah consultations — call, text a window photo, or request a callback below.`
-              : isEastside
-                ? `Direct specialist line for ${area.name} & Eastside consultations — call, text a window photo, or request a callback below.`
-                : `Local North Idaho specialist line — call, text a window photo, or request a callback below.`}
+            Local Post Falls &amp; North Idaho specialist line — call, text a window photo, or request a callback below.
           </p>
         </div>
       </section>
@@ -279,8 +254,6 @@ export default async function AreaPage({ params }: Props) {
       {slug === "post-falls" && <PostFallsClientReviews />}
       {slug === "hayden" && <HaydenClientReview />}
       {(slug === "rathdrum" || slug === "sandpoint") && <NorthIdahoReviewsStrip />}
-      {isUtah && <UtahReviewsStrip />}
-      {isEastside && <EastsideReviewsStrip />}
 
       {/* Neighborhoods & Housing */}
       <section className="py-16 md:py-20 bg-cream/50">
@@ -425,7 +398,7 @@ export default async function AreaPage({ params }: Props) {
             </p>
           </div>
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 max-w-4xl mx-auto">
-            {(isHdis ? PRODUCTS.filter((p) => p.slug !== "exterior-solar-shades") : PRODUCTS).map((product) => (
+            {PRODUCTS.map((product) => (
               <Link
                 key={product.slug}
                 href={`/products/${product.slug}`}
@@ -444,11 +417,7 @@ export default async function AreaPage({ params }: Props) {
       <section className="py-14 md:py-20 bg-warm-white">
         <div className="container-luxe max-w-3xl">
           <h2 className="font-serif text-2xl sm:text-3xl text-charcoal">Compare custom blinds and shades in your {area.name} home</h2>
-          <p className="mt-5 text-lg text-warm-gray-600 leading-relaxed">{isEastside
-            ? "We bring the Hunter Douglas and Alta Window Fashions collections to you. Compare fabrics, colors, and controls alongside your furnishings in your own light. We handle the consultation and your order; certified measuring and installation are performed through Hunter Douglas Installation Services for both brands."
-            : isUtah
-              ? "We bring the Hunter Douglas and Alta Window Fashions collections to you. Compare fabrics, colors, and controls alongside your furnishings in your own light. We handle the consultation and your order; certified measuring and installation are performed through Hunter Douglas Installation Services for both brands."
-              : "We bring the showroom to you. Compare fabrics, colors, and controls alongside your furnishings, then let us handle final measurements, ordering, and professional installation."}</p>
+          <p className="mt-5 text-lg text-warm-gray-600 leading-relaxed">We bring the showroom to you—without the showroom markup. Compare smart-value Alta and Norman lines alongside flagship Hunter Douglas fabrics and controls next to your own furnishings, then let us handle precision laser measurements, ordering, and professional installation.</p>
           <div className="mt-7 space-y-6">
             <div><h3 className="font-serif text-xl text-charcoal">Explore Hunter Douglas with a local dealer</h3><p className="mt-2 text-warm-gray-600 leading-relaxed">Compare <Link href={area.hdPage ?? "/products/hunter-douglas"} className="underline underline-offset-4">Hunter Douglas shades, blinds, and shutters</Link> during your free in-home consultation. For powered controls, start with our <Link href="/products/motorization" className="underline underline-offset-4">motorized shade options</Link> and we’ll help confirm the right system for your home.</p></div>
             {area.normanPage && (
@@ -461,10 +430,10 @@ export default async function AreaPage({ params }: Props) {
       <ConsultationExpect city={area.name} />
 
       <InlineQuickQuote
-        defaultCity={`${area.name}, ${isUtah ? "UT" : isEastside ? "WA" : "ID"}`}
+        defaultCity={`${area.name}, ID`}
         contextLabel={area.name}
         contextKind="city"
-        market={isUtah ? "utah" : isEastside ? "eastside" : "north-idaho"}
+        market="north-idaho"
       />
 
       {/* CTA */}
@@ -504,7 +473,7 @@ export default async function AreaPage({ params }: Props) {
               5.0 Stars
             </span>
             <span>{BUSINESS.experience}</span>
-            <span>{isHdis ? "Hunter Douglas Certified Installation" : BUSINESS.guarantee}</span>
+            <span>{BUSINESS.guarantee}</span>
           </div>
         </div>
       </section>

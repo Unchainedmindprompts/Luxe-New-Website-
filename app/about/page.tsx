@@ -12,14 +12,14 @@ const PAGE_URL = `${BUSINESS.url}/about`;
 export const metadata: Metadata = {
   title: "About Mark Abplanalp | 24 Years in Window Treatments",
   description:
-    "Luxe Window Works brings 24 years of experience to custom window treatments and outdoor shading projects across North Idaho, Seattle's Eastside, and the Salt Lake area.",
+    "Luxe Window Works is based in Post Falls, ID and brings 24 years of experience to custom blinds, shades, shutters, and outdoor shading projects across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint.",
   alternates: {
     canonical: PAGE_URL,
   },
   openGraph: {
     title: "About Mark Abplanalp | 24 Years in Window Treatments",
     description:
-      "Luxe Window Works brings 24 years of experience to custom window treatments and outdoor shading projects across North Idaho, Seattle's Eastside, and the Salt Lake area.",
+      "Luxe Window Works is based in Post Falls, ID and brings 24 years of experience to custom blinds, shades, shutters, and outdoor shading projects across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint.",
     url: PAGE_URL,
     images: [
       {
@@ -38,7 +38,7 @@ const webpageSchema = {
   url: PAGE_URL,
   name: "About Mark Abplanalp | 24 Years in Window Treatments",
   description:
-    "Luxe Window Works brings 24 years of experience to custom window treatments and outdoor shading projects across North Idaho, Seattle's Eastside, and the Salt Lake area.",
+    "Luxe Window Works is based in Post Falls, ID and brings 24 years of experience to custom blinds, shades, shutters, and outdoor shading projects across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint.",
   isPartOf: { "@id": `${BUSINESS.url}/#website` },
   about: { "@id": `${BUSINESS.url}/#business` },
   mainEntity: { "@id": `${BUSINESS.url}/#owner` },
@@ -94,15 +94,18 @@ export default function AboutPage() {
                 Custom Window Treatments, Backed by 24 Years of Experience
               </h1>
               <p>
-                Luxe Window Works measures, sources, and installs custom window
-                treatments in{" "}
-                <Link href="/areas" className="text-gold-ink hover:text-charcoal transition-colors">North Idaho</Link>,{" "}
-                on{" "}
-                <Link href="/eastside" className="text-gold-ink hover:text-charcoal transition-colors">Seattle&apos;s Eastside</Link>,{" "}
-                in{" "}
-                <Link href="/areas/salt-lake-city" className="text-gold-ink hover:text-charcoal transition-colors">Salt Lake City</Link>,
-                and in surrounding communities.
-                Consultations are free and done at your house, because the right
+                Based in{" "}
+                <Link href="/areas/post-falls" className="text-gold-ink hover:text-charcoal transition-colors">Post Falls</Link>,
+                Luxe Window Works measures, sources, and installs custom blinds,
+                shades, and plantation shutters across{" "}
+                <Link href="/areas/coeur-d-alene" className="text-gold-ink hover:text-charcoal transition-colors">Coeur d&apos;Alene</Link>,{" "}
+                <Link href="/areas/hayden" className="text-gold-ink hover:text-charcoal transition-colors">Hayden</Link>,{" "}
+                <Link href="/areas/rathdrum" className="text-gold-ink hover:text-charcoal transition-colors">Rathdrum</Link>,{" "}
+                <Link href="/areas/sandpoint" className="text-gold-ink hover:text-charcoal transition-colors">Sandpoint</Link>,
+                and surrounding{" "}
+                <Link href="/areas" className="text-gold-ink hover:text-charcoal transition-colors">North Idaho</Link>{" "}
+                communities.
+                Consultations are free and done at your house—without retail showroom markup—because the right
                 recommendation depends on the light, the view, and the actual
                 windows.
               </p>

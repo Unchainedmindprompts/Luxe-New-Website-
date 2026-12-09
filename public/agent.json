@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "name": "Luxe Window Works",
-  "description": "Custom window treatment specialist headquartered in Post Falls, Idaho, serving North Idaho, Seattle's Eastside, and Utah's Salt Lake area. Custom blinds, shades, shutters, and motorized window coverings via free in-home consultations.",
+  "description": "Custom blinds, window shades, plantation shutters, exterior solar shades, and motorized window coverings based in Post Falls, Idaho, serving Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint via free in-home consultations.",
   "url": "https://www.luxewindowworks.com",
   "contact": {
     "name": "Mark Abplanalp",
@@ -17,24 +17,8 @@
       "Sandpoint, ID",
       "Athol, ID",
       "Kootenai County, ID",
-      "Northern Idaho",
-      "Liberty Lake, WA",
-      "Spokane Valley, WA",
-      "Spokane, WA",
-      "Bellevue, WA",
-      "Kirkland, WA",
-      "Sammamish, WA",
-      "Issaquah, WA",
-      "Renton, WA",
-      "Maple Valley, WA",
-      "Salt Lake City, UT",
-      "Millcreek, UT",
-      "Holladay, UT",
-      "Draper, UT",
-      "South Jordan, UT",
-      "Park City, UT",
-      "Heber City, UT",
-      "Midway, UT"
+      "Bonner County, ID",
+      "Northern Idaho"
     ]
   },
   "capabilities": [

@@ -30,20 +30,15 @@ This document explains how `https://www.luxewindowworks.com` is structured, wher
 Never hardcode phone numbers, addresses, review counts, hours, or brand lists inside page components. Edit **[`lib/business.ts`](./lib/business.ts)** (re-exported by `lib/constants.ts` for backward compatibility):
 
 - **`BUSINESS`**: Canonical NAP (`208-660-8643`, `mark@luxewindowworks.com`, `2972 N Pavo Ln, Post Falls, ID 83854` with `publicAccess: false` mobile-showroom posture), Google review count/rating, hours, Calendly URL (`/book` is the only page that embeds Calendly), and verified `sameAs` profile URLs.
-- **`SERVICE_AREAS`**: All 19 active city spokes grouped across North Idaho (`ID`), Seattle's Eastside (`WA`), and the Salt Lake / Wasatch Back region (`UT`).
+- **`SERVICE_AREAS`**: All 5 active North Idaho city spokes (`Post Falls`, `Coeur d'Alene`, `Hayden`, `Rathdrum`, `Sandpoint`).
 - **`PRODUCTS`**: Product hub cards and navigation metadata.
 - **`REVIEWS`**: Curated Google review excerpts rendered on the homepage and `/book`.
 
-### Regional Catalog & Installation Rules (Critical)
+### North Idaho Catalog & Installation Standard
 
-Luxe Window Works operates under two regional fulfillment models—keep visible copy, product grids, and JSON-LD `hasOfferCatalog` aligned with these rules:
-
-1. **North Idaho (Home Hub — 5 spokes + surrounding Kootenai/Bonner/Spokane communities):**
-   - **Brands:** Full 6-brand catalog (`Hunter Douglas`, `Alta Window Fashions`, `Norman`, `The Window Outfitters` / `Weatherwell Elite`, `Corradi USA` exterior solar shades, `Lafayette Interior Fashions`).
-   - **Installation & Warranty:** Measured and installed directly by Luxe Window Works, backed by Manufacturer Warranties + **Luxe's Lifetime Installation Guarantee**.
-2. **Seattle's Eastside, WA (`/eastside` + 6 spokes) & Utah (`/utah` + 8 spokes):**
-   - **Brands:** **Hunter Douglas** (full line + PowerView® Gen 3 + Carole Fabrics™ drapery) and **Alta Window Fashions** only. Do **not** list `Exterior Solar Shades`, `Norman`, `TWO`, or `Corradi USA` on WA or UT spoke pages.
-   - **Installation & Warranty:** In-home design consultation with Mark Abplanalp; precision measuring and installation performed locally by **Hunter Douglas Installation Services (HDIS)**, backed by Hunter Douglas's Limited Lifetime Warranty.
+- **Service Area:** North Idaho (`Post Falls`, `Coeur d'Alene`, `Hayden`, `Rathdrum`, `Sandpoint`, and surrounding Kootenai & Bonner County `838xx` communities). Luxe is **not** licensed to sell in Spokane, WA (`990xx`/`992xx`), and former Seattle Eastside / Utah expansion routes permanently `301`-redirect to `/areas` and `/products/hunter-douglas` in `next.config.mjs`.
+- **Brands:** Full 6-brand catalog (`Hunter Douglas`, `Alta Window Fashions`, `Norman`, `The Window Outfitters` / `Weatherwell Elite`, `Corradi USA` exterior solar shades, `Lafayette Interior Fashions`).
+- **Installation & Warranty:** Measured and installed directly by Luxe Window Works, backed by Manufacturer Warranties + **Luxe's Lifetime Installation Guarantee**.
 
 ---
 
@@ -62,7 +57,7 @@ Luxe Window Works operates under two regional fulfillment models—keep visible 
 ### Protected Live Agent Contract (`/api/capabilities/request-in-home-consultation` & `/api/consultation`)
 > **IMPORTANT:** `https://www.kodecite.com` publicly documents `https://www.luxewindowworks.com/api/capabilities/request-in-home-consultation` as a live production case study. Treat this endpoint and `POST /api/consultation` (`contractVersion: "1.0"`) as a strictly protected public contract.
 
-- **Agent requests** (`source: "agent"`, `contractVersion: "1.0"`, `idempotencyKey`) are validated in `lib/consult-validation.ts` and `lib/capabilities.ts`, accepting projects in North Idaho / Greater Spokane (`838xx`, `990xx`, `992xx`), Seattle's Eastside (`980xx`), and Utah's Salt Lake / Wasatch Back (`840xx`, `841xx`), protected by Upstash Redis rate-limiting and 24-hour atomic idempotency (`409 idempotency_conflict` on payload mutation).
+- **Agent requests** (`source: "agent"`, `contractVersion: "1.0"`, `idempotencyKey`) are validated in `lib/consult-validation.ts` and `lib/capabilities.ts`, accepting projects in North Idaho (`838xx`), protected by Upstash Redis rate-limiting and 24-hour atomic idempotency (`409 idempotency_conflict` on payload mutation).
 - **Human & browser-agent form inquiries** (`/contact`, `/book#callback`, `/free-consultation`) are validated in `lib/inquiry-validation.ts`: they require `name` plus **either** a valid `phone` or `email`, with optional project notes, honeypot (`_hp`), and timing (`elapsedMs`) bot screening.
 
 ---

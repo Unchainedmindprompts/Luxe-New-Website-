@@ -91,118 +91,34 @@ export const BUSINESS = {
 
 export const SERVICE_AREAS = [
   {
-    name: "Coeur d'Alene",
-    slug: "coeur-d-alene",
-    state: "ID",
-    description: "Premium window treatments for lakeside living and mountain views.",
-  },
-  {
     name: "Post Falls",
     slug: "post-falls",
     state: "ID",
-    description: "Custom window coverings for Post Falls' growing communities.",
+    description: "Custom blinds, shades, and plantation shutters headquartered right here in Post Falls.",
+  },
+  {
+    name: "Coeur d'Alene",
+    slug: "coeur-d-alene",
+    state: "ID",
+    description: "Custom blinds, shades, shutters, and motorization for Coeur d'Alene homes and lake properties.",
   },
   {
     name: "Hayden",
     slug: "hayden",
     state: "ID",
-    description: "Expert window solutions for Hayden homes and lake properties.",
+    description: "Custom window blinds, cellular shades, and shutters for Hayden and Hayden Lake homes.",
   },
   {
     name: "Rathdrum",
     slug: "rathdrum",
     state: "ID",
-    description: "Quality window treatments for Rathdrum's expanding neighborhoods.",
+    description: "Quality custom blinds, roller shades, and shutters for Rathdrum's growing neighborhoods.",
   },
   {
     name: "Sandpoint",
     slug: "sandpoint",
     state: "ID",
-    description: "Luxury window coverings for Sandpoint's scenic lakeside homes.",
-  },
-  {
-    name: "Bellevue",
-    slug: "bellevue",
-    state: "WA",
-    description: "Premium Hunter Douglas window treatments for Bellevue's lakeside and in-town homes.",
-  },
-  {
-    name: "Kirkland",
-    slug: "kirkland",
-    state: "WA",
-    description: "Custom Hunter Douglas window coverings for Kirkland's waterfront homes.",
-  },
-  {
-    name: "Sammamish",
-    slug: "sammamish",
-    state: "WA",
-    description: "Hunter Douglas window treatments for Sammamish's lake and plateau homes.",
-  },
-  {
-    name: "Issaquah",
-    slug: "issaquah",
-    state: "WA",
-    description: "Quality Hunter Douglas shades for Issaquah's foothill neighborhoods.",
-  },
-  {
-    name: "Renton",
-    slug: "renton",
-    state: "WA",
-    description: "Hunter Douglas window treatments for Renton's lakeside and hillside homes.",
-  },
-  {
-    name: "Maple Valley",
-    slug: "maple-valley",
-    state: "WA",
-    description: "Custom Hunter Douglas window coverings for Maple Valley's growing communities.",
-  },
-  {
-    name: "Salt Lake City",
-    slug: "salt-lake-city",
-    state: "UT",
-    description: "Hunter Douglas and Alta window treatments for Salt Lake City's historic and bench homes.",
-  },
-  {
-    name: "Millcreek",
-    slug: "millcreek",
-    state: "UT",
-    description: "Hunter Douglas and Alta window coverings for Millcreek's east bench neighborhoods.",
-  },
-  {
-    name: "Holladay",
-    slug: "holladay",
-    state: "UT",
-    description: "Hunter Douglas and Alta window treatments for Holladay and Olympus Cove homes.",
-  },
-  {
-    name: "Draper",
-    slug: "draper",
-    state: "UT",
-    description: "Hunter Douglas and Alta window treatments for Draper's Corner Canyon and Suncrest homes.",
-  },
-  {
-    name: "South Jordan",
-    slug: "south-jordan",
-    state: "UT",
-    description: "Hunter Douglas and Alta window coverings for South Jordan and Daybreak homes.",
-  },
-  {
-    name: "Park City",
-    slug: "park-city",
-    state: "UT",
-    description: "Hunter Douglas and Alta window treatments for Park City's mountain and second homes.",
-  },
-  {
-    name: "Heber City",
-    slug: "heber-city",
-    state: "UT",
-    description: "Hunter Douglas and Alta window treatments for Heber City's growing valley homes.",
-  },
-  {
-    name: "Midway",
-    slug: "midway",
-    state: "UT",
-    description: "Hunter Douglas and Alta window coverings for Midway's Heber Valley homes.",
+    description: "Custom window coverings, solar shades, and motorization for Sandpoint and Bonner County homes.",
   },
 ] as const;
 
@@ -323,29 +239,19 @@ export const NAV_LINKS: NavLink[] = [
     href: "/products",
     children: [
       { label: "Our Work", href: "/gallery" },
-      { label: "Hunter Douglas", href: "/products/hunter-douglas" },
       ...PRODUCTS.map((p) => ({ label: p.name, href: `/products/${p.slug}` })),
+      { label: "Norman Shutters & Blinds", href: "/products/norman" },
+      { label: "Hunter Douglas", href: "/products/hunter-douglas" },
+      { label: "TWO Shutters & Shades", href: "/products/two" },
     ],
   },
   {
     label: "Service Areas",
     href: "/areas",
-    children: [
-      ...SERVICE_AREAS.filter((a) => a.state === "ID").map((a) => ({
-        label: a.name,
-        href: `/areas/${a.slug}`,
-      })),
-      { label: "Seattle Eastside", heading: true },
-      ...SERVICE_AREAS.filter((a) => a.state === "WA").map((a) => ({
-        label: a.name,
-        href: `/areas/${a.slug}`,
-      })),
-      { label: "Utah", heading: true },
-      ...SERVICE_AREAS.filter((a) => a.state === "UT").map((a) => ({
-        label: a.name,
-        href: `/areas/${a.slug}`,
-      })),
-    ],
+    children: SERVICE_AREAS.map((a) => ({
+      label: `${a.name}, ID`,
+      href: `/areas/${a.slug}`,
+    })),
   },
   { label: "Blog", href: "/blog" },
   { label: "Contact", href: "/contact" },

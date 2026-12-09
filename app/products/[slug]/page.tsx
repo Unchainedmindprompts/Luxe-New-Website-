@@ -9,10 +9,6 @@ import { InlineQuickQuote } from "@/components/InlineQuickQuote";
 import { RelatedDecisionArticles } from "@/components/RelatedDecisionArticles";
 import { ExteriorShadeOptions } from "@/components/ExteriorShadeOptions";
 import { ProductBuyingGuide } from "@/components/ProductBuyingGuide";
-import EastsideHdBlock from "@/components/EastsideHdBlock";
-import { EASTSIDE_HD } from "@/lib/eastside-hd";
-import UtahHdBlock from "@/components/UtahHdBlock";
-import { UTAH_HD } from "@/lib/utah-hd";
 import NorthIdahoHdBlock from "@/components/NorthIdahoHdBlock";
 import { NORTH_IDAHO_HD } from "@/lib/north-idaho-hd";
 import { CdaProductProof } from "@/components/CdaClientReviews";
@@ -193,20 +189,6 @@ export default async function ProductPage({ params }: Props) {
   const product = productPages[slug];
   if (!product) notFound();
   const isExterior = slug === "exterior-solar-shades";
-  // The one Eastside connection these pages carry (Mark's routing rule,
-  // Oct 17 2026): a Hunter Douglas only block linking to the HD page,
-  // the /eastside overview and the six HD city pages. Undefined for
-  // categories with no Hunter Douglas line, which render exactly as before.
-  const eastsideHd = EASTSIDE_HD[slug];
-  // The Utah twin of the block above (added Nov 4, 2026): a Hunter
-  // Douglas block linking to the /utah overview and the eight HD city
-  // pages, rendered at the same placements so both markets sit together.
-  const utahHd = UTAH_HD[slug];
-  // The North Idaho twin of the blocks above (added Nov 4, 2026): a
-  // Hunter Douglas block linking to the five North Idaho HD city pages,
-  // rendered at the same placements so all three markets sit together.
-  // Copy differs deliberately: Luxe installs in North Idaho, so the
-  // lifetime installation guarantee applies here.
   const northIdahoHd = NORTH_IDAHO_HD[slug];
 
   return (
@@ -315,12 +297,6 @@ export default async function ProductPage({ params }: Props) {
       {/* Beside the buying guide's Hunter Douglas mention, on the pages
           that have one. The remaining categories carry the block ahead of
           the final CTA below. */}
-      {eastsideHd?.placement === "after-guide" && (
-        <EastsideHdBlock data={eastsideHd} />
-      )}
-      {utahHd?.placement === "after-guide" && (
-        <UtahHdBlock data={utahHd} />
-      )}
       {northIdahoHd?.placement === "after-guide" && (
         <NorthIdahoHdBlock data={northIdahoHd} />
       )}
@@ -484,7 +460,7 @@ export default async function ProductPage({ params }: Props) {
       <InlineQuickQuote
         contextLabel={product.name}
         contextKind="product"
-        market={isExterior ? "north-idaho" : "all"}
+        market="north-idaho"
       />
 
       {/* FAQ */}
@@ -508,14 +484,6 @@ export default async function ProductPage({ params }: Props) {
         </div>
       </section>
 
-      {/* Categories with no buying guide carry the Eastside Hunter Douglas
-          block here, ahead of the final CTA. */}
-      {eastsideHd?.placement === "before-cta" && (
-        <EastsideHdBlock data={eastsideHd} />
-      )}
-      {utahHd?.placement === "before-cta" && (
-        <UtahHdBlock data={utahHd} />
-      )}
       {northIdahoHd?.placement === "before-cta" && (
         <NorthIdahoHdBlock data={northIdahoHd} />
       )}

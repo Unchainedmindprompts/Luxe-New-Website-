@@ -91,7 +91,6 @@ tags: [Hunter Douglas, PowerView, motorized shades, Apple Home, North Idaho]
 
 We serve homeowners in [Post Falls](/areas/post-falls), [Coeur d’Alene](/areas/coeur-d-alene), [Hayden](/areas/hayden), [Rathdrum](/areas/rathdrum), and [Sandpoint](/areas/sandpoint). Explore our [motorized window treatments](/products/motorization) or [book your free in-home consultation](/book).
 
-On Seattle's Eastside, we bring the same PowerView lineup to [Bellevue](/hunter-douglas-bellevue), [Kirkland](/hunter-douglas-kirkland), [Issaquah](/hunter-douglas-issaquah), [Sammamish](/hunter-douglas-sammamish), [Renton](/hunter-douglas-renton), and [Maple Valley](/hunter-douglas-maple-valley) by appointment, with measuring and installation coordinated through Hunter Douglas Installation Services. [See how Eastside service works](/eastside).
 
 ## Sources and Photography
 

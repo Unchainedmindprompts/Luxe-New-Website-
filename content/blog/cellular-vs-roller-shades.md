@@ -64,7 +64,6 @@ Both types motorize well. Hunter Douglas Duette cellular and the Hunter Douglas 
 
 We serve homeowners in [Post Falls](/areas/post-falls), [Coeur d'Alene](/areas/coeur-d-alene), [Hayden](/areas/hayden), [Rathdrum](/areas/rathdrum), and [Sandpoint](/areas/sandpoint). North Idaho installations are handled by our own team, with a lifetime installation guarantee. [Book a free in-home consultation](/book) and we will spec each room on its own merits, cellular where it earns its keep, roller where it looks right.
 
-On Seattle's Eastside, we bring the same comparison to [Bellevue](/hunter-douglas-bellevue), [Kirkland](/hunter-douglas-kirkland), [Issaquah](/hunter-douglas-issaquah), [Sammamish](/hunter-douglas-sammamish), [Renton](/hunter-douglas-renton), and [Maple Valley](/hunter-douglas-maple-valley) by appointment, with Hunter Douglas Duette cellular and Designer roller lines, and measuring and installation coordinated through Hunter Douglas Installation Services. [See how Eastside service works](/eastside).
 
 ## Sources and further reading
 

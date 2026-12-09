@@ -1,15 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-export const metadata: Metadata = {
-  title:
-    "Custom Window Treatments, Shades & Shutters | Coeur d'Alene, Post Falls & Utah | Luxe Window Works",
-  description:
-    "Free in-home consultations for custom blinds, motorized shades, plantation shutters, and Hunter Douglas & Alta window treatments across Coeur d'Alene & Post Falls (ID), Salt Lake City & Park City (UT), and Seattle's Eastside.",
-  alternates: {
-    canonical: "https://www.luxewindowworks.com",
-  },
-};
 import { JsonLd } from "@/components/JsonLd";
 import { TrackedCta } from "@/components/TrackedCta";
 import { CONVERSION_EVENTS } from "@/lib/conversion-events";
@@ -19,9 +10,19 @@ import { InlineQuickQuote } from "@/components/InlineQuickQuote";
 import { buildPageGraph } from "@/lib/schema";
 import { buildSmsHref } from "@/lib/sms";
 
+export const metadata: Metadata = {
+  title:
+    "Custom Blinds, Window Shades & Plantation Shutters in Post Falls & Coeur d'Alene, ID | Luxe Window Works",
+  description:
+    "Based in Post Falls, ID with 24 years of experience. Custom wood & faux-wood blinds, cellular & solar shades, motorized shades, and plantation shutters across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint — quality brands without showroom markup.",
+  alternates: {
+    canonical: "https://www.luxewindowworks.com",
+  },
+};
+
 function StarIcon() {
   return (
-    <svg className="w-4 h-4 text-gold" fill="currentColor" viewBox="0 0 20 20">
+    <svg className="w-4 h-4 text-gold" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
       <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
     </svg>
   );
@@ -33,9 +34,9 @@ const webpageNode = {
   "@type": "WebPage",
   "@id": `${BASE}/#webpage`,
   url: BASE,
-  name: "Premium Custom Window Treatments | Luxe Window Works",
+  name: "Custom Blinds, Window Shades & Plantation Shutters in Post Falls & Coeur d'Alene, ID | Luxe Window Works",
   description:
-    "Custom blinds, shades, shutters, and motorized window treatments. 24 years consulting, designing, and installing. Free in-home consultations in North Idaho, on Seattle's Eastside, and in the Salt Lake area.",
+    "Custom blinds, window shades, plantation shutters, and motorized window treatments based in Post Falls, ID. 24 years consulting, designing, and installing across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint.",
   isPartOf: { "@id": `${BASE}/#website` },
   about: { "@id": `${BASE}/#window-treatments` },
   mainEntity: { "@id": `${BASE}/#business` },
@@ -51,19 +52,24 @@ const webpageNode = {
 
 const HOMEPAGE_FAQS = [
   {
-    question: "What areas does Luxe Window Works serve?",
+    question: "What areas in North Idaho does Luxe Window Works serve?",
     answer:
-      "We serve North Idaho (Coeur d'Alene, Post Falls, Hayden, Rathdrum, and Sandpoint), six communities on Seattle's Eastside, and eight communities in the Salt Lake area. Free in-home consultations are available in every market we serve.",
+      "We are based in Post Falls, Idaho and serve homeowners throughout Post Falls, Coeur d'Alene, Hayden, Rathdrum, Sandpoint, and surrounding Kootenai County and Bonner County communities with free in-home consultations and professional installation.",
+  },
+  {
+    question: "Do I have to buy high-end luxury shades for every window in my house?",
+    answer:
+      "Not at all. Because we carry smart-value lines like Alta Window Fashions, Norman, and TWO right alongside flagship Hunter Douglas collections—and operate without retail showroom rent—most of our North Idaho clients mix tiers: splurging on main living areas or tall glass, and choosing durable, budget-smart blinds or shades in bedrooms and secondary rooms.",
   },
   {
     question: "What's included in the lifetime installation guarantee?",
     answer:
-      "Every window treatment we professionally install is backed by a lifetime installation guarantee. If a treatment we installed develops any installation-related issue — a loose bracket, a misaligned headrail, anything tied to how it was put up — we come back and make it right for as long as you own the home.",
+      "Every window treatment we professionally install is backed by our Lifetime Installation Guarantee. If a treatment we installed develops any installation-related issue — a loose bracket, a misaligned headrail, anything tied to how it was mounted — we come back and make it right at no charge for as long as you own your North Idaho home.",
   },
   {
-    question: "Why do you recommend cellular shades for Northern Idaho homes?",
+    question: "Why do you recommend cellular shades and composite shutters for North Idaho homes?",
     answer:
-      "Cellular (honeycomb) shades trap air inside their hexagonal cells, making them the most energy-efficient window covering available — R-values up to 7.86 on double-cell room darkening configurations. In Northern Idaho's heating-dominated climate, that translates to meaningfully lower winter heat loss and reduced summer heat gain.",
+      "North Idaho windows face hot afternoon summer sun and freezing winter nights. Cellular (honeycomb) shades trap air inside hexagonal cells (up to R-7.86 insulation) to cut winter heat loss and summer heat gain, while Norman Woodlore Plus composite shutters stay rock-solid through seasonal humidity and freeze-thaw swings.",
   },
 ] as const;
 
@@ -86,28 +92,28 @@ const homepageGraph = buildPageGraph([webpageNode, faqPageNode]);
 const PROBLEM_PATHS = [
   {
     title: "Too Much Heat or Glare",
-    body: "Reduce harsh sun, UV exposure, and room overheating.",
+    body: "Cut harsh afternoon sun, lake glare, and UV fading without losing your North Idaho view.",
     href: "/products/solar-shades",
     image: "/images/solutions/heat-glare.webp",
     alt: "Solar roller shades softening afternoon sunlight in a warm living room",
   },
   {
-    title: "Need More Privacy Without Losing Light",
-    body: "Find the right balance of privacy, filtered light, and views.",
-    href: "/products/banded-shades",
-    image: "/images/solutions/privacy-daylight.webp",
-    alt: "Light-filtering banded shades in a bright sitting room",
+    title: "Wood, Faux Wood & Composite Blinds",
+    body: "Crisp, durable 2-inch and 2.5-inch custom blinds measured to fit—far sturdier than cut-down store blinds.",
+    href: "/products/blinds",
+    image: "/images/gallery/dark-blinds-tall-windows.webp",
+    alt: "Custom horizontal blinds installed on tall sun-exposed windows",
   },
   {
-    title: "Better Sleep or Room Darkening",
-    body: "Create darker bedrooms and better light control where it matters most.",
+    title: "Warmth, Privacy & Better Sleep",
+    body: "Insulating honeycomb shades and blackout solutions built for cold Idaho winters and bright summer mornings.",
     href: "/products/cellular-shades",
     image: "/images/solutions/blackout-bedroom.webp",
     alt: "Closed cellular room darkening shades in a softly lit bedroom",
   },
   {
-    title: "Want Motorized Shades",
-    body: "Control everyday or hard-to-reach shades by remote, app, wall switch, or smart home system.",
+    title: "Motorized Shades & Shutters",
+    body: "Effortless remote, app, or wall-switch control for tall great-room glass—plus permanent Norman & hardwood shutters.",
     href: "/products/motorization",
     image: "/images/solutions/motorized-shades.webp",
     alt: "A handheld remote controlling roller shades on tall living room windows",
@@ -116,53 +122,75 @@ const PROBLEM_PATHS = [
 
 const PROCESS_STEPS = [
   {
-    title: "We Bring the Samples to You",
-    body: "See colors, fabrics, opacity levels, slat sizes, and product options in your actual home — not under showroom lighting.",
-    image: "/images/process-samples.png",
-    alt: "Fabric, color, and material samples laid out on a kitchen island during an in-home consultation",
+    title: "We Bring Real Samples to Your Light",
+    body: "Compare colors, fabrics, slat sizes, and price tiers against your actual walls, trim, and daylight—never under showroom fluorescents.",
+    image: "/images/gallery/flat-panel-roman-shades-timber-great-room.webp",
+    alt: "Flat panel Roman shades installed throughout a North Idaho timber great room",
   },
   {
-    title: "We Help You Choose Room by Room",
-    body: "Every window has a different job. We help you think through privacy, glare, insulation, room darkening, child safety, motorization, and style.",
-    image: "/images/process-room-by-room.png",
-    alt: "Open-plan home with different window treatments matched to each room",
+    title: "Splurge Where It Counts, Save Where It Doesn’t",
+    body: "Mix flagship Hunter Douglas or Norman shutters in your main living rooms with smart-value Alta blinds and shades in bedrooms to hit your budget.",
+    image: "/images/gallery/layered-shades-open-living-room.webp",
+    alt: "Coordinated layered shades across an open living room and kitchen",
   },
   {
-    title: "We Measure and Install Everything",
-    body: "No guesswork. No uneven brackets. No products that almost fit. Your treatments are professionally measured, installed, and backed by our lifetime installation guarantee.",
-    image: "/images/process-measure-install.png",
-    alt: "Measuring tape extended next to fabric samples and window treatments",
+    title: "Precision Laser Measuring & Guaranteed Install",
+    body: "No guesswork, no uneven brackets, and no subcontractors who disappear. Every job is measured and installed by us and backed for life.",
+    image: "/images/gallery/white-shutters-primary-bedroom.webp",
+    alt: "White plantation shutters custom fitted across a primary bedroom window wall",
   },
-];
+] as const;
 
 export default function HomePage() {
   return (
     <>
       <JsonLd data={homepageGraph} />
 
-      {/* Full-width hero featuring an actual Luxe installation. */}
+      {/* Hero: Clear North Idaho identity + Quality Without Showroom Markup */}
       <section aria-labelledby="hero-title" className="bg-charcoal pt-16 md:pt-20">
         <div className="relative isolate w-full overflow-hidden">
           <Image
             src="/images/luxe-completed-installation.webp"
-            alt="Hunter Douglas Vignette Roman Shades installed by Luxe Window Works in a living room with timber beams and a stone fireplace"
+            alt="Custom Roman shades installed by Luxe Window Works in a North Idaho living room with timber beams and a stone fireplace"
             fill
             className="object-cover object-[35%_center] md:object-center"
             priority
             sizes="100vw"
             quality={90}
           />
-          <div aria-hidden="true" className="absolute inset-0 bg-black/35 md:bg-transparent md:bg-gradient-to-r md:from-black/60 md:via-black/20 md:to-transparent" />
-          <div className="relative z-10 max-w-[1440px] mx-auto px-6 sm:px-10 pt-16 pb-40 md:pt-24 md:pb-36 lg:pt-28 lg:pb-36 min-h-[640px] md:min-h-[680px] lg:min-h-[740px] flex flex-col justify-center">
+          <div
+            aria-hidden="true"
+            className="absolute inset-0 bg-black/45 md:bg-transparent md:bg-gradient-to-r md:from-black/70 md:via-black/35 md:to-transparent"
+          />
+          <div className="relative z-10 max-w-[1440px] mx-auto px-6 sm:px-10 pt-14 pb-32 md:pt-24 md:pb-32 lg:pt-28 lg:pb-36 min-h-[620px] md:min-h-[680px] flex flex-col justify-center">
             <div className="max-w-2xl text-white [text-shadow:0_2px_8px_rgba(0,0,0,0.55)]">
-              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-white/95 mb-5">
-                North Idaho &middot; Seattle&rsquo;s Eastside &middot; Salt Lake &amp; Park City
+              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-gold mb-4">
+                Based in Post Falls &middot; Serving Coeur d&rsquo;Alene, Hayden, Rathdrum &amp; Sandpoint
               </p>
-              <h1 id="hero-title" className="font-serif text-4xl sm:text-5xl lg:text-6xl leading-[1.1] text-white text-balance">Beautiful options.<br />Personal service.<br />That’s Luxe.</h1>
-              <p className="mt-6 max-w-xl text-base sm:text-lg leading-relaxed text-white">Compare flagship Hunter Douglas alongside smart value-minded collections in your own light—from a single tricky window to your whole home, with personal guidance from first samples to final installation.</p>
+              <h1
+                id="hero-title"
+                className="font-serif text-4xl sm:text-5xl lg:text-6xl leading-[1.08] text-white text-balance"
+              >
+                Custom Blinds, Shades &amp; Shutters—Without the Showroom Markup.
+              </h1>
+              <p className="mt-6 max-w-xl text-base sm:text-lg leading-relaxed text-white">
+                Step up from big-box blinds without paying retail gallery overhead. Compare smart-value lines like Alta and Norman right alongside Hunter Douglas in your own daylight—measured and installed by a 24-year Post Falls specialist.
+              </p>
               <div className="mt-8 flex flex-col sm:flex-row sm:flex-wrap gap-3">
-                <TrackedCta href="#quick-quote" event={CONVERSION_EVENTS.ConsultCtaClick} className="inline-flex items-center justify-center bg-gold hover:bg-gold-dark text-charcoal rounded-full px-7 py-4 font-semibold [text-shadow:none] transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">Get a Free Quote or Ballpark</TrackedCta>
-                <TrackedCta href={BUSINESS.phoneHref} event={CONVERSION_EVENTS.PhoneClick} className="inline-flex items-center justify-center gap-2 border-2 border-white bg-black/30 hover:bg-white hover:text-charcoal text-white rounded-full px-7 py-4 font-semibold [text-shadow:none] transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">Call {BUSINESS.phone}</TrackedCta>
+                <TrackedCta
+                  href="#quick-quote"
+                  event={CONVERSION_EVENTS.ConsultCtaClick}
+                  className="inline-flex items-center justify-center bg-gold hover:bg-gold-dark text-charcoal rounded-full px-7 py-4 font-semibold [text-shadow:none] transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+                >
+                  Get a Free Quote or Ballpark
+                </TrackedCta>
+                <TrackedCta
+                  href={BUSINESS.phoneHref}
+                  event={CONVERSION_EVENTS.PhoneClick}
+                  className="inline-flex items-center justify-center gap-2 border-2 border-white bg-black/30 hover:bg-white hover:text-charcoal text-white rounded-full px-7 py-4 font-semibold [text-shadow:none] transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+                >
+                  Call {BUSINESS.phone}
+                </TrackedCta>
               </div>
               <p className="mt-4 text-sm text-white/95">
                 Have a quick question first?{" "}
@@ -177,29 +205,20 @@ export default function HomePage() {
               </p>
             </div>
           </div>
-          <div className="absolute z-10 bottom-5 left-6 right-6 sm:left-10 sm:right-auto w-fit max-w-[calc(100%-3rem)] rounded-md bg-charcoal/80 px-4 py-3 text-white">
-            <Image
-              src="/images/brands/hunter-douglas-white-horizontal.png"
-              alt="Hunter Douglas"
-              width={2048}
-              height={295}
-              className="h-auto w-[180px] sm:w-[220px]"
-              sizes="(min-width: 640px) 220px, 180px"
-            />
-            <p className="mt-2 text-[11px] sm:text-xs leading-relaxed">Vignette® Roman Shades by Hunter Douglas</p>
-            <p className="mt-1 text-[10px] sm:text-[11px] text-white/80">An actual Luxe Window Works installation</p>
+          <div className="absolute z-10 bottom-4 left-6 right-6 sm:left-10 sm:right-auto w-fit max-w-[calc(100%-3rem)] rounded-md bg-charcoal/85 px-4 py-2.5 text-white border border-white/10">
+            <p className="text-xs font-medium leading-relaxed">
+              Actual North Idaho installation by Luxe Window Works &middot; Custom Roman Shades
+            </p>
           </div>
         </div>
       </section>
 
       {/* Trust banner */}
-      <section className="bg-charcoal text-white py-5">
+      <section className="bg-charcoal text-white py-5 border-t border-white/10">
         <div className="container-luxe">
-          {/* Tighter gaps and a slightly smaller step at md than before:
-              "24 Years Consulting, Designing & Installing" is long enough that
-              the previous gap-x-8 / text-base combination wrapped "Serving
-              North Idaho" onto a second row around 2000px. */}
           <div className="flex flex-wrap items-center justify-center gap-x-5 lg:gap-x-7 gap-y-3 text-sm lg:text-[15px]">
+            <span className="text-warm-gray-300">Headquartered in Post Falls, ID</span>
+            <span className="hidden md:inline text-warm-gray-600">|</span>
             <span className="text-warm-gray-300">{BUSINESS.experience}</span>
             <span className="hidden md:inline text-warm-gray-600">|</span>
             <span className="text-warm-gray-300">{BUSINESS.guarantee}</span>
@@ -211,55 +230,190 @@ export default function HomePage() {
                 ))}
               </div>
               <span className="text-warm-gray-300">
-                {BUSINESS.google.rating.toFixed(1)} Google Rating
+                {BUSINESS.google.rating.toFixed(1)} Google Rating ({BUSINESS.google.reviewCount} Reviews)
               </span>
             </div>
-            <span className="hidden md:inline text-warm-gray-600">|</span>
-            <span className="text-warm-gray-300">Serving North Idaho · Seattle&apos;s Eastside · Salt Lake Area</span>
           </div>
         </div>
       </section>
 
-      <HunterDouglasFeature />
-
-      {/* Featured TWO collection */}
-      <section id="two-collection" aria-labelledby="two-collection-title" className="bg-warm-white pt-10 md:pt-16 scroll-mt-24">
-        <div className="w-full overflow-hidden bg-charcoal">
-          <div className="grid grid-cols-3 gap-1">
-            {[
-              { src: "/images/two/highprofile-classic.webp", alt: "TWO Highprofile Classic interior wood shutters in a bright sitting room", label: "Interior Shutters" },
-              { src: "/images/two/colourvue-living-natural.jpg", alt: "TWO Colourvue roller shades in a bright contemporary living room", label: "Roller Shades" },
-              { src: "/images/weatherwell-elite/IMG_1086.jpeg", alt: "Dark TWO exterior aluminum shutters with folding panels on a modern home", label: "Exterior Shutters" },
-            ].map((item) => (
-              <figure key={item.label} className="min-w-0">
-                <div className="relative aspect-[3/4] sm:aspect-[4/3]">
-                  <Image src={item.src} alt={item.alt} fill sizes="33vw" className="object-cover" />
+      {/* SCROLL #2: Problem-first navigation (ahead of brand brochures!) */}
+      <section id="find-your-solution" className="py-16 md:py-24 bg-cream scroll-mt-24">
+        <div className="container-luxe">
+          <div className="text-center max-w-2xl mx-auto mb-12">
+            <p className="text-xs font-semibold uppercase tracking-widest text-gold-ink mb-3">
+              Blinds &middot; Shades &middot; Plantation Shutters &middot; Motorization
+            </p>
+            <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl text-charcoal leading-tight">
+              What Are You Trying to Solve?
+            </h2>
+            <p className="mt-4 text-lg text-warm-gray-600 leading-relaxed">
+              Start with the room or window problem—we bring the right options to your house.
+            </p>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            {PROBLEM_PATHS.map((path) => (
+              <Link
+                key={path.title}
+                href={path.href}
+                className="group bg-white rounded-2xl border border-warm-gray-200/60 overflow-hidden hover:shadow-lg hover:border-gold/30 transition-all flex flex-col"
+              >
+                <div className="relative aspect-[4/3] overflow-hidden bg-warm-gray-100">
+                  <Image
+                    src={path.image}
+                    alt={path.alt}
+                    fill
+                    sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
+                    className="object-cover group-hover:scale-105 transition-transform duration-500"
+                  />
                 </div>
-                <figcaption className="px-2 py-3 sm:px-5 sm:py-4 text-center text-xs sm:text-base font-medium text-white">{item.label}</figcaption>
-              </figure>
+                <div className="p-6 flex flex-col flex-1">
+                  <h3 className="font-serif text-lg font-semibold text-charcoal group-hover:text-gold-ink transition-colors leading-snug">
+                    {path.title}
+                  </h3>
+                  <p className="mt-3 text-sm text-warm-gray-600 leading-relaxed flex-1">
+                    {path.body}
+                  </p>
+                  <span className="inline-flex items-center gap-1 mt-5 text-sm font-semibold text-charcoal group-hover:text-gold-ink transition-colors">
+                    See options
+                    <svg
+                      className="w-4 h-4 group-hover:translate-x-1 transition-transform"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                      aria-hidden="true"
+                    >
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+                    </svg>
+                  </span>
+                </div>
+              </Link>
             ))}
           </div>
-          <div className="border-t border-white/15 p-6 sm:p-10 lg:px-14 lg:py-12 text-white flex flex-col lg:flex-row lg:items-center lg:justify-between gap-7">
-            <div className="max-w-3xl">
-              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-gold">New at Luxe Window Works</p>
-              <h2 id="two-collection-title" className="font-serif text-3xl sm:text-4xl lg:text-5xl leading-tight mt-3">Meet the TWO collection.</h2>
-              <p className="mt-4 text-base sm:text-lg leading-relaxed text-white/90">Interior shutters, roller shades, outdoor aluminum shutters, exterior shades and automation—six product families, with Luxe’s personal service.</p>
-            </div>
-            <Link href="/products/two" className="inline-flex self-start lg:self-center shrink-0 items-center justify-center rounded-full bg-cream text-charcoal px-7 py-4 font-semibold hover:bg-white transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold">
-              Explore the Collection <span aria-hidden="true" className="ml-3">→</span>
+          <div className="mt-9 flex flex-wrap items-center justify-center gap-3">
+            <Link
+              href="/products/shutters"
+              className="rounded-full bg-white border border-warm-gray-200 hover:border-charcoal px-5 py-2.5 text-sm font-semibold text-charcoal transition-colors"
+            >
+              Plantation Shutters →
+            </Link>
+            <Link
+              href="/products/roller-shades"
+              className="rounded-full bg-white border border-warm-gray-200 hover:border-charcoal px-5 py-2.5 text-sm font-semibold text-charcoal transition-colors"
+            >
+              Roller Shades →
+            </Link>
+            <Link
+              href="/products/roman-shades"
+              className="rounded-full bg-white border border-warm-gray-200 hover:border-charcoal px-5 py-2.5 text-sm font-semibold text-charcoal transition-colors"
+            >
+              Roman Shades →
+            </Link>
+            <Link
+              href="/products/exterior-solar-shades"
+              className="rounded-full bg-white border border-warm-gray-200 hover:border-charcoal px-5 py-2.5 text-sm font-semibold text-charcoal transition-colors"
+            >
+              Exterior Patio Shades →
+            </Link>
+            <Link
+              href="/products"
+              className="rounded-full bg-charcoal hover:bg-black text-white px-6 py-2.5 text-sm font-semibold transition-colors"
+            >
+              View All Products →
             </Link>
           </div>
         </div>
       </section>
 
-      {/* Founder specialist proof + Featured testimonial */}
-      <section className="py-14 md:py-20 bg-warm-white">
+      {/* SCROLL #3: Why Smart Value Buyers Choose Luxe Over Big-Box & Retail Showrooms */}
+      <section className="py-16 md:py-24 bg-warm-white">
+        <div className="container-luxe max-w-5xl">
+          <div className="text-center max-w-3xl mx-auto mb-12">
+            <p className="text-xs font-semibold uppercase tracking-widest text-gold-ink mb-3">
+              Quality Products &middot; Honest Local Pricing
+            </p>
+            <h2 className="font-serif text-3xl sm:text-4xl text-charcoal leading-tight">
+              Better Than Big-Box Blinds. Smarter Than Paying Showroom Rent.
+            </h2>
+            <p className="mt-4 text-lg text-warm-gray-600 leading-relaxed">
+              You shouldn&apos;t have to choose between flimsy store-cut vinyl blinds and overpriced retail showroom quotes. Because we operate out of Post Falls without retail storefront overhead, your budget goes into better products and careful installation.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div className="rounded-2xl border border-warm-gray-200 bg-white p-7">
+              <p className="text-xs font-semibold uppercase tracking-wider text-warm-gray-600">
+                Big-Box &amp; Online DIY
+              </p>
+              <h3 className="mt-2 font-serif text-xl text-charcoal">
+                Cheap Upfront, Short Lifespan
+              </h3>
+              <ul className="mt-4 space-y-3 text-sm text-warm-gray-600 leading-relaxed">
+                <li>&bull; Cut-down vinyl and entry-grade mechanisms that warp or snap in North Idaho sun</li>
+                <li>&bull; If your measurement is off by 1/4 inch, you own the mistake</li>
+                <li>&bull; No design help matching undertones, mount depth, or light gaps</li>
+              </ul>
+            </div>
+
+            <div className="rounded-2xl border border-warm-gray-200 bg-white p-7">
+              <p className="text-xs font-semibold uppercase tracking-wider text-warm-gray-600">
+                Retail Galleries &amp; Franchises
+              </p>
+              <h3 className="mt-2 font-serif text-xl text-charcoal">
+                High Overhead &amp; Sales Games
+              </h3>
+              <ul className="mt-4 space-y-3 text-sm text-warm-gray-600 leading-relaxed">
+                <li>&bull; Retail storefront leases and franchise royalties baked into your quote</li>
+                <li>&bull; Inflated list prices dressed up as &ldquo;40% off this week only&rdquo;</li>
+                <li>&bull; Commissioned reps pushing one pricey brand for every room</li>
+              </ul>
+            </div>
+
+            <div className="rounded-2xl border-2 border-gold bg-cream p-7 shadow-sm">
+              <p className="text-xs font-semibold uppercase tracking-wider text-gold-ink">
+                Luxe Window Works &middot; Post Falls Direct
+              </p>
+              <h3 className="mt-2 font-serif text-xl text-charcoal">
+                Custom Quality, Smart Value
+              </h3>
+              <ul className="mt-4 space-y-3 text-sm text-charcoal leading-relaxed">
+                <li>
+                  <strong className="text-gold-ink">✓</strong>{" "}
+                  <strong>6 custom brands in one visit:</strong> Compare value-smart{" "}
+                  <Link href="/blog/alta-vs-hunter-douglas" className="underline underline-offset-2 hover:text-gold-ink">
+                    Alta
+                  </Link>{" "}
+                  &amp;{" "}
+                  <Link href="/products/norman" className="underline underline-offset-2 hover:text-gold-ink">
+                    Norman
+                  </Link>{" "}
+                  side-by-side with{" "}
+                  <Link href="/products/hunter-douglas" className="underline underline-offset-2 hover:text-gold-ink">
+                    Hunter Douglas
+                  </Link>
+                </li>
+                <li>
+                  <strong className="text-gold-ink">✓</strong>{" "}
+                  <strong>Room-by-room budget strategy:</strong> Splurge on main living spaces, save 25–35% on bedrooms
+                </li>
+                <li>
+                  <strong className="text-gold-ink">✓</strong>{" "}
+                  <strong>One honest written price</strong> + our Lifetime Installation Guarantee
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* SCROLL #4: Founder specialist proof + Featured testimonial */}
+      <section className="pb-16 md:pb-20 bg-warm-white">
         <div className="container-luxe max-w-5xl">
           <div className="grid grid-cols-1 md:grid-cols-[260px_1fr] lg:grid-cols-[300px_1fr] gap-8 lg:gap-12 items-center bg-cream rounded-3xl border border-warm-gray-200/70 p-6 sm:p-10">
             <div className="mx-auto w-48 sm:w-56 md:w-full">
               <Image
                 src="/images/mark-photo.webp"
-                alt="Mark Abplanalp, Owner and 24-Year Window Treatment Specialist at Luxe Window Works"
+                alt="Mark Abplanalp, Owner and 24-Year Window Treatment Specialist at Luxe Window Works in Post Falls, ID"
                 width={600}
                 height={700}
                 sizes="(min-width: 768px) 300px, 224px"
@@ -272,21 +426,21 @@ export default function HomePage() {
                   <StarIcon key={i} />
                 ))}
                 <span className="ml-2 text-xs font-semibold uppercase tracking-widest text-gold-ink">
-                  Direct 24-Year Specialist &middot; Not a Franchise
+                  Post Falls Local Owner &middot; Not a Franchise
                 </span>
               </div>
               <blockquote className="font-serif text-2xl sm:text-3xl text-charcoal leading-snug italic">
                 &ldquo;His design recommendation proved to be perfect.&rdquo;
               </blockquote>
               <p className="mt-2 text-sm text-warm-gray-600 font-medium">
-                — Brad G., Verified Google Review
+                — Brad G., Verified North Idaho Google Review
               </p>
               <p className="mt-4 text-warm-gray-700 leading-relaxed">
-                Founded by <strong className="text-charcoal">Mark Abplanalp</strong> (in window treatments since 2002), Luxe Window Works brings real fabric, shutter, and automation samples directly to your windows across North Idaho, Seattle&apos;s Eastside, and the Salt Lake area. Whether you want flagship Hunter Douglas or high-value Alta and Norman options—for two tricky windows or an entire custom home—you get straight advice and one honest price without inflated &ldquo;40% off&rdquo; sales games.
+                Founded by <strong className="text-charcoal">Mark Abplanalp</strong> (in window treatments since 2002), Luxe Window Works is based right here in <strong className="text-charcoal">Post Falls</strong> and serves homeowners across Coeur d&apos;Alene, Hayden, Rathdrum, and Sandpoint. Whether you need durable faux-wood blinds for three bedrooms, Norman Woodlore plantation shutters, or motorized shades for a tall lake-view great room, you deal directly with the owner from first sample to final screw.
               </p>
               <div className="mt-6 flex flex-wrap items-center gap-3">
                 <TrackedCta
-                  href={`sms:${BUSINESS.phoneE164}`}
+                  href={buildSmsHref()}
                   event={CONVERSION_EVENTS.TextClick}
                   className="inline-flex items-center justify-center rounded-full bg-charcoal hover:bg-black text-white px-5 py-3 text-sm font-semibold transition-colors"
                 >
@@ -311,77 +465,18 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Find the right treatment */}
-      <section id="find-your-solution" className="py-20 md:py-28 bg-cream scroll-mt-24">
-        <div className="container-luxe">
-          <div className="text-center max-w-2xl mx-auto mb-14">
-            <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl text-charcoal leading-tight">
-              What Are You Trying to Solve?
-            </h2>
-            <p className="mt-4 text-lg text-warm-gray-600 leading-relaxed">
-              Start with the problem. We&apos;ll help you find the right treatment.
-            </p>
-          </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-            {PROBLEM_PATHS.map((path) => (
-              <Link
-                key={path.title}
-                href={path.href}
-                className="group bg-white rounded-2xl border border-warm-gray-200/60 overflow-hidden hover:shadow-lg hover:border-gold/30 transition-all flex flex-col"
-              >
-                <div className="relative aspect-[4/3] overflow-hidden bg-warm-gray-100">
-                  <Image
-                    src={path.image}
-                    alt={path.alt}
-                    fill
-                    sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
-                    className="object-cover group-hover:scale-105 transition-transform duration-500"
-                  />
-                </div>
-                <div className="p-6 flex flex-col flex-1">
-                <h3 className="font-serif text-lg font-semibold text-charcoal group-hover:text-gold-ink transition-colors leading-snug">
-                  {path.title}
-                </h3>
-                <p className="mt-3 text-sm text-warm-gray-600 leading-relaxed flex-1">
-                  {path.body}
-                </p>
-                <span className="inline-flex items-center gap-1 mt-5 text-sm font-medium text-charcoal group-hover:text-gold-ink transition-colors">
-                  See what works
-                  <svg
-                    className="w-4 h-4 group-hover:translate-x-1 transition-transform"
-                    fill="none"
-                    viewBox="0 0 24 24"
-                    stroke="currentColor"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth={2}
-                      d="M9 5l7 7-7 7"
-                    />
-                  </svg>
-                </span>
-                </div>
-              </Link>
-            ))}
-          </div>
-          <div className="mt-10 text-center">
-            <Link href="/products" className="inline-flex items-center justify-center gap-3 rounded-full bg-charcoal text-white px-7 py-4 font-semibold hover:bg-warm-gray-800 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold">
-              Explore All Window Treatments <span aria-hidden="true">→</span>
-            </Link>
-          </div>
-        </div>
-      </section>
+      {/* SCROLL #5: On-page 15-Second Quick Quote Form */}
+      <InlineQuickQuote market="north-idaho" />
 
-      {/* Process and the Luxe experience */}
-      <section className="py-20 md:py-28 bg-warm-white">
+      {/* SCROLL #6: Process with real Luxe installation photography */}
+      <section className="py-20 md:py-24 bg-warm-white">
         <div className="container-luxe">
           <div className="text-center max-w-2xl mx-auto mb-14">
             <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl text-charcoal leading-tight">
-              A Simpler Way to Buy Custom Window Treatments
+              A Simpler Way to Buy Blinds, Shades &amp; Shutters
             </h2>
             <p className="mt-4 text-lg text-warm-gray-600 leading-relaxed">
-              Personal guidance from your first look at samples to the final installation. We help you compare styles, materials, and features so you can choose confidently within your budget.
+              Personal guidance from your first look at samples to final installation—built around your windows and the budget you want to stay comfortable in.
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
@@ -415,26 +510,18 @@ export default function HomePage() {
               </div>
             ))}
           </div>
-          <div className="mt-12 text-center max-w-2xl mx-auto">
-            <h3 className="font-serif text-2xl sm:text-3xl text-charcoal">Not sure where to start?</h3>
-            <p className="mt-4 text-base leading-relaxed text-warm-gray-600">Explore a selection of our best-value blinds and shades, compare options, and get a feel for your budget. A free in-home consultation is the simplest place to begin: we bring the samples to you and price your actual windows.</p>
-            <Link href="/book" className="mt-6 inline-flex items-center justify-center gap-3 rounded-full bg-charcoal text-white px-7 py-4 font-semibold hover:bg-warm-gray-800 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold">
-              Request a Free Consultation <span aria-hidden="true">→</span>
-            </Link>
-            <p className="mt-4 text-sm leading-relaxed text-warm-gray-600">No pressure, and the consultation is free. Professional measuring and installation are included with every project.</p>
-          </div>
         </div>
       </section>
 
-      {/* Customer reviews */}
-      <section className="py-20 md:py-28 bg-cream">
+      {/* SCROLL #7: Customer reviews */}
+      <section className="py-20 md:py-24 bg-cream">
         <div className="container-luxe">
           <div className="text-center max-w-2xl mx-auto mb-14">
             <p className="text-gold-ink font-medium text-sm uppercase tracking-widest mb-4">
-              What Our Clients Say
+              5.0 ★ Across {BUSINESS.google.reviewCount} Google Reviews
             </p>
             <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl text-charcoal leading-tight">
-              Homeowners Trust Luxe Window Works
+              Why North Idaho Homeowners Recommend Luxe
             </h2>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -472,7 +559,7 @@ export default function HomePage() {
                 ))}
               </span>
               Read all {BUSINESS.google.reviewCount} reviews on Google
-              <svg className="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <svg className="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
               </svg>
             </a>
@@ -480,73 +567,85 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Service areas */}
+      {/* SCROLL #8: Pure 100% North Idaho Service Areas */}
       <section className="py-16 md:py-20 bg-warm-white">
-        <div className="container-luxe">
+        <div className="container-luxe max-w-5xl">
           <div className="text-center max-w-2xl mx-auto mb-10">
+            <p className="text-xs font-semibold uppercase tracking-widest text-gold-ink mb-3">
+              100% Local North Idaho Service
+            </p>
             <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl text-charcoal leading-tight">
-              Proudly Serving Three Markets
+              Based in Post Falls &middot; Serving Kootenai &amp; Bonner County
             </h2>
             <p className="mt-4 text-warm-gray-600 text-base md:text-lg leading-relaxed">
-              Luxe Window Works provides in-home consultations and professional installation throughout North Idaho, on Seattle&apos;s Eastside, and in the Salt Lake area. Every community we serve is listed on our{" "}
-              <Link href="/areas" className="text-gold-ink hover:text-charcoal underline underline-offset-4 transition-colors">service areas page</Link>.
+              We bring our mobile sample library directly to homes throughout Post Falls, Coeur d&apos;Alene, Hayden, Rathdrum, Sandpoint, and surrounding North Idaho communities.
             </p>
           </div>
-          <div className="flex flex-wrap justify-center gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
             {SERVICE_AREAS.map((area) => (
               <Link
                 key={area.slug}
                 href={`/areas/${area.slug}`}
-                className="bg-white hover:bg-charcoal hover:text-white text-charcoal border border-warm-gray-200 px-6 py-3 rounded-full font-medium transition-all hover:shadow-md"
+                className="group bg-cream/70 hover:bg-charcoal border border-warm-gray-200 rounded-2xl p-5 text-center transition-all hover:shadow-md"
               >
-                {area.name}
+                <p className="font-serif text-lg font-semibold text-charcoal group-hover:text-white transition-colors">
+                  {area.name}, ID
+                </p>
+                <p className="mt-1.5 text-xs text-warm-gray-600 group-hover:text-warm-gray-300 leading-relaxed">
+                  Local blinds, shades &amp; shutters →
+                </p>
               </Link>
             ))}
           </div>
         </div>
       </section>
 
-      {/* Eastside Hunter Douglas service */}
-      <section className="py-10 md:py-12 bg-cream border-y border-warm-gray-200">
-        <div className="container-luxe flex flex-col items-center gap-5 text-center md:flex-row md:justify-between md:text-left">
-          <div className="max-w-2xl">
-            <h2 className="font-serif text-xl sm:text-2xl text-charcoal leading-tight">
-              Now Serving Seattle&apos;s Eastside for Hunter Douglas
-            </h2>
-            <p className="mt-2 text-warm-gray-600 leading-relaxed">
-              Bellevue, Kirkland, Sammamish, Issaquah, Renton, and Maple Valley: in-home Hunter Douglas consultations by appointment, with measuring and installation through Hunter Douglas Installation Services.
-            </p>
+      {/* Brand collections below the fold: Norman, TWO, and Hunter Douglas */}
+      <section className="py-12 bg-cream border-t border-warm-gray-200">
+        <div className="container-luxe max-w-5xl grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="bg-white rounded-2xl border border-warm-gray-200 p-7 flex flex-col justify-between">
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-widest text-gold-ink">
+                Norman Partner Since 2009
+              </p>
+              <h2 className="mt-2 font-serif text-2xl text-charcoal">
+                Norman® Woodlore &amp; Normandy Shutters &amp; Blinds
+              </h2>
+              <p className="mt-3 text-sm text-warm-gray-600 leading-relaxed">
+                Moisture-tough Woodlore® Plus composite shutters, prescription-dried Normandy® hardwood shutters, SmartPrivacy® blinds, and Portrait™ honeycomb shades—custom built for North Idaho freeze-thaw winters.
+              </p>
+            </div>
+            <Link
+              href="/products/norman"
+              className="mt-6 inline-block text-sm font-semibold text-charcoal underline underline-offset-4 hover:text-gold-ink"
+            >
+              Explore Norman Shutters &amp; Blinds →
+            </Link>
           </div>
-          <Link
-            href="/eastside"
-            className="shrink-0 bg-charcoal hover:bg-black text-white px-6 py-3 rounded-full font-medium transition-all hover:shadow-md"
-          >
-            Explore Eastside Service →
-          </Link>
+
+          <div className="bg-white rounded-2xl border border-warm-gray-200 p-7 flex flex-col justify-between">
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-widest text-gold-ink">
+                Indoor &amp; 4-Season Outdoor Living
+              </p>
+              <h2 className="mt-2 font-serif text-2xl text-charcoal">
+                TWO Shutters, Shades &amp; Weatherwell Elite
+              </h2>
+              <p className="mt-3 text-sm text-warm-gray-600 leading-relaxed">
+                Interior hardwood and polyresin shutters, Colourvue roller shades, Shadesol patio shades, and lockable Weatherwell Elite aluminum shutters for covered North Idaho decks and patios.
+              </p>
+            </div>
+            <Link
+              href="/products/two"
+              className="mt-6 inline-block text-sm font-semibold text-charcoal underline underline-offset-4 hover:text-gold-ink"
+            >
+              Explore the TWO Collection →
+            </Link>
+          </div>
         </div>
       </section>
 
-      {/* Utah Hunter Douglas and Alta service */}
-      <section className="py-10 md:py-12 bg-cream border-b border-warm-gray-200">
-        <div className="container-luxe flex flex-col items-center gap-5 text-center md:flex-row md:justify-between md:text-left">
-          <div className="max-w-2xl">
-            <h2 className="font-serif text-xl sm:text-2xl text-charcoal leading-tight">
-              Now Serving Utah&apos;s Salt Lake Area for Hunter Douglas &amp; Alta
-            </h2>
-            <p className="mt-2 text-warm-gray-600 leading-relaxed">
-              Salt Lake City, Millcreek, Holladay, Draper, South Jordan, Park City, Heber City, and Midway: in-home consultations by appointment, with measuring and installation through Hunter Douglas Installation Services for both brands.
-            </p>
-          </div>
-          <Link
-            href="/utah"
-            className="shrink-0 bg-charcoal hover:bg-black text-white px-6 py-3 rounded-full font-medium transition-all hover:shadow-md"
-          >
-            Explore Utah Service →
-          </Link>
-        </div>
-      </section>
-
-      <InlineQuickQuote market="all" />
+      <HunterDouglasFeature />
 
       {/* FAQ */}
       <section className="py-16 md:py-20 bg-cream">
@@ -575,10 +674,10 @@ export default function HomePage() {
       <section className="py-20 md:py-28 bg-charcoal text-white">
         <div className="container-luxe text-center max-w-3xl mx-auto">
           <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl leading-tight">
-            Bring the Luxe Experience Home
+            Ready to Compare Options in Your Own Light?
           </h2>
           <p className="mt-6 text-lg text-warm-gray-300 leading-relaxed">
-            Beautiful blinds and shades. Expert guidance. Options that fit your budget. It all starts with a free in-home consultation.
+            Custom blinds, shades, and shutters without showroom markup. Free in-home consultation across Post Falls, Coeur d&apos;Alene, Hayden, Rathdrum, and Sandpoint.
           </p>
           <div className="mt-10 flex flex-col sm:flex-row flex-wrap items-center justify-center gap-4">
             <TrackedCta

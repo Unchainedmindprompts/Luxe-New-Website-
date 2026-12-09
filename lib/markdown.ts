@@ -167,28 +167,26 @@ export function renderMarkdownForPath(rawPathname: string): MarkdownRenderResult
 
   // 1. Homepage
   if (pathname === "/") {
-    const idahoCities = SERVICE_AREAS.filter((a) => a.state === "ID").map((a) => `[${a.name}](${ORIGIN}/areas/${a.slug})`).join(", ");
-    const waCities = SERVICE_AREAS.filter((a) => a.state === "WA").map((a) => `[${a.name}](${ORIGIN}/areas/${a.slug})`).join(", ");
-    const utCities = SERVICE_AREAS.filter((a) => a.state === "UT").map((a) => `[${a.name}](${ORIGIN}/areas/${a.slug})`).join(", ");
+    const idahoCities = SERVICE_AREAS.map((a) => `[${a.name}](${ORIGIN}/areas/${a.slug})`).join(", ");
 
     return {
       status: 200,
       body: frontmatter(
         {
-          title: `Premium Custom Window Treatments | ${BUSINESS.name}`,
+          title: `Custom Blinds, Shades & Shutters in Post Falls & Coeur d'Alene, ID | ${BUSINESS.name}`,
           description:
-            "Independent in-home consultations for custom blinds, shades, shutters, and motorization across North Idaho, Seattle's Eastside, and the Salt Lake area.",
+            "Custom blinds, window shades, plantation shutters, and motorization in Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint, ID. Quality brands without the showroom markup.",
           canonical_url: ORIGIN,
         },
         [
-          `# ${BUSINESS.name} — Custom Window Treatments by In-Home Consultation`,
+          `# ${BUSINESS.name} — Custom Blinds, Shades & Shutters in Post Falls & North Idaho`,
           "",
-          `${BUSINESS.name} (${BUSINESS.legalName}), founded by ${BUSINESS.ownerFullName} (${BUSINESS.experience}), provides free in-home window treatment consultations, precision measuring, and professional installation. Headquartered in Post Falls, Idaho (\`publicAccess: false\` — mobile showroom model; we bring physical samples directly to your home).`,
+          `${BUSINESS.name} (${BUSINESS.legalName}), founded by ${BUSINESS.ownerFullName} (${BUSINESS.experience}), provides free in-home window treatment consultations, precision laser measuring, and professional installation across North Idaho. Based in Post Falls, Idaho (\`publicAccess: false\` — mobile showroom model; we bring physical samples directly to your home without retail showroom overhead).`,
           "",
-          "## Markets & Service Model",
-          `- **North Idaho (Full Catalog + Luxe Installation + Lifetime Installation Guarantee):** ${idahoCities} (plus surrounding Kootenai County and Greater Spokane). Brands carried: Hunter Douglas, Norman, Alta Window Fashions, Lafayette Interior Fashions, Corradi USA exterior solar shades, and The Window Outfitters (TWO USA).`,
-          `- **Seattle's Eastside, WA ([Overview](${ORIGIN}/eastside)):** ${waCities}. In-home consultations by appointment for Hunter Douglas and Alta Window Fashions; certified measuring and installation through Hunter Douglas Installation Services.`,
-          `- **Utah Salt Lake & Wasatch Back ([Overview](${ORIGIN}/utah)):** ${utCities}. In-home consultations by appointment for Hunter Douglas and Alta Window Fashions; certified measuring and installation through Hunter Douglas Installation Services.`,
+          "## North Idaho Service Area & Full Brand Lineup",
+          `- **Communities Served:** ${idahoCities} (plus surrounding Kootenai County and Bonner County communities in North Idaho).`,
+          "- **Brands Carried:** Hunter Douglas, Alta Window Fashions, Norman, Lafayette Interior Fashions, Corradi USA exterior solar shades, and The Window Outfitters (TWO USA).",
+          "- **Installation & Warranty:** Measured and installed directly by Luxe Window Works, backed by manufacturer warranties plus our Lifetime Installation Guarantee.",
           "",
           "## Product Categories",
           ...PRODUCTS.map(
@@ -217,7 +215,7 @@ export function renderMarkdownForPath(rawPathname: string): MarkdownRenderResult
         {
           title: `About ${BUSINESS.ownerFullName} | 24 Years in Window Treatments`,
           description:
-            "Luxe Window Works brings 24 years of experience to custom window treatments and outdoor shading projects across North Idaho, Seattle's Eastside, and the Salt Lake area.",
+            "Luxe Window Works brings 24 years of experience to custom blinds, shades, shutters, and outdoor shading projects in Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint.",
           canonical_url: `${ORIGIN}/about`,
         },
         [
@@ -225,14 +223,13 @@ export function renderMarkdownForPath(rawPathname: string): MarkdownRenderResult
           "",
           `${BUSINESS.ownerFullName} has worked in custom window treatments since ${BUSINESS.industrySinceYear} (${BUSINESS.experience}), including 20 years as an authorized Hunter Douglas dealer and a Norman partner since 2009.`,
           "",
-          `${BUSINESS.name} operates without retail showroom overhead so pricing goes into premium custom products and careful installation rather than showroom rent. Every consultation happens in your own rooms and natural light.`,
+          `${BUSINESS.name} is based in Post Falls, Idaho and operates without retail showroom overhead so pricing goes into quality custom products and careful installation rather than showroom rent. Every consultation happens in your own rooms and natural light.`,
           "",
           "## Manufacturers Carried",
           ...BUSINESS.brands.map((b) => `- ${b}`),
           "",
-          "## Regional Service & Warranties",
-          "- **North Idaho:** Consultations, laser measuring, and installation performed directly by Luxe Window Works, backed by our Lifetime Installation Guarantee plus manufacturer product warranties.",
-          "- **Seattle's Eastside & Utah's Salt Lake Area:** Consultations by appointment for Hunter Douglas and Alta Window Fashions, with certified measuring (guaranteed for fit) and installation performed through Hunter Douglas Installation Services.",
+          "## Direct Measuring, Installation & Guarantee",
+          "- **North Idaho Direct Service:** Consultations, precision laser measuring, and installation performed directly by Luxe Window Works across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint, backed by our Lifetime Installation Guarantee plus manufacturer product warranties.",
           "",
           nextStepFooter(),
         ].join("\n")
@@ -246,7 +243,7 @@ export function renderMarkdownForPath(rawPathname: string): MarkdownRenderResult
       body: frontmatter(
         {
           title: `Contact | Free In-Home Consultation — ${BUSINESS.name}`,
-          description: `Contact ${BUSINESS.name} for a free in-home window treatment consultation across North Idaho, Seattle's Eastside, and the Salt Lake area.`,
+          description: `Contact ${BUSINESS.name} in Post Falls for a free in-home window treatment consultation across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint.`,
           canonical_url: `${ORIGIN}/contact`,
         },
         [
@@ -259,7 +256,7 @@ export function renderMarkdownForPath(rawPathname: string): MarkdownRenderResult
           `- **Email:** ${BUSINESS.email}`,
           `- **Headquarters:** ${BUSINESS.address.full} (mobile consultation service — no walk-in showroom required)`,
           `- **Hours:** Mon–Fri 9:00 AM – 5:00 PM · Sat 10:00 AM – 2:00 PM · Sun Closed`,
-          `- **Markets Served:** North Idaho, Seattle's Eastside (WA), and the Salt Lake / Wasatch Back area (UT)`,
+          `- **Service Area:** Post Falls, Coeur d'Alene, Hayden, Rathdrum, Sandpoint, and surrounding North Idaho communities`,
           "",
           "## How to Submit an Inquiry",
           `- **Human web form (\`${ORIGIN}/contact\`):** Requires \`name\` plus either \`phone\` or \`email\` (project notes and preferred contact method are optional). Submitting initiates a human response within 24 hours—it does not confirm a calendar appointment.`,
@@ -310,7 +307,7 @@ export function renderMarkdownForPath(rawPathname: string): MarkdownRenderResult
         {
           title: `Book a Free Consultation | ${BUSINESS.name}`,
           description:
-            "Schedule your free in-home window treatment consultation with Luxe Window Works across North Idaho, Seattle's Eastside, and the Salt Lake area.",
+            "Schedule your free in-home window treatment consultation with Luxe Window Works across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint, ID.",
           canonical_url: `${ORIGIN}/book`,
         },
         [
@@ -344,7 +341,7 @@ export function renderMarkdownForPath(rawPathname: string): MarkdownRenderResult
         [
           `# Request a Free Window Treatment Consultation`,
           "",
-          `${BUSINESS.name} brings samples to your home across North Idaho, Seattle's Eastside, and the Salt Lake area. Submit your name and phone number or email address to request follow-up within 24 hours, or visit [${ORIGIN}/book](${ORIGIN}/book) for canonical booking details.`,
+          `${BUSINESS.name} brings samples to your home across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint. Submit your name and phone number or email address to request follow-up within 24 hours, or visit [${ORIGIN}/book](${ORIGIN}/book) for canonical booking details.`,
           "",
           nextStepFooter(),
         ].join("\n")
@@ -364,7 +361,7 @@ export function renderMarkdownForPath(rawPathname: string): MarkdownRenderResult
         [
           `# Help the Next Homeowner Decide — Leave a Review`,
           "",
-          `If ${BUSINESS.name} did right by you, a quick Google review helps homeowners in North Idaho, Seattle's Eastside, and the Salt Lake area know who to trust.`,
+          `If ${BUSINESS.name} did right by you, a quick Google review helps homeowners in Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint know who to trust.`,
           "",
           `- **Leave a Google Review:** [${BUSINESS.google.mapsUrl}](${BUSINESS.google.mapsUrl})`,
           `- **Direct feedback to ${BUSINESS.ownerFullName}:** ${BUSINESS.email} or ${BUSINESS.phone}`,
@@ -438,7 +435,7 @@ export function renderMarkdownForPath(rawPathname: string): MarkdownRenderResult
         {
           title: `Window Treatments & Window Coverings | ${BUSINESS.name}`,
           description:
-            "Every custom window covering we measure and install across North Idaho, Seattle's Eastside, and the Salt Lake area.",
+            "Every custom window covering we measure and install across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint.",
           canonical_url: `${ORIGIN}/products`,
         },
         [
@@ -452,10 +449,10 @@ export function renderMarkdownForPath(rawPathname: string): MarkdownRenderResult
           ),
           "",
           "## Brand & Specialty Collections",
-          `- **[Hunter Douglas Collection](${ORIGIN}/products/hunter-douglas):** Available in North Idaho, Seattle's Eastside, and Utah.`,
-          `- **[Norman Shutters, Shades & Blinds](${ORIGIN}/products/norman):** Available in North Idaho.`,
-          `- **[The TWO Collection](${ORIGIN}/products/two):** Six interior/exterior shutter and shade families (North Idaho).`,
-          `- **[Weatherwell Elite Aluminum Shutters](${ORIGIN}/products/aluminum-shutters):** Architectural interior and lockable patio aluminum shutters (North Idaho).`,
+          `- **[Hunter Douglas Collection](${ORIGIN}/products/hunter-douglas):** Authorized 20-year dealer across North Idaho.`,
+          `- **[Norman Shutters, Shades & Blinds](${ORIGIN}/products/norman):** Authorized dealer since 2009 across North Idaho.`,
+          `- **[The TWO Collection](${ORIGIN}/products/two):** Six interior/exterior shutter and shade families.`,
+          `- **[Weatherwell Elite Aluminum Shutters](${ORIGIN}/products/aluminum-shutters):** Architectural interior and lockable patio aluminum shutters.`,
           "",
           nextStepFooter(),
         ].join("\n")
@@ -476,7 +473,7 @@ export function renderMarkdownForPath(rawPathname: string): MarkdownRenderResult
         [
           `# Hunter Douglas Window Treatments at ${BUSINESS.name}`,
           "",
-          `Explore Hunter Douglas shades, blinds, shutters, custom drapery, and PowerView® automation during a free in-home consultation in North Idaho, on [Seattle's Eastside](${ORIGIN}/eastside), and in the [Salt Lake area](${ORIGIN}/utah).`,
+          `Explore Hunter Douglas shades, blinds, shutters, custom drapery, and PowerView® automation during a free in-home consultation across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint.`,
           "",
           "## Featured Collections",
           ...HD_COLLECTIONS.map(
@@ -630,89 +627,23 @@ export function renderMarkdownForPath(rawPathname: string): MarkdownRenderResult
     }
   }
 
-  // 4. Service areas hub, regional hubs (/eastside, /utah), /areas/[slug], and /hunter-douglas-*
+  // 4. Service areas hub, /areas/[slug], and /hunter-douglas-*
   if (pathname === "/areas") {
     return {
       status: 200,
       body: frontmatter(
         {
-          title: `Areas We Serve | ${BUSINESS.name}`,
+          title: `Areas We Serve in North Idaho | ${BUSINESS.name}`,
           description:
-            "Explore the 19 communities Luxe Window Works serves across North Idaho, Seattle's Eastside, and Utah's Salt Lake & Wasatch Back region.",
+            "Explore the North Idaho communities Luxe Window Works serves: Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint.",
           canonical_url: `${ORIGIN}/areas`,
         },
         [
-          `# Areas We Serve — ${BUSINESS.name}`,
+          `# Areas We Serve in North Idaho — ${BUSINESS.name}`,
           "",
-          "## North Idaho (Full Multi-Brand Catalog + Luxe Installation)",
-          ...SERVICE_AREAS.filter((a) => a.state === "ID").map(
+          "## North Idaho Communities (Full Multi-Brand Catalog + Luxe Installation)",
+          ...SERVICE_AREAS.map(
             (a) => `- **[${a.name}, ID](${ORIGIN}/areas/${a.slug}):** ${a.description}`
-          ),
-          "",
-          `## Seattle Eastside, WA ([Regional Overview](${ORIGIN}/eastside) — Hunter Douglas & Alta via HDIS)`,
-          ...SERVICE_AREAS.filter((a) => a.state === "WA").map(
-            (a) => `- **[${a.name}, WA](${ORIGIN}/areas/${a.slug}):** ${a.description}`
-          ),
-          "",
-          `## Utah: Salt Lake & Wasatch Back ([Regional Overview](${ORIGIN}/utah) — Hunter Douglas & Alta via HDIS)`,
-          ...SERVICE_AREAS.filter((a) => a.state === "UT").map(
-            (a) => `- **[${a.name}, UT](${ORIGIN}/areas/${a.slug}):** ${a.description}`
-          ),
-          "",
-          nextStepFooter(),
-        ].join("\n")
-      ),
-    };
-  }
-
-  if (pathname === "/eastside") {
-    const waAreas = SERVICE_AREAS.filter((a) => a.state === "WA");
-    return {
-      status: 200,
-      body: frontmatter(
-        {
-          title: `Hunter Douglas Dealer for Seattle's Eastside | ${BUSINESS.name}`,
-          description:
-            "Hunter Douglas and Alta Window Fashions in-home consultations across Bellevue, Kirkland, Sammamish, Issaquah, Renton, and Maple Valley.",
-          canonical_url: `${ORIGIN}/eastside`,
-        },
-        [
-          `# Hunter Douglas & Alta Window Treatments for Seattle's Eastside`,
-          "",
-          `${BUSINESS.name} serves Seattle's Eastside by appointment with free in-home consultations from a 20-year authorized Hunter Douglas dealer. Certified measuring (guaranteed for fit) and installation are performed locally through Hunter Douglas Installation Services for both Hunter Douglas and Alta Window Fashions.`,
-          "",
-          "## Eastside Communities Served",
-          ...waAreas.map(
-            (a) =>
-              `- **[${a.name}, WA](${ORIGIN}/hunter-douglas-${a.slug})** ([Area Guide](${ORIGIN}/areas/${a.slug})): ${a.description}`
-          ),
-          "",
-          nextStepFooter(),
-        ].join("\n")
-      ),
-    };
-  }
-
-  if (pathname === "/utah") {
-    const utAreas = SERVICE_AREAS.filter((a) => a.state === "UT");
-    return {
-      status: 200,
-      body: frontmatter(
-        {
-          title: `Hunter Douglas & Alta Dealer for the Salt Lake Area | ${BUSINESS.name}`,
-          description:
-            "Hunter Douglas and Alta Window Fashions in-home consultations across Salt Lake City, Millcreek, Holladay, Draper, South Jordan, Park City, Heber City, and Midway.",
-          canonical_url: `${ORIGIN}/utah`,
-        },
-        [
-          `# Hunter Douglas & Alta Window Treatments for the Salt Lake Area`,
-          "",
-          `${BUSINESS.name} serves the Salt Lake Valley and Wasatch Back by appointment with free in-home consultations from a 20-year authorized Hunter Douglas dealer. Certified measuring (guaranteed for fit) and installation are performed locally through Hunter Douglas Installation Services for both Hunter Douglas and Alta Window Fashions.`,
-          "",
-          "## Utah Communities Served",
-          ...utAreas.map(
-            (a) =>
-              `- **[${a.name}, UT](${ORIGIN}/hunter-douglas-${a.slug})** ([Area Guide](${ORIGIN}/areas/${a.slug})): ${a.description}`
           ),
           "",
           nextStepFooter(),
@@ -725,11 +656,6 @@ export function renderMarkdownForPath(rawPathname: string): MarkdownRenderResult
     const slug = pathname.slice("/areas/".length);
     const area = areaPages[slug];
     if (area) {
-      const stateName = area.state ?? "Idaho";
-      const isHdis = stateName === "Washington" || stateName === "Utah";
-      const availProducts = isHdis
-        ? PRODUCTS.filter((p) => p.slug !== "exterior-solar-shades")
-        : PRODUCTS;
       return {
         status: 200,
         body: frontmatter(
@@ -743,7 +669,7 @@ export function renderMarkdownForPath(rawPathname: string): MarkdownRenderResult
             "",
             area.subheadline,
             "",
-            `## Window Treatments in ${area.name}, ${stateName}`,
+            `## Window Treatments in ${area.name}, Idaho`,
             area.description,
             "",
             "## Neighborhoods Served",
@@ -758,7 +684,7 @@ export function renderMarkdownForPath(rawPathname: string): MarkdownRenderResult
               : []),
             "",
             `## Products Available in ${area.name}`,
-            ...availProducts.map(
+            ...PRODUCTS.map(
               (p) => `- [${p.name}](${ORIGIN}/products/${p.slug}): ${p.tagline}`
             ),
             ...(area.faqs?.length
@@ -781,29 +707,18 @@ export function renderMarkdownForPath(rawPathname: string): MarkdownRenderResult
     const areaMeta = SERVICE_AREAS.find((a) => a.slug === citySlug);
     const areaDetail = areaPages[citySlug];
     if (areaMeta && areaDetail) {
-      const isIdaho = areaMeta.state === "ID";
-      const regionOverview =
-        areaMeta.state === "WA"
-          ? `[Seattle Eastside Overview](${ORIGIN}/eastside)`
-          : areaMeta.state === "UT"
-            ? `[Utah Overview](${ORIGIN}/utah)`
-            : `[North Idaho Service Areas](${ORIGIN}/areas)`;
       return {
         status: 200,
         body: frontmatter(
           {
-            title: `Hunter Douglas Dealer in ${areaMeta.name}, ${areaMeta.state} | ${BUSINESS.name}`,
-            description: isIdaho
-              ? `Hunter Douglas in-home consultations, professional measuring, and installation in ${areaMeta.name}, ID with Luxe Window Works.`
-              : `Hunter Douglas and Alta Window Fashions in-home consultations in ${areaMeta.name}, ${areaMeta.state} with Luxe Window Works; certified measuring and installation via Hunter Douglas Installation Services.`,
+            title: `Hunter Douglas Dealer in ${areaMeta.name}, ID | ${BUSINESS.name}`,
+            description: `Hunter Douglas in-home consultations, professional measuring, and installation in ${areaMeta.name}, ID with Luxe Window Works.`,
             canonical_url: `${ORIGIN}/hunter-douglas-${citySlug}`,
           },
           [
-            `# Hunter Douglas Window Treatments in ${areaMeta.name}, ${areaMeta.state}`,
+            `# Hunter Douglas Window Treatments in ${areaMeta.name}, ID`,
             "",
-            isIdaho
-              ? `Compare Hunter Douglas blinds, shades, shutters, and PowerView® automation in your own ${areaMeta.name} home. ${BUSINESS.name} brings samples to you and handles laser measuring and installation directly, backed by 24 years of experience and our Lifetime Installation Guarantee.`
-              : `Compare Hunter Douglas and Alta Window Fashions blinds, shades, shutters, and PowerView® automation in your own ${areaMeta.name} home by appointment with a 20-year Hunter Douglas dealer. Certified measuring (guaranteed for fit) and installation are performed locally through Hunter Douglas Installation Services.`,
+            `Compare Hunter Douglas blinds, shades, shutters, and PowerView® automation in your own ${areaMeta.name} home. ${BUSINESS.name} brings samples to you and handles laser measuring and installation directly, backed by 24 years of experience and our Lifetime Installation Guarantee.`,
             "",
             `## Local Window Conditions in ${areaMeta.name}`,
             areaDetail.climateConsiderations,
@@ -814,7 +729,7 @@ export function renderMarkdownForPath(rawPathname: string): MarkdownRenderResult
             `- **Duette® Honeycomb Cellular Shades:** Insulating cellular construction for year-round thermal comfort and privacy.`,
             `- **PowerView® Automation:** Schedules, scenes, app, and smart-home control for tall or hard-to-reach glass.`,
             "",
-            `Related: [${areaMeta.name} Area Guide](${ORIGIN}/areas/${citySlug}) · ${regionOverview} · [Full Hunter Douglas Lineup](${ORIGIN}/products/hunter-douglas)`,
+            `Related: [${areaMeta.name} Area Guide](${ORIGIN}/areas/${citySlug}) · [North Idaho Service Areas](${ORIGIN}/areas) · [Full Hunter Douglas Lineup](${ORIGIN}/products/hunter-douglas)`,
             "",
             nextStepFooter(),
           ].join("\n")

@@ -144,7 +144,7 @@ export default function LeaveAReviewPage() {
               <span className="text-gold-ink font-semibold mt-0.5 shrink-0">→</span>
               <span>
                 <strong className="text-charcoal">Where you are</strong> —
-                Coeur d&apos;Alene, Post Falls, Hayden, Sandpoint, Rathdrum, Seattle&apos;s Eastside, or the Salt Lake area. Local
+                Post Falls, Coeur d&apos;Alene, Hayden, Rathdrum, or Sandpoint. Local
                 buyers look for reviews from their town.
               </span>
             </li>

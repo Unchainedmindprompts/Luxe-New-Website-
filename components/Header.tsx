@@ -46,10 +46,10 @@ export default function Header() {
             aria-hidden="true"
             className="hidden sm:block h-8 md:h-10 w-px bg-white/20"
           />
-          <span className="hidden sm:block text-[10px] md:text-[11px] text-white/60 tracking-[0.2em] uppercase leading-none">
-            Hunter
+          <span className="hidden sm:block text-[10px] md:text-[11px] text-white/75 tracking-[0.16em] uppercase leading-snug">
+            Custom Blinds
             <br />
-            Douglas
+            Shades &amp; Shutters
           </span>
         </Link>
 

@@ -8,16 +8,16 @@ import { areaPages } from "@/lib/area-data";
 import { cityRef, kootenaiCountyNode, northIdahoNode } from "@/lib/cities";
 
 export const metadata: Metadata = {
-  title: "Areas We Serve | Luxe Window Works",
+  title: "North Idaho Service Areas | Post Falls & Coeur d'Alene Blinds & Shades | Luxe Window Works",
   description:
-    "Explore the areas Luxe Window Works serves: custom window treatments with in-home consultations and professional installation across North Idaho, Hunter Douglas service on Seattle's Eastside, and Hunter Douglas and Alta Window Fashions service in the Salt Lake area. Coeur d'Alene, Post Falls, Hayden, Rathdrum, Sandpoint, Bellevue, Kirkland, Sammamish, Issaquah, Renton, Maple Valley, Salt Lake City, Millcreek, Holladay, Draper, South Jordan, Park City, Heber City, and Midway.",
+    "Based in Post Falls, ID: custom blinds, window shades, plantation shutters, and motorization with free in-home consultations and professional installation across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint.",
   alternates: {
     canonical: `${BUSINESS.url}/areas`,
   },
   openGraph: {
-    title: "Areas We Serve | Luxe Window Works",
+    title: "North Idaho Areas We Serve | Luxe Window Works",
     description:
-      "Custom window treatments across North Idaho, plus Hunter Douglas service on Seattle's Eastside and Hunter Douglas and Alta service in the Salt Lake area.",
+      "Custom blinds, shades, shutters, and motorization across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint, ID.",
     type: "website",
     url: `${BUSINESS.url}/areas`,
   },
@@ -38,7 +38,7 @@ function AreasHubSchema() {
             url: areasUrl,
             name: "Areas We Serve — Luxe Window Works",
             description:
-              "The communities Luxe Window Works serves: North Idaho, with custom window treatments, in-home consultations, and professional installation; Seattle's Eastside, with Hunter Douglas service by appointment; and the Salt Lake area, with Hunter Douglas and Alta Window Fashions service by appointment.",
+              "The North Idaho communities Luxe Window Works serves from our Post Falls base: custom blinds, shades, plantation shutters, and motorization across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint.",
             isPartOf: { "@id": `${BUSINESS.url}/#website` },
             about: { "@id": `${BUSINESS.url}/#business` },
             breadcrumb: { "@id": `${areasUrl}#breadcrumb` },
@@ -108,12 +108,7 @@ function AreaCard({ area }: { area: AreaEntry }) {
 }
 
 export default function AreasHubPage() {
-  const areasList = Object.values(areaPages);
-  const idahoAreas = areasList.filter((area) => !area.state);
-  const eastsideAreas = areasList.filter(
-    (area) => area.state === "Washington"
-  );
-  const utahAreas = areasList.filter((area) => area.state === "Utah");
+  const idahoAreas = Object.values(areaPages);
 
   return (
     <>
@@ -129,69 +124,29 @@ export default function AreasHubPage() {
       <section className="pt-20 md:pt-28 pb-12 md:pb-16 bg-warm-white">
         <div className="container-luxe max-w-3xl text-center">
           <p className="text-gold-ink font-medium text-sm uppercase tracking-widest mb-4">
-            Areas We Serve
+            Based in Post Falls, ID
           </p>
           <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl text-charcoal leading-tight text-balance">
-            The communities we serve.
+            The North Idaho communities we serve.
           </h1>
           <p className="mt-6 text-lg md:text-xl text-warm-gray-600 leading-relaxed">
-            Luxe Window Works provides in-home
-            consultations and professional installation across North Idaho. We
-            also serve six communities on Seattle&apos;s Eastside with Hunter
-            Douglas, and eight communities in the Salt Lake area with Hunter
-            Douglas and Alta Window Fashions, by appointment, with measuring
-            and installation through Hunter Douglas&apos;s own certified
-            installation service. The service works the same way in every
-            market we serve. Every community below has different homes,
-            different climate stresses on windows, and a different mix of what
-            actually works. Click through to your area to see the specifics.
+            Luxe Window Works is headquartered in Post Falls and provides free
+            in-home consultations, precision laser measuring, and professional
+            installation across North Idaho. Every community below has different
+            homes, different climate stresses on windows, and a different mix of
+            what actually works. Click through to your town to see the specifics.
           </p>
         </div>
       </section>
 
-      {/* Area cards, grouped by region */}
+      {/* Area cards */}
       <section className="py-12 md:py-16 bg-cream">
         <div className="container-luxe max-w-5xl">
           <h2 className="font-serif text-3xl text-charcoal mb-8">
-            North Idaho
+            North Idaho Service Areas
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {idahoAreas.map((area) => (
-              <AreaCard key={area.slug} area={area} />
-            ))}
-          </div>
-
-          <h2 className="font-serif text-3xl text-charcoal mt-16 mb-4">
-            Seattle Eastside
-          </h2>
-          <p className="text-warm-gray-600 leading-relaxed max-w-3xl mb-8">
-            These are Hunter Douglas service areas. Luxe leads with Hunter
-            Douglas on the Eastside, with in-home consultations by appointment
-            and measuring and installation handled through Hunter Douglas
-            Installation Services. Alta Window Fashions is also available on
-            the Eastside, measured and installed through the same service.
-          </p>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            {eastsideAreas.map((area) => (
-              <AreaCard key={area.slug} area={area} />
-            ))}
-          </div>
-
-          <h2 className="font-serif text-3xl text-charcoal mt-16 mb-4">
-            Utah: Salt Lake Area
-          </h2>
-          <p className="text-warm-gray-600 leading-relaxed max-w-3xl mb-8">
-            These are Hunter Douglas and Alta Window Fashions service areas.
-            Luxe serves Utah by appointment, with in-home consultations and
-            measuring and installation handled through Hunter Douglas
-            Installation Services for both brands. See the{" "}
-            <Link href="/utah" className="text-gold-ink underline underline-offset-4 hover:text-charcoal font-medium">
-              Utah overview
-            </Link>{" "}
-            for how service works across all eight communities.
-          </p>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            {utahAreas.map((area) => (
               <AreaCard key={area.slug} area={area} />
             ))}
           </div>

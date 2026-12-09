@@ -295,7 +295,7 @@ export default function BookPage() {
                 "city",
                 "City (optional)",
                 "text",
-                "e.g. Coeur d'Alene, Bellevue, or Salt Lake City"
+                "e.g. Post Falls, Coeur d'Alene, Hayden, Rathdrum, or Sandpoint"
               )}
 
               <fieldset>
@@ -438,8 +438,7 @@ export default function BookPage() {
               </TrackedCta>
             </div>
             <p className="mt-3 text-xs text-warm-gray-600">
-              Direct line for North Idaho, Seattle&apos;s Eastside &amp; Utah
-              appointments.
+              Local Post Falls &amp; North Idaho specialist line — call or text anytime.
             </p>
           </div>
 

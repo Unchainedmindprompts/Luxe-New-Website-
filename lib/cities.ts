@@ -13,14 +13,6 @@ const STATE_SAME_AS: Record<string, readonly string[]> = {
     "https://en.wikipedia.org/wiki/Idaho",
     "https://www.wikidata.org/wiki/Q1221",
   ],
-  Washington: [
-    "https://en.wikipedia.org/wiki/Washington_(state)",
-    "https://www.wikidata.org/wiki/Q1223",
-  ],
-  Utah: [
-    "https://en.wikipedia.org/wiki/Utah",
-    "https://www.wikidata.org/wiki/Q829",
-  ],
 };
 
 const KOOTENAI_COUNTY = {
@@ -36,38 +28,6 @@ const BONNER_COUNTY = {
   sameAs: [
     "https://en.wikipedia.org/wiki/Bonner_County,_Idaho",
     "https://www.wikidata.org/wiki/Q485549",
-  ],
-} as const;
-
-const KING_COUNTY = {
-  name: "King County",
-  sameAs: [
-    "https://en.wikipedia.org/wiki/King_County,_Washington",
-    "https://www.wikidata.org/wiki/Q108861",
-  ],
-} as const;
-
-const SALT_LAKE_COUNTY = {
-  name: "Salt Lake County",
-  sameAs: [
-    "https://en.wikipedia.org/wiki/Salt_Lake_County,_Utah",
-    "https://www.wikidata.org/wiki/Q484599",
-  ],
-} as const;
-
-const SUMMIT_COUNTY = {
-  name: "Summit County",
-  sameAs: [
-    "https://en.wikipedia.org/wiki/Summit_County,_Utah",
-    "https://www.wikidata.org/wiki/Q484647",
-  ],
-} as const;
-
-const WASATCH_COUNTY = {
-  name: "Wasatch County",
-  sameAs: [
-    "https://en.wikipedia.org/wiki/Wasatch_County,_Utah",
-    "https://www.wikidata.org/wiki/Q26646",
   ],
 } as const;
 
@@ -125,132 +85,6 @@ export const CITIES: Record<string, CityEntry> = {
     ],
     state: "Idaho",
     county: BONNER_COUNTY,
-  },
-  Bellevue: {
-    slug: "bellevue",
-    sameAs: [
-      "https://en.wikipedia.org/wiki/Bellevue,_Washington",
-      "https://www.wikidata.org/wiki/Q199023",
-    ],
-    state: "Washington",
-    county: KING_COUNTY,
-  },
-  Kirkland: {
-    slug: "kirkland",
-    sameAs: [
-      "https://en.wikipedia.org/wiki/Kirkland,_Washington",
-      "https://www.wikidata.org/wiki/Q369514",
-    ],
-    state: "Washington",
-    county: KING_COUNTY,
-  },
-  Sammamish: {
-    slug: "sammamish",
-    sameAs: [
-      "https://en.wikipedia.org/wiki/Sammamish,_Washington",
-      "https://www.wikidata.org/wiki/Q209331",
-    ],
-    state: "Washington",
-    county: KING_COUNTY,
-  },
-  Issaquah: {
-    slug: "issaquah",
-    sameAs: [
-      "https://en.wikipedia.org/wiki/Issaquah,_Washington",
-      "https://www.wikidata.org/wiki/Q272462",
-    ],
-    state: "Washington",
-    county: KING_COUNTY,
-  },
-  Renton: {
-    slug: "renton",
-    sameAs: [
-      "https://en.wikipedia.org/wiki/Renton,_Washington",
-      "https://www.wikidata.org/wiki/Q272476",
-    ],
-    state: "Washington",
-    county: KING_COUNTY,
-  },
-  "Maple Valley": {
-    slug: "maple-valley",
-    sameAs: [
-      "https://en.wikipedia.org/wiki/Maple_Valley,_Washington",
-      "https://www.wikidata.org/wiki/Q1423180",
-    ],
-    state: "Washington",
-    county: KING_COUNTY,
-  },
-  "Salt Lake City": {
-    slug: "salt-lake-city",
-    sameAs: [
-      "https://en.wikipedia.org/wiki/Salt_Lake_City",
-      "https://www.wikidata.org/wiki/Q23337",
-    ],
-    state: "Utah",
-    county: SALT_LAKE_COUNTY,
-  },
-  Millcreek: {
-    slug: "millcreek",
-    sameAs: [
-      "https://en.wikipedia.org/wiki/Millcreek,_Utah",
-      "https://www.wikidata.org/wiki/Q6858632",
-    ],
-    state: "Utah",
-    county: SALT_LAKE_COUNTY,
-  },
-  Holladay: {
-    slug: "holladay",
-    sameAs: [
-      "https://en.wikipedia.org/wiki/Holladay,_Utah",
-      "https://www.wikidata.org/wiki/Q483079",
-    ],
-    state: "Utah",
-    county: SALT_LAKE_COUNTY,
-  },
-  Draper: {
-    slug: "draper",
-    sameAs: [
-      "https://en.wikipedia.org/wiki/Draper,_Utah",
-      "https://www.wikidata.org/wiki/Q483051",
-    ],
-    state: "Utah",
-    county: SALT_LAKE_COUNTY,
-  },
-  "South Jordan": {
-    slug: "south-jordan",
-    sameAs: [
-      "https://en.wikipedia.org/wiki/South_Jordan,_Utah",
-      "https://www.wikidata.org/wiki/Q483037",
-    ],
-    state: "Utah",
-    county: SALT_LAKE_COUNTY,
-  },
-  "Park City": {
-    slug: "park-city",
-    sameAs: [
-      "https://en.wikipedia.org/wiki/Park_City,_Utah",
-      "https://www.wikidata.org/wiki/Q482993",
-    ],
-    state: "Utah",
-    county: SUMMIT_COUNTY,
-  },
-  "Heber City": {
-    slug: "heber-city",
-    sameAs: [
-      "https://en.wikipedia.org/wiki/Heber_City,_Utah",
-      "https://www.wikidata.org/wiki/Q130002",
-    ],
-    state: "Utah",
-    county: WASATCH_COUNTY,
-  },
-  Midway: {
-    slug: "midway",
-    sameAs: [
-      "https://en.wikipedia.org/wiki/Midway,_Utah",
-      "https://www.wikidata.org/wiki/Q130040",
-    ],
-    state: "Utah",
-    county: WASATCH_COUNTY,
   },
 };
 

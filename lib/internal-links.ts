@@ -110,25 +110,11 @@ const PROTECTED = [
  * contains both, and so do the queries.
  */
 const AREA_TERMS: ReadonlyArray<readonly [string, string]> = [
-  ["salt lake city", "salt-lake-city"],
   ["coeur d'alene", "coeur-d-alene"],
-  ["south jordan", "south-jordan"],
-  ["maple valley", "maple-valley"],
   ["post falls", "post-falls"],
-  ["heber city", "heber-city"],
-  ["park city", "park-city"],
-  ["sammamish", "sammamish"],
-  ["millcreek", "millcreek"],
   ["sandpoint", "sandpoint"],
   ["rathdrum", "rathdrum"],
-  ["holladay", "holladay"],
-  ["bellevue", "bellevue"],
-  ["kirkland", "kirkland"],
-  ["issaquah", "issaquah"],
   ["hayden", "hayden"],
-  ["draper", "draper"],
-  ["midway", "midway"],
-  ["renton", "renton"],
 ];
 
 const AREA_LOOKUP = new Map(AREA_TERMS.map(([phrase, slug]) => [phrase, slug]));

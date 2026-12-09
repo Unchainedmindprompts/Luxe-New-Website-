@@ -11,7 +11,7 @@ import { BUSINESS } from "@/lib/constants";
 import { getAllPosts, getReadingTime } from "@/lib/blog";
 
 const PAGE_URL = `${BUSINESS.url}/blog`;
-const DESCRIPTION = `Expert window treatment advice from ${BUSINESS.name}. Buying guides, product comparisons, and installation insights for homes in North Idaho, Seattle's Eastside, and the Salt Lake area.`;
+const DESCRIPTION = `Expert window treatment advice from ${BUSINESS.name}. Buying guides, product comparisons, and installation insights for homes in Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint, ID.`;
 
 export const metadata: Metadata = {
   title: "Blog | Window Treatment Tips & Guides",
@@ -232,7 +232,7 @@ export default function BlogPage() {
             Have Questions About Your Windows?
           </h2>
           <p className="text-warm-gray-600 mb-8">
-            We offer free in-home consultations in North Idaho, on Seattle&apos;s Eastside, and in the Salt Lake area.
+            Based in Post Falls, we offer free in-home consultations across Post Falls, Coeur d&apos;Alene, Hayden, Rathdrum, and Sandpoint.
             Get personalized advice for your specific windows.
           </p>
           <Link

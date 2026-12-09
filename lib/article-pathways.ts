@@ -177,28 +177,6 @@ export const ARTICLE_PATHWAYS: Record<string, ArticlePathway> = {
     bookLabel: "Request a free in-home consultation",
     placement: "bottom-only",
   },
-  "motorized-shades-park-city-deer-valley-wasatch-back-second-homes": {
-    heading: "Planning shades for a Park City, Deer Valley, Heber, or Midway home?",
-    body: "We bring Hunter Douglas and Alta samples directly to your mountain home, compare solar, sheer, and cellular options in your actual light, and coordinate certified measuring and installation through Hunter Douglas Installation Services.",
-    productHref: "/products/motorization",
-    productLabel: "Explore motorized shades",
-    bookHref: "/book",
-    bookLabel: "Request a free Utah consultation",
-    areaHref: "/areas/park-city",
-    areaLabel: "Custom window treatments in Park City & Deer Valley",
-    placement: "after-content",
-  },
-  "sheer-roman-and-motorized-shades-for-salt-lake-east-bench-holladay-and-south-jordan": {
-    heading: "Compare Hunter Douglas and Alta in your own Salt Lake Valley light.",
-    body: "We bring sheer, Roman, cellular, and motorized shade samples to your home across Holladay, Millcreek, Draper, South Jordan, and Salt Lake City, with certified measuring and installation through Hunter Douglas Installation Services.",
-    productHref: "/products/hunter-douglas",
-    productLabel: "See Hunter Douglas collections",
-    bookHref: "/book",
-    bookLabel: "Request a free Utah consultation",
-    areaHref: "/utah",
-    areaLabel: "Explore all eight Utah service areas",
-    placement: "after-content",
-  },
 };
 
 export const PRODUCT_DECISION_ARTICLES: Record<
@@ -228,10 +206,6 @@ export const PRODUCT_DECISION_ARTICLES: Record<
     },
   ],
   motorization: [
-    {
-      title: "Motorized & UV-Blocking Shades for Park City, Deer Valley & Wasatch Back Homes",
-      slug: "motorized-shades-park-city-deer-valley-wasatch-back-second-homes",
-    },
     {
       title: "Motorized Shade Costs in Post Falls and Coeur d’Alene",
       slug: "how-much-does-battery-operated-motorized-shades-installation-cost-in-post-falls-coeur-dalene-id",
@@ -357,14 +331,6 @@ export const PRODUCT_DECISION_ARTICLES: Record<
   ],
   "solar-shades": [
     {
-      title: "Motorized & UV-Blocking Shades for Park City, Deer Valley & Wasatch Back Homes",
-      slug: "motorized-shades-park-city-deer-valley-wasatch-back-second-homes",
-    },
-    {
-      title: "Sheer, Roman & Motorized Shades for Salt Lake's East Bench, Holladay, Draper & South Jordan",
-      slug: "sheer-roman-and-motorized-shades-for-salt-lake-east-bench-holladay-and-south-jordan",
-    },
-    {
       title: "How Much Do Hunter Douglas Window Treatments Cost?",
       slug: "how-much-do-hunter-douglas-window-treatments-cost",
     },
@@ -392,10 +358,6 @@ export const PRODUCT_DECISION_ARTICLES: Record<
     },
   ],
   "roman-shades": [
-    {
-      title: "Sheer, Roman & Motorized Shades for Salt Lake's East Bench, Holladay, Draper & South Jordan",
-      slug: "sheer-roman-and-motorized-shades-for-salt-lake-east-bench-holladay-and-south-jordan",
-    },
     {
       title: "How Much Do Hunter Douglas Window Treatments Cost?",
       slug: "how-much-do-hunter-douglas-window-treatments-cost",

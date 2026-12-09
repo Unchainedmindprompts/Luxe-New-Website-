@@ -451,5 +451,5 @@ wordCount: 8296
 <p><strong>Recent Projects! </strong></p>
 <p><a href="/blog/layered-shutters-motorized-shades-for-northern-idaho-homes" data-type="link" data-id="/blog/layered-shutters-motorized-shades-for-northern-idaho-homes">/blog/layered-shutters-motorized-shades-for-northern-idaho-homes</a></p>
 <p>https://luxewindowworks.com/trends-in-window-coverings-2025/</p>
-<p>Installed by Luxe Window Works — serving North Idaho, Seattle's Eastside, and the Salt Lake area.</p>
+<p>Installed by Luxe Window Works — based in Post Falls and serving Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint.</p>
 <p>&nbsp;</p>
