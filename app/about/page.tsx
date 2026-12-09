@@ -79,7 +79,7 @@ export default function AboutPage() {
             <div>
               <Image
                 src="/images/mark-photo.webp"
-                alt="Mark Abplanalp, Owner and Installer at Luxe Window Works"
+                alt="Mark Abplanalp, Owner of Luxe Window Works"
                 width={600}
                 height={700}
                 className="rounded-2xl object-cover w-full"

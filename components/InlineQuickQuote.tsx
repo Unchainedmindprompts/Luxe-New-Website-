@@ -184,7 +184,7 @@ export function InlineQuickQuote({
                     Mark Abplanalp
                   </p>
                   <p className="text-xs text-warm-gray-700">
-                    Owner &middot; {BUSINESS.experience} Experience
+                    Owner &middot; {BUSINESS.experience}
                   </p>
                   <p className="text-xs text-charcoal font-medium mt-0.5">
                     <span className="text-gold-ink" aria-hidden="true">

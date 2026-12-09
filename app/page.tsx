@@ -174,7 +174,7 @@ export default function HomePage() {
                 Custom Blinds, Shades &amp; Shutters—Without the Showroom Markup.
               </h1>
               <p className="mt-6 max-w-xl text-base sm:text-lg leading-relaxed text-white">
-                Step up from big-box blinds without paying retail gallery overhead. Compare smart-value lines like Alta and Norman right alongside Hunter Douglas in your own daylight—measured and installed directly by the owner, backed by 24 years in window treatments.
+                Step up from big-box blinds without paying retail gallery overhead. Compare smart-value lines like Alta and Norman right alongside Hunter Douglas in your own daylight—professionally measured and installed, backed by 24 years of window treatment experience.
               </p>
               <div className="mt-8 flex flex-col sm:flex-row sm:flex-wrap gap-3">
                 <TrackedCta
@@ -426,7 +426,7 @@ export default function HomePage() {
                   <StarIcon key={i} />
                 ))}
                 <span className="ml-2 text-xs font-semibold uppercase tracking-widest text-gold-ink">
-                  Post Falls Local Owner &middot; Not a Franchise
+                  Independent &amp; Locally Based &middot; Not a Franchise
                 </span>
               </div>
               <blockquote className="font-serif text-2xl sm:text-3xl text-charcoal leading-snug italic">
@@ -439,7 +439,7 @@ export default function HomePage() {
                 Founded by <strong className="text-charcoal">Mark Abplanalp</strong>{" "}
                 (in window treatments since 2002), Luxe Window Works is based right here in{" "}
                 <strong className="text-charcoal">Post Falls</strong>{" "}
-                and serves homeowners across Coeur d&rsquo;Alene, Hayden, Rathdrum, and Sandpoint. Whether you need durable faux-wood blinds for three bedrooms, Norman Woodlore plantation shutters, or motorized shades for a tall lake-view great room, you deal directly with the owner from first sample to final screw.
+                and serves homeowners across Coeur d&rsquo;Alene, Hayden, Rathdrum, and Sandpoint. Whether you need durable faux-wood blinds for three bedrooms, Norman Woodlore plantation shutters, or motorized shades for a tall lake-view great room, we handle every detail—from bringing samples to your windows to precision laser measuring and our Lifetime Installation Guarantee.
               </p>
               <div className="mt-6 flex flex-wrap items-center gap-3">
                 <TrackedCta
