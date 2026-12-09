@@ -6,7 +6,7 @@ date: "2026-11-03T09:30:00-08:00"
 dateModified: "2026-11-03T09:30:00-08:00"
 author: "Mark Abplanalp"
 excerpt: "Silhouette is worth it when the job is soft light, a kept view, and daytime privacy in a room you live in daily. It is not worth it for blackout, insulation, or the lowest price, and not anywhere it can be splashed. A dealer who has owned Silhouette gives the full working, including the night privacy answer most pages get wrong."
-metaDescription: "Are Hunter Douglas Silhouette shades worth it? A dealer who has owned them answers with published prices, the honest night privacy split, where Silhouette loses, and where it earns its price. Free in-home consultations in North Idaho, on Seattle's Eastside, and in the Salt Lake area."
+metaDescription: "Are Hunter Douglas Silhouette shades worth it? A dealer who has owned them answers with published prices, the honest night privacy split, where Silhouette loses, and where it earns its price. Free in-home consultations in Post Falls, Coeur d'Alene & North Idaho."
 featuredImage: "/images/blog/silhouette-corner-bedroom.webp"
 featuredImageAlt: "Hunter Douglas Silhouette sheer shadings filtering light on corner windows with a water view"
 category: Custom Window Coverings

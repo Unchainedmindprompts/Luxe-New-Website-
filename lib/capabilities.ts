@@ -516,10 +516,9 @@ export function consultationDiscoveryDocument(): ConsultationDiscoveryDocument {
       nearbyPostalPrefixes: CONSULT_NEARBY_POSTAL_PREFIXES,
       distantPostalExample: "837xx",
       policy:
-        "Exact approved market → accepted in_service_area. Unrecognized city with an " +
-        "active hub postal prefix (North Idaho / Spokane 838xx/990xx/992xx, Seattle " +
-        "Eastside 980xx, or Salt Lake / Park City 840xx/841xx) → soft_accepted " +
-        "edge_geography. Clearly distant (Boise / 837xx, unserved state, unrelated " +
+        "Exact approved North Idaho market → accepted in_service_area. Unrecognized " +
+        "city with a North Idaho postal prefix (838xx) → soft_accepted " +
+        "edge_geography. Clearly distant (Boise / 837xx, unserved state, or unrelated " +
         "postal) → rejected out_of_area. Missing or unusable location → rejected " +
         "incomplete_request.",
     },

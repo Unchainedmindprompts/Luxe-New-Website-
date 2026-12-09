@@ -6,7 +6,7 @@ date: "2026-11-05T09:30:00-08:00"
 dateModified: "2026-11-05T09:30:00-08:00"
 author: "Mark Abplanalp"
 excerpt: "Duette is the insulation-first shade in the Hunter Douglas line: the one that earns its premium when a room is cold at the glass, hot in the afternoon sun, or too bright to sleep in. It is harder to justify when the job is keeping a view or covering glass for the lowest price. The full working, with Luxe's own published prices, the energy numbers with their conditions attached, and the downsides stated plainly."
-metaDescription: "How much do Hunter Douglas Duette honeycomb shades cost, are they good, and what are the downsides? Published price ranges, the AERC and Department of Energy numbers with their conditions, and an installer's honest verdict. Free in-home consultations in North Idaho, on Seattle's Eastside, and in the Salt Lake area."
+metaDescription: "How much do Hunter Douglas Duette honeycomb shades cost, are they good, and what are the downsides? Published price ranges, the AERC and Department of Energy numbers with their conditions, and an installer's honest verdict. Free in-home consultations in Post Falls, Coeur d'Alene & North Idaho."
 featuredImage: "/images/blog/duette-honeycomb-shades.webp"
 featuredImageAlt: "Hunter Douglas Duette honeycomb shades insulating a bedroom window"
 category: Custom Window Coverings

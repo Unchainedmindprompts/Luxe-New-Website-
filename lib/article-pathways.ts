@@ -26,7 +26,7 @@ export interface ArticlePathway {
   productLabel: string;
   bookHref: "/book";
   bookLabel: string;
-  areaHref?: "/areas/coeur-d-alene" | "/areas/post-falls" | "/utah" | "/areas/park-city" | "/areas/salt-lake-city" | "/areas/holladay";
+  areaHref?: "/areas/coeur-d-alene" | "/areas/post-falls" | "/areas/hayden" | "/areas/rathdrum" | "/areas/sandpoint";
   areaLabel?: string;
   placement: "after-content" | "bottom-only";
 }
@@ -119,7 +119,7 @@ export const ARTICLE_PATHWAYS: Record<string, ArticlePathway> = {
   },
   "what-blinds-are-better-than-hunter-douglas": {
     heading: "Want to see the line in your own light?",
-    body: "A free in-home consultation brings the Hunter Douglas samples to your windows, in North Idaho, on Seattle's Eastside, and in the Salt Lake area, with honest advice on where Hunter Douglas is the right answer for a window and where it is not.",
+    body: "A free in-home consultation brings Hunter Douglas, Alta, and Norman samples directly to your windows in Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint — with honest advice on where Hunter Douglas earns its price and where you can save.",
     productHref: "/products/hunter-douglas",
     productLabel: "See Hunter Douglas window treatments",
     bookHref: "/book",

@@ -6,7 +6,7 @@ date: "2025-09-28T21:17:32.000Z"
 dateModified: "2026-10-18T14:30:00-07:00"
 author: "Mark Abplanalp"
 excerpt: "Blackout fabric is the easy part. The light that ruins sleep comes through the gaps around the shade, and fixing that is a fit and hardware question, not a fabric question."
-metaDescription: "Why blackout shades still leak light, and what actually makes a bedroom dark: side channels, bottom seals, layered drapes, and motorized schedules. Free in-home consultations in North Idaho and on Seattle's Eastside."
+metaDescription: "Why blackout shades still leak light, and what actually makes a bedroom dark: side channels, bottom seals, layered drapes, and motorized schedules. Free in-home consultations in Post Falls, Coeur d'Alene & North Idaho."
 featuredImage: ""
 featuredImageAlt: ""
 category: Custom Window Coverings

@@ -141,7 +141,7 @@ function renderNotFoundMarkdown(requestedPath: string): {
     "## Where to go next",
     `- **Homepage:** [${ORIGIN}](${ORIGIN})`,
     `- **Products Hub:** [${ORIGIN}/products](${ORIGIN}/products)`,
-    `- **Service Areas Hub (North Idaho, Seattle Eastside & Utah):** [${ORIGIN}/areas](${ORIGIN}/areas)`,
+    `- **Service Areas Hub (Post Falls & North Idaho):** [${ORIGIN}/areas](${ORIGIN}/areas)`,
     `- **Book a Free In-Home Consultation:** [${ORIGIN}/book](${ORIGIN}/book)`,
     `- **Contact Luxe Window Works:** [${ORIGIN}/contact](${ORIGIN}/contact) (${BUSINESS.phone} · ${BUSINESS.email})`,
     "",

@@ -6,7 +6,7 @@ date: "2025-09-12T23:46:01.000Z"
 dateModified: "2026-10-18T14:55:00-07:00"
 author: "Mark Abplanalp"
 excerpt: "Cellular shades insulate. Roller shades disappear. The short version: choose cellular where comfort and energy are the problem, roller where the view and clean lines are the point, and expect a well-planned house to use both."
-metaDescription: "An honest comparison of cellular and roller shades: insulation, blackout, views, room-by-room verdicts, and what each costs. Free in-home consultations in North Idaho and on Seattle's Eastside."
+metaDescription: "An honest comparison of cellular and roller shades: insulation, blackout, views, room-by-room verdicts, and what each costs. Free in-home consultations in Post Falls, Coeur d'Alene & North Idaho."
 featuredImage: "/images/IMG_0662.png"
 featuredImageAlt: "Gray solar roller shades in a modern living room with large windows, showing clean minimalist roller shade style"
 category: Custom Window Coverings

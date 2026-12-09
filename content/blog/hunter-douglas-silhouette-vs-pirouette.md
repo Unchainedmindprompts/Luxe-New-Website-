@@ -6,7 +6,7 @@ date: "2026-10-26T10:15:00-07:00"
 dateModified: "2026-10-26T10:15:00-07:00"
 author: "Mark Abplanalp"
 excerpt: "Silhouette and Pirouette are Hunter Douglas sheer shadings that filter light, keep your view, and give you daytime privacy. The difference is construction: Silhouette floats its vanes between two sheers for a soft, timeless look, while Pirouette hangs contoured vanes on a single sheer for a bold, modern one. A dealer who has owned both explains how to choose."
-metaDescription: "Hunter Douglas Silhouette vs. Pirouette sheer shades compared by a dealer who has owned both: construction, vane sizes, UV protection, privacy, PowerView motorization, and cost. Free in-home consultations in North Idaho, on Seattle's Eastside, and in the Salt Lake area."
+metaDescription: "Hunter Douglas Silhouette vs. Pirouette sheer shades compared by a dealer who has owned both: construction, vane sizes, UV protection, privacy, PowerView motorization, and cost. Free in-home consultations in Post Falls, Coeur d'Alene & North Idaho."
 featuredImage: "/images/blog/silhouette-corner-bedroom.webp"
 featuredImageAlt: "Hunter Douglas Silhouette sheer shadings filtering light on corner windows with a water view"
 category: Custom Window Coverings

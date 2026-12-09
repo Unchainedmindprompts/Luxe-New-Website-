@@ -5,7 +5,7 @@ const PAGE_URL = "https://www.luxewindowworks.com/free-consultation";
 export const metadata: Metadata = {
   title: "Free In-Home Consultation | Luxe Window Works",
   description:
-    "We help you choose the right blinds, shades, shutters, draperies, or motorized options for your space — then professionally measure and install everything. Serving North Idaho, Seattle's Eastside, and the Salt Lake area.",
+    "We help you choose the right blinds, shades, shutters, draperies, or motorized options for your space — then professionally measure and install everything. Based in Post Falls and serving Coeur d'Alene, Hayden, Rathdrum, and Sandpoint, ID.",
   alternates: {
     canonical: PAGE_URL,
   },

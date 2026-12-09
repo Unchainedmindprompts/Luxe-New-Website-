@@ -6,7 +6,7 @@ date: "2026-10-26T11:30:00-07:00"
 dateModified: "2026-10-26T11:30:00-07:00"
 author: "Mark Abplanalp"
 excerpt: "Alta Window Fashions is Hunter Douglas's own value line, part of the same family of brands, backed by a limited lifetime warranty, and priced below comparable Hunter Douglas products. A dealer who sells and installs both explains what you keep, what you give up, and the whole-home strategy most clients actually choose: Hunter Douglas in the rooms that show, Alta in the rooms that work."
-metaDescription: "Alta Window Fashions vs. Hunter Douglas, compared by a dealer who sells both: the family relationship, warranty, motorization, price difference, and which rooms each brand belongs in. Free in-home consultations in North Idaho, on Seattle's Eastside, and in the Salt Lake area."
+metaDescription: "Alta Window Fashions vs. Hunter Douglas, compared by a dealer who sells both: the family relationship, warranty, motorization, price difference, and which rooms each brand belongs in. Free in-home consultations in Post Falls, Coeur d'Alene & North Idaho."
 featuredImage: "/images/blog/alta-roller-kitchen.webp"
 featuredImageAlt: "Alta Window Fashions roller shades in a bright white kitchen"
 category: Custom Window Coverings

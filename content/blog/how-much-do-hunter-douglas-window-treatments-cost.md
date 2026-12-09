@@ -6,7 +6,7 @@ date: "2026-10-19T11:20:00-07:00"
 dateModified: "2026-10-21T10:46:00-07:00"
 author: "Mark Abplanalp"
 excerpt: "Hunter Douglas does not publish prices, so every honest answer is a range. Here are the per-window ranges dealers and pricing guides publish, product by product, and the five things that move a quote the most."
-metaDescription: "Hunter Douglas does not publish prices. Here are the per-window ranges dealers publish for Duette, Silhouette, Pirouette, shutters, and PowerView motorization, and what moves a quote. Serving North Idaho and Seattle's Eastside."
+metaDescription: "Hunter Douglas does not publish prices. Here are the per-window ranges dealers publish for Duette, Silhouette, Pirouette, shutters, and PowerView motorization, and what moves a quote. Free in-home consultations in Post Falls, Coeur d'Alene & North Idaho."
 featuredImage: "/images/luxe-completed-installation.webp"
 featuredImageAlt: "Hunter Douglas Vignette Roman Shades installed by Luxe Window Works in a living room with timber beams and a stone fireplace"
 category: Custom Window Coverings
@@ -48,8 +48,8 @@ Per-window ranges are hard to budget against, so here is the arithmetic on a typ
 
 If you are deciding between product types before you budget, our [cellular vs. roller comparison](/blog/cellular-vs-roller-shades) covers where each earns its keep, and the [blackout guide](/blog/blackout-shades-for-better-sleep) covers what real darkness costs in hardware.
 
-## One service, wherever you are
+## How we quote and install across North Idaho
 
-The service works the same way in every market we serve: a consultation in your home, precise measuring, and a written quote. Luxe has partnered with Hunter Douglas Installation Services so the installation behind your shades meets the same standard as the product. Measuring and installation are performed by Hunter Douglas certified installers, the measuring and the order are guaranteed accurate, and the installation itself is guaranteed by Hunter Douglas for the first year. The product carries the Hunter Douglas lifetime limited warranty to the original purchaser, and PowerView motorization is covered for five years. One standard of work, backed by the manufacturer, in every market we serve.
+Every consultation across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint works the same way: an in-home visit, precise laser measuring, and one clear written quote. Measuring and installation are performed directly by Luxe Window Works — never handed off to subcontractors — and every installation is backed by our Lifetime Installation Guarantee. The product carries the Hunter Douglas lifetime limited warranty to the original purchaser, and PowerView motorization is covered for five years.
 
-In every market, the consultation happens in your home, and we bring the samples to you. That is deliberate. Your home is the best place to talk about custom window treatments: the light is your light, at the hours you actually live with it, the decor the shades have to live with is right there in the room, and we can see the things a showroom visit never shows, the depth of your window casements, the trim and handles, and anything else that could interrupt a shade from operating correctly. Measuring in the home, samples in hand, is how the ranges in this article become an exact number for your windows. [Book a free in-home consultation](/book) and that is where it starts.
+The consultation happens in your home, and we bring the samples to you. That is deliberate. Your home is the best place to talk about custom window treatments: the light is your light, at the hours you actually live with it, the decor the shades have to live with is right there in the room, and we can see the things a showroom visit never shows — the depth of your window casements, the trim and handles, and anything else that could interrupt a shade from operating correctly. Measuring in the home, samples in hand, is how the ranges in this article become an exact number for your windows. [Book a free in-home consultation](/book) and that is where it starts.
