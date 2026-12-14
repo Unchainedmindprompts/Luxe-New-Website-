@@ -1,5 +1,6 @@
 import { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { JsonLd } from "@/components/JsonLd";
 import { TrackedCta } from "@/components/TrackedCta";
@@ -174,10 +175,18 @@ export default function ContactPage() {
             <div className="lg:col-span-3">
               <div className="bg-white rounded-2xl border border-warm-gray-200/60 p-6 sm:p-8 md:p-10 shadow-sm">
                 <h2 className="font-serif text-2xl text-charcoal mb-2">
-                  Request Your Free Consultation
+                  Ask a Question or Request a Free Ballpark / Quote
                 </h2>
-                <p className="text-warm-gray-600 text-sm mb-8">
-                  Fill out the form below and we&apos;ll get back to you promptly.
+                <p className="text-warm-gray-600 text-sm mb-6 leading-relaxed">
+                  Leave your name and phone or email and we&apos;ll reply within
+                  24 hours—or{" "}
+                  <Link
+                    href="/book#schedule"
+                    className="font-semibold text-charcoal underline underline-offset-4 hover:text-gold-ink"
+                  >
+                    pick an in-home appointment slot on our calendar
+                  </Link>
+                  .
                 </p>
                 <ContactForm />
               </div>

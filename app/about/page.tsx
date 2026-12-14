@@ -2,10 +2,13 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { JsonLd } from "@/components/JsonLd";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import { TrackedCta } from "@/components/TrackedCta";
 import Link from "next/link";
 import { BUSINESS } from "@/lib/constants";
 import { CARRIED_BRANDS } from "@/lib/brands";
+import { CONVERSION_EVENTS } from "@/lib/conversion-events";
 import { buildPageGraph } from "@/lib/schema";
+import { buildSmsHref } from "@/lib/sms";
 
 const PAGE_URL = `${BUSINESS.url}/about`;
 
@@ -109,13 +112,21 @@ export default function AboutPage() {
                 recommendation depends on the light, the view, and the actual
                 windows.
               </p>
-              <div>
-                <Link
+              <div className="flex flex-wrap gap-3">
+                <TrackedCta
                   href="/book"
+                  event={CONVERSION_EVENTS.ConsultCtaClick}
                   className="inline-flex items-center justify-center bg-gold text-charcoal px-8 py-4 rounded-full font-semibold hover:bg-gold-dark transition-colors"
                 >
                   Book a Free Consultation
-                </Link>
+                </TrackedCta>
+                <TrackedCta
+                  href={buildSmsHref()}
+                  event={CONVERSION_EVENTS.TextClick}
+                  className="inline-flex items-center justify-center border border-charcoal text-charcoal px-7 py-4 rounded-full font-semibold hover:bg-charcoal hover:text-white transition-colors"
+                >
+                  Text a Window Photo
+                </TrackedCta>
               </div>
             </div>
           </div>
@@ -242,8 +253,9 @@ export default function AboutPage() {
               </p>
               <p>
                 Luxe Window Works works with you from the first consultation
-                through the finished installation, and holds the same standard
-                of service in every market we serve.
+                through the finished installation across Post Falls, Coeur
+                d&apos;Alene, Hayden, Rathdrum, and Sandpoint—backed by our
+                Lifetime Installation Guarantee.
               </p>
             </div>
           </div>
@@ -253,24 +265,35 @@ export default function AboutPage() {
         <section className="py-16 px-6">
           <div className="max-w-2xl mx-auto text-center">
             <h2 className="font-serif text-3xl md:text-4xl text-charcoal mb-4">
-              Get a quote
+              Get a straight answer or free in-home quote
             </h2>
             <p className="text-warm-gray-600 mb-8">
-              Free in-home consultations throughout every market we serve.
+              Free in-home consultations across Post Falls, Coeur d&apos;Alene,
+              Hayden, Rathdrum, and Sandpoint—or text a quick photo of your
+              window for ballpark guidance.
             </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link
+            <div className="flex flex-col sm:flex-row flex-wrap gap-4 justify-center">
+              <TrackedCta
                 href="/book"
+                event={CONVERSION_EVENTS.ConsultCtaClick}
                 className="bg-gold text-charcoal px-8 py-4 rounded-full font-semibold hover:bg-gold-dark transition-colors"
               >
                 Book a Free Consultation
-              </Link>
-              <Link
+              </TrackedCta>
+              <TrackedCta
+                href={buildSmsHref()}
+                event={CONVERSION_EVENTS.TextClick}
+                className="bg-charcoal text-white px-8 py-4 rounded-full font-semibold hover:bg-black transition-colors"
+              >
+                Text a Window Photo
+              </TrackedCta>
+              <TrackedCta
                 href={BUSINESS.phoneHref}
+                event={CONVERSION_EVENTS.PhoneClick}
                 className="border border-warm-gray-300 text-charcoal px-8 py-4 rounded-full font-semibold hover:bg-cream transition-colors"
               >
                 Call {BUSINESS.phone}
-              </Link>
+              </TrackedCta>
             </div>
           </div>
         </section>

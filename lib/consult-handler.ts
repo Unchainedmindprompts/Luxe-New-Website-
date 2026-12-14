@@ -107,6 +107,36 @@ function clean(field: FieldName, raw: string): string {
 }
 
 const EMAIL_SHAPE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+const MIN_HUMAN_FORM_ELAPSED_MS = 800;
+const DEFAULT_RESEND_FROM = `${BUSINESS.name} Website <inquiries@contact.kodecite.com>`;
+const PROBLEM_JSON_HEADERS: Record<string, string> = {
+  "Content-Type": "application/problem+json; charset=utf-8",
+};
+
+export function humanProblemResult(opts: {
+  status: number;
+  slug: string;
+  title: string;
+  detail: string;
+  field?: string;
+  fields?: unknown;
+  ref?: string;
+}): ConsultationResult {
+  return {
+    status: opts.status,
+    headers: PROBLEM_JSON_HEADERS,
+    body: {
+      type: `${BUSINESS.url}/problems/${opts.slug}`,
+      title: opts.title,
+      status: opts.status,
+      detail: opts.detail,
+      error: opts.detail,
+      ...(opts.field ? { field: opts.field } : {}),
+      ...(opts.fields !== undefined ? { fields: opts.fields } : {}),
+      ...(opts.ref ? { ref: opts.ref } : {}),
+    },
+  };
+}
 
 export interface FailureMeta {
   readonly source: string;
@@ -235,8 +265,7 @@ function buildEmail(
 
   const replyToUsable = payload.email !== "" && EMAIL_SHAPE.test(payload.email);
   const fromAddr =
-    process.env.RESEND_FROM_EMAIL?.trim() ||
-    `${BUSINESS.name} <onboarding@resend.dev>`;
+    process.env.RESEND_FROM_EMAIL?.trim() || DEFAULT_RESEND_FROM;
   const toAddr = process.env.RESEND_TO_EMAIL?.trim() || BUSINESS.email;
   return {
     from: fromAddr,
@@ -322,7 +351,12 @@ export async function processConsultation(
   const ref = createId();
 
   if (typeof parsed !== "object" || parsed === null || Array.isArray(parsed)) {
-    return { status: 400, body: { error: "Invalid request body" } };
+    return humanProblemResult({
+      status: 400,
+      slug: "invalid-request-body",
+      title: "Invalid Request Body",
+      detail: "Invalid request body",
+    });
   }
   const body = parsed as Record<string, unknown>;
 
@@ -349,24 +383,29 @@ export async function processConsultation(
       elapsedMs !== undefined &&
       (typeof elapsedMs !== "number" ||
         !Number.isFinite(elapsedMs) ||
-        elapsedMs < 3000)
+        elapsedMs < MIN_HUMAN_FORM_ELAPSED_MS)
     ) {
       return { status: 200, body: { ok: true } };
     }
     if (notStrings.length > 0) {
-      return {
+      return humanProblemResult({
         status: 400,
-        body: { error: "Expected text for these fields.", fields: notStrings },
-      };
+        slug: "invalid-field-types",
+        title: "Invalid Field Types",
+        detail: "Expected text for these fields.",
+        field: notStrings[0],
+        fields: notStrings,
+      });
     }
     if (tooLong.length > 0) {
-      return {
+      return humanProblemResult({
         status: 400,
-        body: {
-          error: "Some fields are longer than allowed.",
-          fields: tooLong.map((field) => ({ field, max: LIMITS[field] })),
-        },
-      };
+        slug: "fields-too-long",
+        title: "Fields Exceed Maximum Length",
+        detail: "Some fields are longer than allowed.",
+        field: tooLong[0],
+        fields: tooLong.map((field) => ({ field, max: LIMITS[field] })),
+      });
     }
     return processHuman(values, body, ref, now(), deps, logFailure);
   }
@@ -624,13 +663,14 @@ async function processHuman(
 ): Promise<ConsultationResult> {
   const validated = validateHumanInquiry(body);
   if (!validated.ok) {
-    return {
+    return humanProblemResult({
       status: validated.status,
-      body: {
-        error: validated.error,
-        ...(validated.fields ? { fields: validated.fields } : {}),
-      },
-    };
+      slug: "validation-error",
+      title: "Inquiry Validation Error",
+      detail: validated.error,
+      field: validated.field,
+      fields: validated.fields,
+    });
   }
 
   const {
@@ -687,8 +727,7 @@ async function processHuman(
     .join("\n");
 
   const fromAddr =
-    process.env.RESEND_FROM_EMAIL?.trim() ||
-    `${BUSINESS.name} <onboarding@resend.dev>`;
+    process.env.RESEND_FROM_EMAIL?.trim() || DEFAULT_RESEND_FROM;
   const toAddr = process.env.RESEND_TO_EMAIL?.trim() || BUSINESS.email;
 
   const mail: ConsultationEmail = {
@@ -708,10 +747,13 @@ async function processHuman(
         { providerErrorName: result.error.name },
         logMeta
       );
-      return {
+      return humanProblemResult({
         status: 502,
-        body: { error: "Could not send the message.", ref },
-      };
+        slug: "email-delivery-failed",
+        title: "Email Delivery Failed",
+        detail: `Could not send the message. Please call or text ${BUSINESS.phone} or email ${BUSINESS.email}.`,
+        ref,
+      });
     }
     return { status: 200, body: { ok: true } };
   } catch (err) {
@@ -723,9 +765,14 @@ async function processHuman(
       { errorName: err instanceof Error ? err.name : typeof err },
       logMeta
     );
-    return {
-      status: 500,
-      body: { error: "Could not send the message.", ref },
-    };
+    return humanProblemResult({
+      status: missingKey ? 503 : 500,
+      slug: missingKey ? "service-unavailable" : "internal-error",
+      title: missingKey
+        ? "Inquiry Service Temporarily Unavailable"
+        : "Inquiry Processing Error",
+      detail: `Could not send the message. Please call or text ${BUSINESS.phone} or email ${BUSINESS.email}.`,
+      ref,
+    });
   }
 }

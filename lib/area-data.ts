@@ -39,16 +39,9 @@ export interface AreaPageData {
   metaTitle: string;
   metaDescription: string;
   /**
-   * Set on the out-of-state entries. Drives the state-aware schema and the
-   * service-model copy on the area page. Washington (Seattle Eastside):
-   * Hunter Douglas only, by appointment, measuring and installation through
-   * Hunter Douglas Installation Services. Utah (Salt Lake area, added
-   * Oct 21, 2026): Hunter Douglas and Alta Window Fashions, by appointment,
-   * with measuring and installation through Hunter Douglas Installation
-   * Services for both brands. Same service story in every market; the copy
-   * never splits how service works by location.
-   * Absent on the five North Idaho entries, whose pages carry Luxe's own
-   * measuring, installation, and lifetime installation guarantee.
+   * Optional state code (retained for schema helper compatibility; all active
+   * entries are in North Idaho, where Luxe performs direct laser measuring and
+   * installation backed by our Lifetime Installation Guarantee).
    */
   state?: string;
   /** Route of this city's Hunter Douglas landing page, e.g. "/hunter-douglas-bellevue". */
@@ -143,7 +136,7 @@ export const areaPages: Record<string, AreaPageData> = {
       },
       {
         question: "My new Post Falls home has an arched transom window above the front door — can you treat that?",
-        answer: "Yes. Arched and specialty-shaped windows are common in Post Falls new construction, and they're very treatable. The options depend on the shape and size: some arches work well with a fabric shade that follows the curve, others are better left untreated to let in light while the lower rectangular section gets a shade or shutter. For arched windows that need light control or privacy, we can fit a custom shutter with an arched top panel. During the consultation I'll assess each specialty window and give you honest options — including when leaving it bare is actually the right call.",
+        answer: "Yes. Arched and specialty-shaped windows are common in Post Falls new construction, and they're very treatable. The options depend on the shape and size: some arches work well with a fabric shade that follows the curve, others are better left untreated to let in light while the lower rectangular section gets a shade or shutter. For arched windows that need light control or privacy, we can fit a custom shutter with an arched top panel. During the consultation we'll assess each specialty window and give you honest options — including when leaving it bare is actually the right call.",
       },
       {
         question: "Are cellular shades worth it in a newer Post Falls home that's already well-insulated?",
@@ -151,7 +144,7 @@ export const areaPages: Record<string, AreaPageData> = {
       },
       {
         question: "How do I get window treatments that match the style of my new Post Falls home without it looking builder-basic?",
-        answer: "The biggest upgrade from builder-basic is custom sizing and layering. Off-the-shelf treatments are cut to standard sizes and rarely fit new construction windows cleanly — you'll see light gaps, awkward proportions, or treatments that just look like they don't belong. Custom-measured treatments fill the opening precisely, which immediately looks more intentional and finished. Beyond fit, layering a sheer roller shade with blackout or pairing a solar shade with side panels gives the room depth that a single product can't. During the consultation I bring samples and we look at the whole room, not just the window.",
+        answer: "The biggest upgrade from builder-basic is custom sizing and layering. Off-the-shelf treatments are cut to standard sizes and rarely fit new construction windows cleanly — you'll see light gaps, awkward proportions, or treatments that just look like they don't belong. Custom-measured treatments fill the opening precisely, which immediately looks more intentional and finished. Beyond fit, layering a sheer roller shade with blackout or pairing a solar shade with side panels gives the room depth that a single product can't. During the consultation we bring samples and look at the whole room, not just the window.",
       },
     ],
     relatedPosts: [
@@ -213,7 +206,7 @@ export const areaPages: Record<string, AreaPageData> = {
       },
       {
         question: "How do I choose window treatments for a Hayden home with a mix of lake-view rooms and standard interior rooms?",
-        answer: "You don't have to use the same product everywhere, and you usually shouldn't. The lake-facing rooms are a different problem than the bedrooms or home office — they need glare control and view preservation more than blackout. A common approach: solar shades on the lake-view windows, cellular or roller shades in bedrooms for privacy and light control, and shutters in bathrooms or rooms where you want something that looks built-in and permanent. During the consultation I'll go room by room and make sure each window gets the treatment that actually fits what that space needs.",
+        answer: "You don't have to use the same product everywhere, and you usually shouldn't. The lake-facing rooms are a different problem than the bedrooms or home office — they need glare control and view preservation more than blackout. A common approach: solar shades on the lake-view windows, cellular or roller shades in bedrooms for privacy and light control, and shutters in bathrooms or rooms where you want something that looks built-in and permanent. During the consultation we'll go room by room and make sure each window gets the treatment that actually fits what that space needs.",
       },
     ],
     relatedPosts: [
@@ -266,11 +259,11 @@ export const areaPages: Record<string, AreaPageData> = {
       },
       {
         question: "What's the best window treatment for the large windows in my Rathdrum new construction home?",
-        answer: "It depends on the room and orientation, but for Rathdrum new builds the most common starting point is cellular shades for bedrooms and main living areas — they handle the energy efficiency piece and look clean and modern. For south and west-facing windows that get strong afternoon sun, a solar shade is worth layering in if you want to keep the light without the heat. Open floor plans with large picture windows often do well with a roller shade in a neutral fabric — it keeps things visually clean while giving you light control. I'll go window by window during the consultation rather than pushing one product across the whole house.",
+        answer: "It depends on the room and orientation, but for Rathdrum new builds the most common starting point is cellular shades for bedrooms and main living areas — they handle the energy efficiency piece and look clean and modern. For south and west-facing windows that get strong afternoon sun, a solar shade is worth layering in if you want to keep the light without the heat. Open floor plans with large picture windows often do well with a roller shade in a neutral fabric — it keeps things visually clean while giving you light control. We'll go window by window during the consultation rather than pushing one product across the whole house.",
       },
       {
         question: "Are there window treatment options that hold up well with kids and pets in a Rathdrum family home?",
-        answer: "Yes, and it's one of the most common conversations I have with Rathdrum families. Cordless and motorized options are the safest choice for households with young kids — no cords means no hazard, and it's now the standard I recommend regardless. For durability, faux-wood blinds and composite shutters hold up to bumps, humidity, and general family life better than fabric-only options. Roller shades in performance fabrics are also surprisingly durable and easy to wipe down. The products I carry are made by manufacturers — Lafayette Interior Fashions, Norman Window Fashions, Alta — who back them with real warranties, so if something does get damaged, there's a path to resolution.",
+        answer: "Yes, and it's one of the most common conversations we have with Rathdrum families. Cordless and motorized options are the safest choice for households with young kids — no cords means no hazard, and it's now the standard we recommend regardless. For durability, faux-wood blinds and composite shutters hold up to bumps, humidity, and general family life better than fabric-only options. Roller shades in performance fabrics are also surprisingly durable and easy to wipe down. The products we carry are made by manufacturers — Lafayette Interior Fashions, Norman Window Fashions, Alta, and Hunter Douglas — who back them with real warranties, so if something does get damaged, there's a path to resolution.",
       },
     ],
     relatedPosts: [
@@ -319,7 +312,7 @@ export const areaPages: Record<string, AreaPageData> = {
       },
       {
         question: "I have a lodge-style home near Schweitzer with very tall windows — what are my options?",
-        answer: "Motorization is the practical answer for tall windows in lodge-style homes, and it's what I recommend almost universally for these installations. Manual operation on a 16 or 20-foot window isn't realistic — the cords are unwieldy and the operation wears out over time. Motorized shades on a battery or hardwired motor can be operated by phone, remote, or voice, and can be set on schedules. For clerestory windows that are purely decorative and don't need covering, sometimes the right answer is to leave them as-is and focus treatment on the lower operable windows. I'll assess each window during the consultation and give you an honest take on what's worth treating and how.",
+        answer: "Motorization is the practical answer for tall windows in lodge-style homes, and it's what we recommend almost universally for these installations. Manual operation on a 16 or 20-foot window isn't realistic — the cords are unwieldy and the operation wears out over time. Motorized shades on a battery or hardwired motor can be operated by phone, remote, or voice, and can be set on schedules. For clerestory windows that are purely decorative and don't need covering, sometimes the right answer is to leave them as-is and focus treatment on the lower operable windows. We'll assess each window during the consultation and give you an honest take on what's worth treating and how.",
       },
       {
         question: "How do I protect furniture and floors from sun damage in a Sandpoint home with big windows?",

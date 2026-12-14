@@ -7,6 +7,7 @@ import { RelatedVideos } from "@/components/RelatedVideos";
 import { TrackedCta } from "@/components/TrackedCta";
 import { BUSINESS } from "@/lib/constants";
 import { CONVERSION_EVENTS } from "@/lib/conversion-events";
+import { buildSmsHref } from "@/lib/sms";
 import { LUXE_VIDEOS, videoEmbedUrl, videoThumbnail, videoUrl } from "@/lib/videos";
 
 interface Props {
@@ -138,8 +139,12 @@ export default async function VideoPage({ params }: Props) {
       <RelatedVideos videos={relatedVideos} />
       <section className="container-luxe max-w-3xl py-14 md:py-20 text-center">
         <h2 className="font-serif text-3xl sm:text-4xl text-charcoal">See the options in your own light.</h2>
-        <p className="mt-5 text-lg leading-relaxed text-warm-gray-700">{video.ctaDescription ?? "We bring samples, help you compare the choices and take care of measuring and installation. Your Hunter Douglas quote is tailored to your windows, fabrics and controls."}</p>
-        <TrackedCta href="/book" event={CONVERSION_EVENTS.ProductCtaClick} className="mt-7 inline-flex rounded-full bg-charcoal px-7 py-4 font-semibold text-white">Book Your Free Consultation</TrackedCta>
+        <p className="mt-5 text-lg leading-relaxed text-warm-gray-700">{video.ctaDescription ?? "We bring samples across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint, help you compare the choices, and handle measuring and installation."}</p>
+        <div className="mt-7 flex flex-col sm:flex-row flex-wrap items-center justify-center gap-4">
+          <TrackedCta href="/book" event={CONVERSION_EVENTS.ProductCtaClick} className="inline-flex rounded-full bg-gold hover:bg-gold-dark px-7 py-4 font-semibold text-charcoal transition-colors">Book Your Free Consultation</TrackedCta>
+          <TrackedCta href={buildSmsHref()} event={CONVERSION_EVENTS.TextClick} className="inline-flex rounded-full bg-charcoal hover:bg-black px-7 py-4 font-semibold text-white transition-colors">Text a Window Photo</TrackedCta>
+          <TrackedCta href={BUSINESS.phoneHref} event={CONVERSION_EVENTS.PhoneClick} className="inline-flex rounded-full border border-charcoal px-7 py-4 font-semibold text-charcoal hover:bg-charcoal hover:text-white transition-colors">Call {BUSINESS.phone}</TrackedCta>
+        </div>
       </section>
     </>
   );

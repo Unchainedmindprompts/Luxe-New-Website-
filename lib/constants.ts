@@ -5,5 +5,7 @@ export {
   PRODUCTS,
   REVIEWS,
   NAV_LINKS,
+  DEFAULT_SHARE_IMAGE_URL,
+  DEFAULT_OG_IMAGE,
   type NavLink,
 } from "./business";

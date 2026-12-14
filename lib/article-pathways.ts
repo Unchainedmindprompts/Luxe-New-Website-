@@ -22,11 +22,30 @@
 export interface ArticlePathway {
   heading: string;
   body: string;
-  productHref: "/products/blinds" | "/products/shutters" | "/products/motorization" | "/products/roller-shades" | "/products/cellular-shades" | "/products/hunter-douglas" | "/products/roman-shades";
+  productHref:
+    | "/products"
+    | "/products/blinds"
+    | "/products/shutters"
+    | "/products/motorization"
+    | "/products/roller-shades"
+    | "/products/cellular-shades"
+    | "/products/solar-shades"
+    | "/products/exterior-solar-shades"
+    | "/products/banded-shades"
+    | "/products/aluminum-shutters"
+    | "/products/hunter-douglas"
+    | "/products/norman"
+    | "/products/two"
+    | "/products/roman-shades";
   productLabel: string;
   bookHref: "/book";
   bookLabel: string;
-  areaHref?: "/areas/coeur-d-alene" | "/areas/post-falls" | "/areas/hayden" | "/areas/rathdrum" | "/areas/sandpoint";
+  areaHref?:
+    | "/areas/coeur-d-alene"
+    | "/areas/post-falls"
+    | "/areas/hayden"
+    | "/areas/rathdrum"
+    | "/areas/sandpoint";
   areaLabel?: string;
   placement: "after-content" | "bottom-only";
 }
@@ -434,3 +453,196 @@ export const PRODUCT_DECISION_ARTICLES: Record<
     },
   ],
 };
+
+function inferCitySpoke(haystack: string): {
+  areaHref: NonNullable<ArticlePathway["areaHref"]>;
+  areaLabel: string;
+} {
+  if (/sandpoint|pend oreille|log home/i.test(haystack)) {
+    return {
+      areaHref: "/areas/sandpoint",
+      areaLabel: "Custom window treatments in Sandpoint, ID",
+    };
+  }
+  if (/rathdrum/i.test(haystack)) {
+    return {
+      areaHref: "/areas/rathdrum",
+      areaLabel: "Custom window treatments in Rathdrum, ID",
+    };
+  }
+  if (/hayden/i.test(haystack)) {
+    return {
+      areaHref: "/areas/hayden",
+      areaLabel: "Custom window treatments in Hayden, ID",
+    };
+  }
+  if (/coeur d['’]?alene|coeur dalene|\bcda\b|craftsman|lake/i.test(haystack)) {
+    return {
+      areaHref: "/areas/coeur-d-alene",
+      areaLabel: "Custom window treatments in Coeur d'Alene, ID",
+    };
+  }
+  return {
+    areaHref: "/areas/post-falls",
+    areaLabel: "Custom blinds, shades & shutters in Post Falls, ID",
+  };
+}
+
+/**
+ * Guarantees every published blog article has a contextual North Idaho
+ * "Logical Next Step" conversion card linking to the matching product category,
+ * local city page, and consultation/text-a-photo flow.
+ */
+export function resolveArticlePathway(post: {
+  slug: string;
+  title: string;
+  category?: string;
+  tags?: string[];
+}): ArticlePathway {
+  const curated = ARTICLE_PATHWAYS[post.slug];
+  if (curated) return curated;
+
+  const haystack = `${post.slug} ${post.title} ${post.category ?? ""} ${(post.tags ?? []).join(" ")}`.toLowerCase();
+  const city = inferCitySpoke(haystack);
+
+  if (/aluminum-shutter|weatherwell|4-season-patio/.test(haystack)) {
+    return {
+      heading: "Planning a 4-season patio or covered deck in North Idaho?",
+      body: "We bring Weatherwell Elite powder-coated aluminum shutter samples to your patio, review mounting and lockable hardware options, and measure the opening for a written quote. The consultation is free.",
+      productHref: "/products/aluminum-shutters",
+      productLabel: "Explore Weatherwell Elite aluminum shutters",
+      bookHref: "/book",
+      bookLabel: "Request a free patio consultation",
+      ...city,
+      placement: "after-content",
+    };
+  }
+
+  if (/exterior|patio-screen|corradi|shadesol/.test(haystack)) {
+    return {
+      heading: "Want to cut afternoon patio glare and heat before it hits the glass?",
+      body: "We bring Corradi USA and TWO Shadesol outdoor screen fabrics to your home across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint, check wind and mounting clearances, and prepare a written quote.",
+      productHref: "/products/exterior-solar-shades",
+      productLabel: "Explore exterior solar shades",
+      bookHref: "/book",
+      bookLabel: "Request a free outdoor shade quote",
+      ...city,
+      placement: "after-content",
+    };
+  }
+
+  if (/shutter|woodlore|normandy|bifold/.test(haystack)) {
+    return {
+      heading: "Want to compare composite and hardwood shutter samples on your windows?",
+      body: "We bring Norman Woodlore Plus composite and Normandy hardwood shutter samples directly to your home, check frame depth and out-of-square tolerances, and quote your exact openings without showroom markup.",
+      productHref: "/products/shutters",
+      productLabel: "Explore plantation shutters",
+      bookHref: "/book",
+      bookLabel: "Request a free in-home shutter quote",
+      ...city,
+      placement: "after-content",
+    };
+  }
+
+  if (/motoriz|powerview|smart-shade|battery-operated/.test(haystack)) {
+    return {
+      heading: "Want motorized shades that respond reliably every time?",
+      body: "We test your room layout, compare Hunter Douglas PowerView Gen 3 alongside smart-value Alta and Norman motors, and handle installation and app programming across North Idaho.",
+      productHref: "/products/motorization",
+      productLabel: "Explore motorized shades",
+      bookHref: "/book",
+      bookLabel: "Request a free motorization quote",
+      ...city,
+      placement: "after-content",
+    };
+  }
+
+  if (/solar|koolblack|uv-shades|sun-fading/.test(haystack)) {
+    return {
+      heading: "Want to tame afternoon glare and UV without losing your view?",
+      body: "Hold 1%, 3%, and 5% openness solar fabrics against your own glass at the brightest hour of the day before choosing. Free in-home consultation and laser measuring included.",
+      productHref: "/products/solar-shades",
+      productLabel: "Explore custom solar shades",
+      bookHref: "/book",
+      bookLabel: "Request a free in-home consultation",
+      ...city,
+      placement: "after-content",
+    };
+  }
+
+  if (/cellular|honeycomb|energy|craftsman|patio-door-is-bleeding|clean-honeycomb/.test(haystack)) {
+    return {
+      heading: "Want warmer windows in January and cooler rooms in July?",
+      body: "Compare single-cell, double-cell, and top-down/bottom-up cellular fabrics against your own windows across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint—with zero showroom pressure.",
+      productHref: "/products/cellular-shades",
+      productLabel: "Explore insulating cellular shades",
+      bookHref: "/book",
+      bookLabel: "Request a free in-home consultation",
+      ...city,
+      placement: "after-content",
+    };
+  }
+
+  if (/roman|drape|woven-wood/.test(haystack)) {
+    return {
+      heading: "Want tailored fabric warmth sized cleanly to your windows?",
+      body: "See flat-fold, cascading, and dual-opacity Roman shade textiles in your own room light alongside your paint and trim—measured and installed with our Lifetime Installation Guarantee.",
+      productHref: "/products/roman-shades",
+      productLabel: "Explore custom Roman shades",
+      bookHref: "/book",
+      bookLabel: "Request a free in-home consultation",
+      ...city,
+      placement: "after-content",
+    };
+  }
+
+  if (/banded|transitional|allure|perfectsheer|modern-window-shades/.test(haystack)) {
+    return {
+      heading: "Want soft filtered daylight that shifts to night privacy in seconds?",
+      body: "Compare banded, sheer, and transitional shade fabrics in your own daylight across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint during a free in-home visit.",
+      productHref: "/products/banded-shades",
+      productLabel: "Explore banded & sheer shades",
+      bookHref: "/book",
+      bookLabel: "Request a free in-home consultation",
+      ...city,
+      placement: "after-content",
+    };
+  }
+
+  if (/roller/.test(haystack)) {
+    return {
+      heading: "Want clean-lined roller shades measured without light gaps?",
+      body: "We bring sheer, light-filtering, and room-darkening roller fabrics to your home, check frame squareness and cassette options, and give you a clear written quote.",
+      productHref: "/products/roller-shades",
+      productLabel: "Explore custom roller shades",
+      bookHref: "/book",
+      bookLabel: "Request a free in-home consultation",
+      ...city,
+      placement: "after-content",
+    };
+  }
+
+  if (/blind|cordless|2-5-inch/.test(haystack)) {
+    return {
+      heading: "Want custom blinds that stay straight and fit cleanly?",
+      body: "Compare 2-inch and 2.5-inch composite, faux wood, and hardwood slats in your own rooms across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint—measured and installed without showroom markup.",
+      productHref: "/products/blinds",
+      productLabel: "Explore custom blinds",
+      bookHref: "/book",
+      bookLabel: "Request a free in-home quote",
+      ...city,
+      placement: "after-content",
+    };
+  }
+
+  return {
+    heading: "Compare smart-value and flagship samples in your own daylight.",
+    body: "Whether you are covering a single room or a whole new build in Post Falls, Coeur d'Alene, Hayden, Rathdrum, or Sandpoint, we bring Alta, Norman, TWO, and Hunter Douglas samples directly to your windows.",
+    productHref: "/products",
+    productLabel: "Explore all window treatments",
+    bookHref: "/book",
+    bookLabel: "Request a free in-home consultation",
+    ...city,
+    placement: "after-content",
+  };
+}

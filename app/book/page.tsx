@@ -1,11 +1,12 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { TrackedCta } from "@/components/TrackedCta";
 import { CONVERSION_EVENTS, trackConversionEvent } from "@/lib/conversion-events";
+import { parseInquiryHandoffParams } from "@/lib/agent-handoff";
 import { readOriginatingPath } from "@/lib/originating-path";
 import { BUSINESS, REVIEWS } from "@/lib/constants";
 import { isValidInquiryEmail, isValidInquiryPhone } from "@/lib/inquiry-validation";
@@ -23,11 +24,29 @@ export default function BookPage() {
     contactMethod: "Phone call",
     message: "",
   });
+  const [showDetails, setShowDetails] = useState(false);
+  const [viaAgent, setViaAgent] = useState(false);
   const startedAt = useRef(Date.now());
   const [hp, setHp] = useState("");
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [submitting, setSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
+
+  useEffect(() => {
+    if (typeof window === "undefined" || !window.location.search) return;
+    const prefill = parseInquiryHandoffParams(window.location.search);
+    if (!prefill.hasAnyPrefill) return;
+    setForm((prev) => ({
+      firstName: prefill.name || prev.firstName,
+      phone: prefill.phone || prev.phone,
+      email: prefill.email || prev.email,
+      city: prefill.city || prev.city,
+      contactMethod: prefill.contactMethod || prev.contactMethod,
+      message: prefill.notes || prev.message,
+    }));
+    if (prefill.hasOptionalDetails) setShowDetails(true);
+    if (prefill.viaAgent) setViaAgent(true);
+  }, []);
 
   function validate() {
     const e: Record<string, string> = {};
@@ -82,7 +101,7 @@ export default function BookPage() {
       setSubmitted(true);
     } catch {
       setErrors({
-        form: "Something went wrong. Please call us at 208-660-8643 or email mark@luxewindowworks.com.",
+        form: `Something went wrong. Please call us at ${BUSINESS.phone} or email ${BUSINESS.email}.`,
       });
     } finally {
       setSubmitting(false);
@@ -230,18 +249,18 @@ export default function BookPage() {
               <p className="text-sm text-warm-gray-600 mb-6">
                 Prefer to reach out right away?{" "}
                 <TrackedCta
-                  href="tel:+12086608643"
+                  href={BUSINESS.phoneHref}
                   event={CONVERSION_EVENTS.PhoneClick}
                   className="text-gold-ink font-medium underline underline-offset-2 hover:text-charcoal"
                 >
-                  Call 208-660-8643
+                  Call {BUSINESS.phone}
                 </TrackedCta>{" "}
                 or{" "}
                 <a
-                  href="mailto:mark@luxewindowworks.com"
+                  href={`mailto:${BUSINESS.email}`}
                   className="text-gold-ink font-medium underline underline-offset-2 hover:text-charcoal"
                 >
-                  mark@luxewindowworks.com
+                  {BUSINESS.email}
                 </a>
               </p>
               <Link
@@ -283,7 +302,25 @@ export default function BookPage() {
                 </p>
               </div>
 
-              {field("firstName", "Your Name *", "text", "Your name")}
+              {viaAgent && (
+                <p
+                  role="status"
+                  className="rounded-xl border border-gold/40 bg-cream px-4 py-2.5 text-xs font-medium text-charcoal"
+                >
+                  Pre-filled from your assistant — review your details below and
+                  submit, or pick a calendar slot directly below.
+                </p>
+              )}
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                {field("firstName", "Your Name *", "text", "Your name")}
+                {field(
+                  "city",
+                  "Town (optional)",
+                  "text",
+                  "Post Falls, Coeur d'Alene, Hayden…"
+                )}
+              </div>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 {field("phone", "Phone Number", "tel", "(208) 555-0100")}
                 {field("email", "Email Address", "email", "you@example.com")}
@@ -291,58 +328,67 @@ export default function BookPage() {
               <p className="-mt-2 text-xs text-warm-gray-600">
                 Enter either a phone number or email address—whichever you prefer.
               </p>
-              {field(
-                "city",
-                "City (optional)",
-                "text",
-                "e.g. Post Falls, Coeur d'Alene, Hayden, Rathdrum, or Sandpoint"
-              )}
-
-              <fieldset>
-                <legend className="text-sm font-medium text-charcoal mb-2">
-                  How should we respond?
-                </legend>
-                <div className="flex flex-wrap gap-5">
-                  {["Phone call", "Text message", "Email"].map((method) => (
-                    <label
-                      key={method}
-                      className="flex items-center gap-2 text-sm cursor-pointer"
-                    >
-                      <input
-                        type="radio"
-                        name="contactMethod"
-                        value={method}
-                        checked={form.contactMethod === method}
-                        onChange={() =>
-                          setForm((f) => ({ ...f, contactMethod: method }))
-                        }
-                      />
-                      {method}
-                    </label>
-                  ))}
-                </div>
-              </fieldset>
 
               <div>
-                <label
-                  htmlFor="message"
-                  className="block text-sm font-medium text-charcoal mb-1.5"
+                <button
+                  type="button"
+                  aria-expanded={showDetails}
+                  onClick={() => setShowDetails((prev) => !prev)}
+                  className="text-xs sm:text-sm font-semibold text-charcoal underline underline-offset-4 decoration-gold hover:text-gold-ink transition-colors"
                 >
-                  How many windows or what are you solving?{" "}
-                  <span className="text-warm-gray-600 font-normal">
-                    (optional)
-                  </span>
-                </label>
-                <textarea
-                  id="message"
-                  rows={3}
-                  value={form.message}
-                  onChange={(e) =>
-                    setForm((f) => ({ ...f, message: e.target.value }))
-                  }
-                  placeholder="e.g. 4 west-facing living room windows with afternoon glare, or comparing Hunter Douglas vs. mid-range options…"
-                  className="w-full bg-white border border-warm-gray-200 rounded-lg px-4 py-3 text-sm text-charcoal placeholder:text-warm-gray-600 focus:outline-none focus:ring-2 focus:ring-gold/30 focus:border-gold transition-colors resize-none"
-                />
+                  {showDetails
+                    ? "− Hide optional window notes & reply preference"
+                    : "+ Add window count, room notes, or reply preference (optional)"}
+                </button>
+
+                <div className={showDetails ? "mt-4 space-y-4" : "hidden"}>
+                  <div>
+                    <label
+                      htmlFor="message"
+                      className="block text-sm font-medium text-charcoal mb-1.5"
+                    >
+                      How many windows or what are you solving?{" "}
+                      <span className="text-warm-gray-600 font-normal">
+                        (optional)
+                      </span>
+                    </label>
+                    <textarea
+                      id="message"
+                      rows={3}
+                      value={form.message}
+                      onChange={(e) =>
+                        setForm((f) => ({ ...f, message: e.target.value }))
+                      }
+                      placeholder="e.g. 4 west-facing living room windows with afternoon glare, or comparing Hunter Douglas vs. mid-range options…"
+                      className="w-full bg-white border border-warm-gray-200 rounded-lg px-4 py-3 text-sm text-charcoal placeholder:text-warm-gray-600 focus:outline-none focus:ring-2 focus:ring-gold/30 focus:border-gold transition-colors resize-none"
+                    />
+                  </div>
+
+                  <fieldset>
+                    <legend className="text-sm font-medium text-charcoal mb-2">
+                      How should we respond?
+                    </legend>
+                    <div className="flex flex-wrap gap-5">
+                      {["Phone call", "Text message", "Email"].map((method) => (
+                        <label
+                          key={method}
+                          className="flex items-center gap-2 text-sm cursor-pointer"
+                        >
+                          <input
+                            type="radio"
+                            name="contactMethod"
+                            value={method}
+                            checked={form.contactMethod === method}
+                            onChange={() =>
+                              setForm((f) => ({ ...f, contactMethod: method }))
+                            }
+                          />
+                          {method}
+                        </label>
+                      ))}
+                    </div>
+                  </fieldset>
+                </div>
               </div>
 
               {/* Honeypot — hidden from humans, catches bots. */}

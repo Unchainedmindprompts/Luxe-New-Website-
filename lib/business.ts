@@ -256,3 +256,13 @@ export const NAV_LINKS: NavLink[] = [
   { label: "Blog", href: "/blog" },
   { label: "Contact", href: "/contact" },
 ];
+
+export const DEFAULT_SHARE_IMAGE_URL = `${ORIGIN}/share-image?v=20260924`;
+
+export const DEFAULT_OG_IMAGE = {
+  url: DEFAULT_SHARE_IMAGE_URL,
+  width: 1200,
+  height: 630,
+  type: "image/png",
+  alt: "Luxe Window Works — Custom Blinds, Shades & Shutters in Post Falls & North Idaho",
+} as const;

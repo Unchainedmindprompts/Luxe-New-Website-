@@ -7,6 +7,7 @@
     "name": "Mark Abplanalp",
     "title": "Owner & Window Treatment Specialist",
     "phone": "(208) 660-8643",
+    "email": "mark@luxewindowworks.com",
     "address": "2972 N Pavo Ln, Post Falls, ID 83854",
     "hours": "Mon-Fri 9am-5pm, Sat 10am-2pm",
     "service_area": [
@@ -70,6 +71,12 @@
       "description": "Weatherwell Elite aluminum shutters for covered patios, decks and interiors, with adjustable shade, airflow and privacy. Locking options can add a layer of security at suitable openings; configuration and hardware are confirmed during consultation.",
       "url": "https://www.luxewindowworks.com/products/aluminum-shutters",
       "type": "service"
+    },
+    {
+      "name": "Exterior Solar Shades & Patio Screens (Corradi USA)",
+      "description": "Somfy-motorized Corradi USA exterior solar screens and zip-track patio shades engineered to stop up to 90% of solar heat gain before reaching glass across North Idaho.",
+      "url": "https://www.luxewindowworks.com/products/exterior-solar-shades",
+      "type": "service"
     }
   ],
   "expertise": [
@@ -113,7 +120,7 @@
     },
     {
       "name": "Norman USA",
-      "url": "https://www.normanwindowfashions.com",
+      "url": "https://normanusa.com",
       "products": [
         "Faux Wood Blinds",
         "Cellular Shades",
@@ -138,6 +145,7 @@
     },
     {
       "name": "Corradi USA",
+      "url": "https://www.corradi.eu/us",
       "products": [
         "Exterior Solar Shades",
         "Patio Screens"
@@ -169,6 +177,20 @@
       "url": "https://two-usa.com"
     }
   ],
+  "agent_interaction": {
+    "markdown_negotiation": true,
+    "capability_discovery_url": "https://www.luxewindowworks.com/api/capabilities/request-in-home-consultation",
+    "human_handoff_urls": {
+      "contact_prefill_template": "https://www.luxewindowworks.com/contact?name={name}&phone={phone}&email={email}&city={city}&product={product}&reply={phone|text|email}&notes={notes}&via=agent",
+      "book_callback_template": "https://www.luxewindowworks.com/book?name={name}&phone={phone}&city={city}&product={product}&notes={notes}&via=agent#callback",
+      "calendar_self_schedule_url": "https://www.luxewindowworks.com/book#schedule"
+    },
+    "webmcp_browser_tools": [
+      "luxe_get_service_coverage",
+      "luxe_recommend_window_treatments",
+      "luxe_prepare_consultation_handoff"
+    ]
+  },
   "primary_cta": {
     "label": "Request a Free Consultation",
     "url": "https://www.luxewindowworks.com/api/capabilities/request-in-home-consultation",

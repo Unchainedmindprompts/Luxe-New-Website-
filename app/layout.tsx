@@ -6,8 +6,9 @@ import "./globals.css";
 import { ConditionalLayout } from "./ConditionalLayout";
 import { MetaPixel } from "@/components/MetaPixel";
 import { LandingPathCapture } from "@/components/LandingPathCapture";
+import { WebMcpBridge } from "@/components/WebMcpBridge";
 import { Analytics } from "@vercel/analytics/next";
-import { BUSINESS } from "@/lib/constants";
+import { BUSINESS, DEFAULT_OG_IMAGE, DEFAULT_SHARE_IMAGE_URL } from "@/lib/constants";
 
 const inter = localFont({
   src: [
@@ -30,7 +31,7 @@ const playfairDisplay = localFont({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://www.luxewindowworks.com"),
+  metadataBase: new URL(BUSINESS.url),
   title: {
     default: "Luxe Window Works | Custom Blinds, Shades & Shutters in Post Falls & Coeur d'Alene, ID",
     template: "%s",
@@ -45,22 +46,14 @@ export const metadata: Metadata = {
     title: "Luxe Window Works | Custom Blinds, Shades & Shutters in Post Falls & North Idaho",
     description:
       "Custom blinds, window shades, plantation shutters, and motorization based in Post Falls, ID. Free in-home consultation across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint.",
-    images: [
-      {
-        url: `${BUSINESS.url}/share-image?v=20260924`,
-        width: 1200,
-        height: 630,
-        type: "image/png",
-        alt: "Luxe Window Works — Beautiful options. Personal service. That’s Luxe.",
-      },
-    ],
+    images: [DEFAULT_OG_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
     title: "Luxe Window Works | Custom Window Treatments",
     description:
       "Premium custom window treatments — 24 years consulting, designing, and installing. Free in-home consultation.",
-    images: [`${BUSINESS.url}/share-image?v=20260924`],
+    images: [DEFAULT_SHARE_IMAGE_URL],
   },
   robots: {
     index: true,
@@ -93,6 +86,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
           <LandingPathCapture />
         </Suspense>
         <ConditionalLayout>{children}</ConditionalLayout>
+        <WebMcpBridge />
         <Analytics />
       </body>
     </html>

@@ -18,7 +18,7 @@ This document explains how `https://www.luxewindowworks.com` is structured, wher
 | Variable | Required | Purpose |
 | :--- | :--- | :--- |
 | `RESEND_API_KEY` | **Yes** | Sends homeowner and agent consultation request emails to Mark |
-| `RESEND_FROM_EMAIL` | Optional | Verified sender address (defaults to `Luxe Window Works <onboarding@resend.dev>`) |
+| `RESEND_FROM_EMAIL` | Optional | Verified sender address (defaults to `Luxe Window Works Website <inquiries@contact.kodecite.com>`) |
 | `RESEND_TO_EMAIL` | Optional | Recipient inbox override (defaults to `mark@luxewindowworks.com`) |
 | `KV_REST_API_URL` | **Yes** (Prod & Preview) | Upstash Redis REST endpoint for agent rate-limiting and 24-hour idempotency |
 | `KV_REST_API_TOKEN` | **Yes** (Prod & Preview) | Upstash Redis REST token |

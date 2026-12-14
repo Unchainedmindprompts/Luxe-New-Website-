@@ -4,7 +4,7 @@ import Image from "next/image";
 import { JsonLd } from "@/components/JsonLd";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { InlineQuickQuote } from "@/components/InlineQuickQuote";
-import { BUSINESS, PRODUCTS } from "@/lib/constants";
+import { BUSINESS, DEFAULT_OG_IMAGE, PRODUCTS } from "@/lib/constants";
 import { HD_URL } from "@/lib/hunter-douglas";
 import { NORMAN_URL } from "@/lib/norman";
 import { TWO_URL } from "@/lib/two";
@@ -52,6 +52,7 @@ export const metadata: Metadata = {
       "Blinds, shades, plantation shutters, and motorization — custom measured and installed across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint.",
     type: "website",
     url: PAGE_URL,
+    images: [DEFAULT_OG_IMAGE],
   },
 };
 

@@ -455,12 +455,10 @@ export default async function ProductPage({ params }: Props) {
         articles={PRODUCT_DECISION_ARTICLES[slug] ?? []}
       />
 
-      <ConsultationExpect productName={product.name} outdoor={isExterior} />
-
-      <InlineQuickQuote
-        contextLabel={product.name}
-        contextKind="product"
-        market="north-idaho"
+      <ConsultationExpect
+        productName={product.name}
+        outdoor={isExterior}
+        showCtas={false}
       />
 
       {/* FAQ */}
@@ -488,44 +486,11 @@ export default async function ProductPage({ params }: Props) {
         <NorthIdahoHdBlock data={northIdahoHd} />
       )}
 
-      {/* CTA */}
-      <section className="py-20 md:py-28 bg-charcoal text-white">
-        <div className="container-luxe text-center max-w-3xl mx-auto">
-          <h2 className="font-serif text-3xl sm:text-4xl leading-tight">
-            {/* "Are" agreed with the plural product names and broke on the
-                singular ones — "Ready to See If Motorization Are Right".
-                This phrasing reads correctly for every entry in the set. */}
-            Ready to See What {product.name} Can Do in Your Home?
-          </h2>
-          <p className="mt-6 text-lg text-warm-gray-300 leading-relaxed">
-            Start with our free concierge consultation to get personalized recommendations,
-            or call us directly to schedule a free in-home visit.
-          </p>
-          <div className="mt-10 flex flex-col sm:flex-row flex-wrap items-center justify-center gap-4">
-            <TrackedCta
-              href="/book"
-              event={CONVERSION_EVENTS.ProductCtaClick}
-              className="inline-flex items-center justify-center gap-2 bg-gold hover:bg-gold-dark text-charcoal font-semibold px-8 py-4 rounded-full text-lg transition-all hover:shadow-lg"
-            >
-              Book Your Free Consultation
-            </TrackedCta>
-            <TrackedCta
-              href={BUSINESS.phoneHref}
-              event={CONVERSION_EVENTS.PhoneClick}
-              className="inline-flex items-center justify-center gap-2 border-2 border-warm-gray-600 text-white hover:border-white font-semibold px-8 py-4 rounded-full text-lg transition-all"
-            >
-              Call {BUSINESS.phone}
-            </TrackedCta>
-            <TrackedCta
-              href={buildProductSmsHref(product.name)}
-              event={CONVERSION_EVENTS.TextClick}
-              className="px-3 py-2 font-semibold text-white underline underline-offset-4 hover:text-gold transition-colors text-base"
-            >
-              Text a Window Photo
-            </TrackedCta>
-          </div>
-        </div>
-      </section>
+      <InlineQuickQuote
+        contextLabel={product.name}
+        contextKind="product"
+        market="north-idaho"
+      />
     </>
   );
 }

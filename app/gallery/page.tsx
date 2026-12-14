@@ -3,7 +3,10 @@ import Image from "next/image";
 import Link from "next/link";
 import { JsonLd } from "@/components/JsonLd";
 import { RelatedVideos } from "@/components/RelatedVideos";
+import { TrackedCta } from "@/components/TrackedCta";
 import { BUSINESS } from "@/lib/constants";
+import { CONVERSION_EVENTS } from "@/lib/conversion-events";
+import { buildSmsHref } from "@/lib/sms";
 import { LUXE_VIDEOS, videoRef } from "@/lib/videos";
 
 export const metadata: Metadata = {
@@ -352,9 +355,22 @@ export default function GalleryPage() {
               <p className="text-gold text-sm font-semibold uppercase tracking-[0.14em]">Your home is different</p>
               <h2 className="font-serif text-3xl mt-2">See what works in your own space.</h2>
             </div>
-            <Link href="/book" className="inline-flex justify-center rounded-full bg-gold px-7 py-3.5 font-semibold text-charcoal hover:bg-gold-light">
-              Book My Free Consultation
-            </Link>
+            <div className="flex flex-wrap gap-3">
+              <TrackedCta
+                href="/book"
+                event={CONVERSION_EVENTS.ConsultCtaClick}
+                className="inline-flex justify-center rounded-full bg-gold px-7 py-3.5 font-semibold text-charcoal hover:bg-gold-light"
+              >
+                Book My Free Consultation
+              </TrackedCta>
+              <TrackedCta
+                href={buildSmsHref()}
+                event={CONVERSION_EVENTS.TextClick}
+                className="inline-flex justify-center rounded-full border border-white/50 px-7 py-3.5 font-semibold text-white hover:bg-white hover:text-charcoal transition-colors"
+              >
+                Text a Window Photo
+              </TrackedCta>
+            </div>
           </div>
         </section>
 
@@ -369,9 +385,28 @@ export default function GalleryPage() {
             <p className="text-gold text-sm font-semibold uppercase tracking-[0.14em]">We bring the showroom to you</p>
             <h2 className="font-serif text-4xl md:text-5xl mt-3">Let&apos;s find the right solution for your home.</h2>
             <p className="mt-5 text-warm-gray-300 text-lg">Explore samples, compare options, and get expert recommendations during a free in-home consultation.</p>
-            <div className="mt-8 flex flex-col sm:flex-row justify-center gap-4">
-              <Link href="/book" className="rounded-full bg-gold px-8 py-3.5 font-semibold text-charcoal hover:bg-gold-light">Book a Consultation</Link>
-              <a href={BUSINESS.phoneHref} className="rounded-full border border-white/60 px-8 py-3.5 font-semibold hover:bg-white hover:text-charcoal">Call {BUSINESS.phone}</a>
+            <div className="mt-8 flex flex-col sm:flex-row flex-wrap justify-center gap-4">
+              <TrackedCta
+                href="/book"
+                event={CONVERSION_EVENTS.ConsultCtaClick}
+                className="rounded-full bg-gold px-8 py-3.5 font-semibold text-charcoal hover:bg-gold-light"
+              >
+                Book a Consultation
+              </TrackedCta>
+              <TrackedCta
+                href={buildSmsHref()}
+                event={CONVERSION_EVENTS.TextClick}
+                className="rounded-full border border-white/60 px-8 py-3.5 font-semibold hover:bg-white hover:text-charcoal transition-colors"
+              >
+                Text a Window Photo
+              </TrackedCta>
+              <TrackedCta
+                href={BUSINESS.phoneHref}
+                event={CONVERSION_EVENTS.PhoneClick}
+                className="rounded-full border border-white/60 px-8 py-3.5 font-semibold hover:bg-white hover:text-charcoal transition-colors"
+              >
+                Call {BUSINESS.phone}
+              </TrackedCta>
             </div>
           </div>
         </section>

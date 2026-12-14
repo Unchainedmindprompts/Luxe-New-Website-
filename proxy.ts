@@ -3,8 +3,7 @@ import { ORIGIN } from "./lib/business";
 import {
   isNegotiablePath,
   prefersMarkdown,
-  renderMarkdownForPath,
-} from "./lib/markdown";
+} from "./lib/markdown-negotiation";
 
 const REDIRECT_HOSTS = new Set(["luxewindowworks.com"]);
 
@@ -13,7 +12,7 @@ export const DISCOVERY_LINK_HEADER = `<${ORIGIN}/llms.txt>; rel="llms-txt", <${O
 export const HTML_VARY_HEADER =
   "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept";
 
-export function proxy(request: NextRequest) {
+export async function proxy(request: NextRequest) {
   const host = request.headers.get("host")?.toLowerCase();
   if (host && REDIRECT_HOSTS.has(host)) {
     const url = new URL(
@@ -32,6 +31,7 @@ export function proxy(request: NextRequest) {
       pathname.endsWith(".md") ||
       prefersMarkdown(request.headers.get("accept"));
     if (wantsMd) {
+      const { renderMarkdownForPath } = await import("./lib/markdown");
       const result = renderMarkdownForPath(pathname);
       const headers = new Headers({
         "Content-Type": "text/markdown; charset=utf-8",

@@ -3,7 +3,7 @@ import Link from "next/link";
 import { JsonLd } from "@/components/JsonLd";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { InlineQuickQuote } from "@/components/InlineQuickQuote";
-import { BUSINESS } from "@/lib/constants";
+import { BUSINESS, DEFAULT_OG_IMAGE } from "@/lib/constants";
 import { areaPages } from "@/lib/area-data";
 import { cityRef, kootenaiCountyNode, northIdahoNode } from "@/lib/cities";
 
@@ -15,11 +15,12 @@ export const metadata: Metadata = {
     canonical: `${BUSINESS.url}/areas`,
   },
   openGraph: {
-    title: "North Idaho Areas We Serve | Luxe Window Works",
+    title: "North Idaho Service Areas: Post Falls, Coeur d'Alene, Hayden, Rathdrum & Sandpoint | Luxe Window Works",
     description:
       "Custom blinds, shades, shutters, and motorization across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint, ID.",
     type: "website",
     url: `${BUSINESS.url}/areas`,
+    images: [DEFAULT_OG_IMAGE],
   },
 };
 
@@ -36,7 +37,7 @@ function AreasHubSchema() {
             "@type": "CollectionPage",
             "@id": `${areasUrl}#webpage`,
             url: areasUrl,
-            name: "Areas We Serve — Luxe Window Works",
+            name: "North Idaho Service Areas — Luxe Window Works",
             description:
               "The North Idaho communities Luxe Window Works serves from our Post Falls base: custom blinds, shades, plantation shutters, and motorization across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint.",
             isPartOf: { "@id": `${BUSINESS.url}/#website` },

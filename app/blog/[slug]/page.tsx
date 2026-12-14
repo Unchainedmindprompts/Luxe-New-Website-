@@ -7,11 +7,13 @@ import { ArticlePathway } from "@/components/ArticlePathway";
 import { BlogQuickCta } from "@/components/BlogQuickCta";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { JsonLd } from "@/components/JsonLd";
-import { TrackedCta } from "@/components/TrackedCta";
-import { CONVERSION_EVENTS } from "@/lib/conversion-events";
-import { buildSmsHref } from "@/lib/sms";
-import { ARTICLE_PATHWAYS } from "@/lib/article-pathways";
-import { BUSINESS, SERVICE_AREAS } from "@/lib/constants";
+import { resolveArticlePathway } from "@/lib/article-pathways";
+import {
+  BUSINESS,
+  DEFAULT_OG_IMAGE,
+  DEFAULT_SHARE_IMAGE_URL,
+  SERVICE_AREAS,
+} from "@/lib/constants";
 import { NORMAN_BRAND, ALTA_BRAND, HUNTER_DOUGLAS } from "@/lib/brands";
 import { cityRef, kootenaiCountyRef, northIdahoRef } from "@/lib/cities";
 import { BUSINESS_STUB, OWNER_STUB, toPacificIso } from "@/lib/schema";
@@ -88,14 +90,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
               alt: post.featuredImageAlt || post.title,
             },
           ]
-        : undefined,
+        : [DEFAULT_OG_IMAGE],
       tags: post.tags,
     },
     twitter: {
       card: "summary_large_image",
       title: titleForTag,
       description,
-      images: absFeaturedImage ? [absFeaturedImage] : undefined,
+      images: [absFeaturedImage || DEFAULT_SHARE_IMAGE_URL],
     },
   };
 }
@@ -216,7 +218,7 @@ const installationHowToSchema = {
   },
   name: "How to Get Custom Window Treatments Installed",
   description:
-    "The Luxe Window Works 5-step process for getting custom window treatments measured, ordered, and professionally installed in the areas we serve.",
+    "The Luxe Window Works 5-step process for getting custom window treatments measured, ordered, and professionally installed across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint, ID.",
   totalTime: "P4W",
   supply: [
     {
@@ -768,8 +770,7 @@ export default async function BlogPostPage({ params }: Props) {
   const { slug } = await params;
   const post = await getPost(slug);
   if (!post) notFound();
-  const pathway = ARTICLE_PATHWAYS[slug];
-  const showGenericConsultCta = !pathway;
+  const pathway = resolveArticlePathway(post);
 
   return (
     <>
@@ -910,49 +911,12 @@ export default async function BlogPostPage({ params }: Props) {
           </section>
         )}
 
-        {pathway?.placement === "bottom-only" ? (
+        {pathway.placement === "bottom-only" ? (
           <section className="py-16 bg-cream">
             <div className="container-luxe max-w-3xl">
               <ArticlePathway pathway={pathway} />
             </div>
           </section>
-        ) : null}
-
-        {showGenericConsultCta ? (
-        <section className="py-16 bg-cream">
-          <div className="container-luxe text-center max-w-2xl mx-auto">
-            <h2 className="font-serif text-2xl text-charcoal mb-4">
-              Have Questions About Your Windows?
-            </h2>
-            <p className="text-warm-gray-600 mb-8">
-              Our team offers free in-home consultations throughout the areas we serve.
-              Get personalized advice for your specific situation.
-            </p>
-            <div className="flex flex-col sm:flex-row flex-wrap items-center justify-center gap-4">
-              <TrackedCta
-                href="/book"
-                event={CONVERSION_EVENTS.ConsultCtaClick}
-                className="inline-flex items-center gap-2 bg-gold hover:bg-gold-dark text-charcoal font-semibold px-6 py-3 rounded-full transition-all"
-              >
-                Request a Free Quote
-              </TrackedCta>
-              <TrackedCta
-                href={BUSINESS.phoneHref}
-                event={CONVERSION_EVENTS.PhoneClick}
-                className="inline-flex items-center gap-2 border-2 border-charcoal text-charcoal hover:bg-charcoal hover:text-white font-semibold px-6 py-3 rounded-full transition-colors"
-              >
-                Call {BUSINESS.phone}
-              </TrackedCta>
-              <TrackedCta
-                href={buildSmsHref()}
-                event={CONVERSION_EVENTS.TextClick}
-                className="text-charcoal font-semibold underline underline-offset-4 hover:text-gold-ink transition-colors"
-              >
-                Or Text a Window Photo
-              </TrackedCta>
-            </div>
-          </div>
-        </section>
         ) : null}
       </article>
     </>

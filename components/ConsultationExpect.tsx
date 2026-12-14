@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { BUSINESS } from "@/lib/constants";
 import { CONVERSION_EVENTS } from "@/lib/conversion-events";
 import { buildCitySmsHref, buildProductSmsHref, buildSmsHref } from "@/lib/sms";
@@ -39,8 +40,14 @@ export function ConsultationExpect({
             <>We look at the windows, {samples}, and explain what will actually work in each room — light, privacy, heat, and how you use the space. </>
           )}There is no showroom visit. The
           consultation is free, and requesting one is not a booked
-          appointment. You pick a time after we talk, or you can choose a
-          time on the booking page.
+          appointment. You pick a time after we talk, or you can{" "}
+          <Link
+            href="/book"
+            className="font-medium text-charcoal underline underline-offset-4 hover:text-gold-ink"
+          >
+            choose a time on the booking page
+          </Link>
+          .
         </p>
         {showCtas ? (
           <div className="mt-8 flex flex-col sm:flex-row sm:flex-wrap gap-4">

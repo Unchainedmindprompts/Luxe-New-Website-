@@ -3,8 +3,10 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { JsonLd } from "@/components/JsonLd";
 import { GLOSSARY } from "@/data/glossary";
+import { BUSINESS, DEFAULT_OG_IMAGE } from "@/lib/constants";
+import { buildPageGraph } from "@/lib/schema";
 
-const BASE = "https://www.luxewindowworks.com";
+const BASE = BUSINESS.url;
 const PAGE_URL = `${BASE}/glossary`;
 
 export const metadata: Metadata = {
@@ -20,6 +22,7 @@ export const metadata: Metadata = {
       "Industry-expert definitions of the terms that matter when buying custom blinds, shades, and shutters.",
     type: "website",
     url: PAGE_URL,
+    images: [DEFAULT_OG_IMAGE],
   },
 };
 
@@ -27,56 +30,53 @@ const sortedTerms = [...GLOSSARY].sort((a, b) =>
   a.term.localeCompare(b.term)
 );
 
-const glossaryGraph = {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebPage",
-      "@id": `${PAGE_URL}#webpage`,
-      url: PAGE_URL,
-      name: "Window Treatment Glossary | Luxe Window Works",
-      description:
-        "Plain-English definitions of window treatment industry terms — cellular shades, TDBU, R-value, SmartPrivacy, plantation shutters, and more — from a 24-year industry expert.",
-      isPartOf: { "@id": `${BASE}/#website` },
-      about: { "@id": `${BASE}/#business` },
-      mainEntity: { "@id": `${PAGE_URL}#termset` },
-      breadcrumb: { "@id": `${PAGE_URL}#breadcrumb` },
-      inLanguage: "en-US",
-    },
-    {
-      "@type": "BreadcrumbList",
-      "@id": `${PAGE_URL}#breadcrumb`,
-      itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: BASE },
-        { "@type": "ListItem", position: 2, name: "Glossary", item: PAGE_URL },
-      ],
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": `${PAGE_URL}#termset`,
-      name: "Luxe Window Works Window Treatment Glossary",
-      description:
-        "Industry-expert definitions of window treatment terms used by Luxe Window Works and the broader custom window covering industry.",
-      url: PAGE_URL,
-      publisher: { "@id": `${BASE}/#business` },
-      inLanguage: "en-US",
-      hasDefinedTerm: sortedTerms.map((t) => ({
-        "@type": "DefinedTerm",
-        "@id": `${PAGE_URL}#${t.id}`,
-        name: t.term,
-        ...(t.alternateTerms && t.alternateTerms.length > 0
-          ? { alternateName: t.alternateTerms }
-          : {}),
-        description: t.definition,
-        inDefinedTermSet: { "@id": `${PAGE_URL}#termset` },
-        url: `${PAGE_URL}#${t.id}`,
-        ...(t.relatedUrl
-          ? { isRelatedTo: { "@id": `${BASE}${t.relatedUrl}#service` } }
-          : {}),
-      })),
-    },
-  ],
-};
+const glossaryGraph = buildPageGraph([
+  {
+    "@type": "WebPage",
+    "@id": `${PAGE_URL}#webpage`,
+    url: PAGE_URL,
+    name: "Window Treatment Glossary | Luxe Window Works",
+    description:
+      "Plain-English definitions of window treatment industry terms — cellular shades, TDBU, R-value, SmartPrivacy, plantation shutters, and more — from a 24-year industry expert.",
+    isPartOf: { "@id": `${BASE}/#website` },
+    about: { "@id": `${BASE}/#business` },
+    mainEntity: { "@id": `${PAGE_URL}#termset` },
+    breadcrumb: { "@id": `${PAGE_URL}#breadcrumb` },
+    inLanguage: "en-US",
+  },
+  {
+    "@type": "BreadcrumbList",
+    "@id": `${PAGE_URL}#breadcrumb`,
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: BASE },
+      { "@type": "ListItem", position: 2, name: "Glossary", item: PAGE_URL },
+    ],
+  },
+  {
+    "@type": "DefinedTermSet",
+    "@id": `${PAGE_URL}#termset`,
+    name: "Luxe Window Works Window Treatment Glossary",
+    description:
+      "Industry-expert definitions of window treatment terms used by Luxe Window Works and the broader custom window covering industry.",
+    url: PAGE_URL,
+    publisher: { "@id": `${BASE}/#business` },
+    inLanguage: "en-US",
+    hasDefinedTerm: sortedTerms.map((t) => ({
+      "@type": "DefinedTerm",
+      "@id": `${PAGE_URL}#${t.id}`,
+      name: t.term,
+      ...(t.alternateTerms && t.alternateTerms.length > 0
+        ? { alternateName: t.alternateTerms }
+        : {}),
+      description: t.definition,
+      inDefinedTermSet: { "@id": `${PAGE_URL}#termset` },
+      url: `${PAGE_URL}#${t.id}`,
+      ...(t.relatedUrl
+        ? { isRelatedTo: { "@id": `${BASE}${t.relatedUrl}#service` } }
+        : {}),
+    })),
+  },
+]);
 
 export default function GlossaryPage() {
   return (

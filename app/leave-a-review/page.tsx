@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { JsonLd } from "@/components/JsonLd";
-import { BUSINESS } from "@/lib/constants";
+import { BUSINESS, DEFAULT_OG_IMAGE } from "@/lib/constants";
 
 const PAGE_URL = `${BUSINESS.url}/leave-a-review`;
 
@@ -46,6 +46,7 @@ export const metadata: Metadata = {
       "Did Luxe Window Works do a great job for you? A quick Google review helps the next homeowner make a confident decision.",
     url: PAGE_URL,
     type: "website",
+    images: [DEFAULT_OG_IMAGE],
   },
   robots: {
     index: true,

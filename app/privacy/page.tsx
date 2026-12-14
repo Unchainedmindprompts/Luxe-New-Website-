@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { JsonLd } from "@/components/JsonLd";
 import Breadcrumbs from "@/components/Breadcrumbs";
-import { BUSINESS } from "@/lib/constants";
+import { BUSINESS, DEFAULT_OG_IMAGE } from "@/lib/constants";
 
 /**
  * Privacy policy.
@@ -36,6 +36,7 @@ export const metadata: Metadata = {
       "How Luxe Window Works collects, uses, and protects visitor information.",
     url: PAGE_URL,
     type: "website",
+    images: [DEFAULT_OG_IMAGE],
   },
   robots: { index: true, follow: true },
 };

@@ -126,7 +126,7 @@ export const LUXE_VIDEOS: readonly LuxeVideo[] = [
     paragraphs: [
       "This Vignette Duolite shade combines a light-filtering front shade with a room-darkening layer that lowers behind it. Keep the front shade down for softly filtered daylight, then lower the rear layer when you want a darker room.",
       "Both layers tuck into a coordinated fabric-covered cassette headrail for a clean, finished look. The video shows how the two layers work together so you can compare the light-filtering and room-darkening settings.",
-      "We help you choose window treatments around how you use each room. We bring samples to your home, take custom measurements and handle professional installation in every market we serve.",
+      "We help you choose window treatments around how you use each room. We bring samples to your home, take custom measurements, and handle professional installation across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint.",
     ],
     relatedLinks: [
       { label: "Explore Roman shades", href: "/products/roman-shades" },

@@ -1,6 +1,6 @@
 /**
  * RFC 9110 `Accept: text/markdown` content negotiation + `.md` URL mirror
- * renderer across all 123 indexable Luxe Window Works routes (plus `noindex`
+ * renderer across all 95 indexable Luxe Window Works routes (plus `noindex`
  * `/free-consultation` and HTTP `404` Markdown error directories).
  */
 import blogManifest from "./blog-markdown-index.json";
@@ -12,6 +12,8 @@ import { NORMAN_CATEGORIES, NORMAN_FAQS } from "./norman";
 import { TWO_RANGES } from "./two";
 import { LUXE_VIDEOS, videoUrl } from "./videos";
 import { GLOSSARY } from "../data/glossary";
+
+export { isNegotiablePath, prefersMarkdown } from "./markdown-negotiation";
 
 interface BlogManifestEntry {
   slug: string;
@@ -29,74 +31,6 @@ const BLOG_ENTRIES = blogManifest as BlogManifestEntry[];
 const BLOG_BY_SLUG = new Map<string, BlogManifestEntry>(
   BLOG_ENTRIES.map((e) => [e.slug, e])
 );
-
-const NON_NEGOTIATED_EXT =
-  /\.(?:png|jpe?g|webp|avif|svg|gif|mp4|webm|pdf|xml|json|txt|css|js|mjs|ico|woff2?|map|webmanifest)$/i;
-
-export function isNegotiablePath(pathname: string): boolean {
-  if (
-    pathname.startsWith("/api/") ||
-    pathname === "/api" ||
-    pathname.startsWith("/_next/") ||
-    pathname.startsWith("/.well-known/") ||
-    pathname === "/robots.txt" ||
-    pathname === "/sitemap.xml" ||
-    pathname === "/share-image"
-  ) {
-    return false;
-  }
-  if (pathname.endsWith(".md")) return true;
-  return !NON_NEGOTIATED_EXT.test(pathname);
-}
-
-/**
- * RFC 9110 Accept header quality-value check for `text/markdown`.
- */
-export function prefersMarkdown(acceptHeader: string | null): boolean {
-  if (!acceptHeader) return false;
-  let mdQ = -1;
-  let mdPos = Infinity;
-  let htmlQ = -1;
-  let htmlPos = Infinity;
-
-  const ranges = acceptHeader.split(",");
-  for (let i = 0; i < ranges.length; i++) {
-    const parts = ranges[i]
-      .trim()
-      .split(";")
-      .map((s) => s.trim());
-    const mediaType = parts[0]?.toLowerCase();
-    if (!mediaType) continue;
-    let q = 1;
-    for (let j = 1; j < parts.length; j++) {
-      const [k, v] = parts[j].split("=").map((s) => s.trim());
-      if (k?.toLowerCase() === "q" && v !== undefined) {
-        const parsed = Number.parseFloat(v);
-        if (!Number.isNaN(parsed)) q = parsed;
-      }
-    }
-    if (mediaType === "text/markdown" || mediaType === "text/x-markdown") {
-      if (q > mdQ) {
-        mdQ = q;
-        mdPos = i;
-      }
-    } else if (
-      mediaType === "text/html" ||
-      mediaType === "application/xhtml+xml"
-    ) {
-      if (q > htmlQ) {
-        htmlQ = q;
-        htmlPos = i;
-      }
-    }
-  }
-
-  if (mdQ <= 0) return false;
-  if (htmlQ < 0) return true;
-  if (mdQ > htmlQ) return true;
-  if (mdQ === htmlQ) return mdPos < htmlPos;
-  return false;
-}
 
 function frontmatter(meta: Record<string, string>, body: string): string {
   const urlVal = meta.url || meta.canonical_url || meta.canonical;
@@ -124,6 +58,7 @@ function nextStepFooter(): string {
     "",
     `## Next Steps & Agent Discovery`,
     `- **Book or request a free in-home consultation:** [${ORIGIN}/book](${ORIGIN}/book) or [${ORIGIN}/contact](${ORIGIN}/contact) (Phone/Text: ${BUSINESS.phone} · Email: ${BUSINESS.email})`,
+    `- **1-click pre-filled human handoff URL:** \`${ORIGIN}/contact?name={Name}&phone={Phone}&city={City}&product={Category}&notes={Summary}&via=agent\``,
     `- **Structured agent capability contract:** [${ORIGIN}/api/capabilities/request-in-home-consultation](${ORIGIN}/api/capabilities/request-in-home-consultation) (\`POST ${ORIGIN}/api/consultation\`)`,
     `- **LLM discovery directories:** [${ORIGIN}/llms.txt](${ORIGIN}/llms.txt) · [${ORIGIN}/llms-full.txt](${ORIGIN}/llms-full.txt) · [${ORIGIN}/.well-known/agent.json](${ORIGIN}/.well-known/agent.json)`,
   ].join("\n");
@@ -633,13 +568,13 @@ export function renderMarkdownForPath(rawPathname: string): MarkdownRenderResult
       status: 200,
       body: frontmatter(
         {
-          title: `Areas We Serve in North Idaho | ${BUSINESS.name}`,
+          title: "North Idaho Service Areas: Post Falls, CDA, Hayden & Beyond",
           description:
             "Explore the North Idaho communities Luxe Window Works serves: Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint.",
           canonical_url: `${ORIGIN}/areas`,
         },
         [
-          `# Areas We Serve in North Idaho — ${BUSINESS.name}`,
+          `# North Idaho Service Areas — ${BUSINESS.name}`,
           "",
           "## North Idaho Communities (Full Multi-Brand Catalog + Luxe Installation)",
           ...SERVICE_AREAS.map(
@@ -776,7 +711,7 @@ export function renderMarkdownForPath(rawPathname: string): MarkdownRenderResult
     }
   }
 
-  // 6. Blog hub & 55 published articles
+  // 6. Blog hub & 57 published articles
   if (pathname === "/blog") {
     return {
       status: 200,

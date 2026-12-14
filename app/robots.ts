@@ -1,5 +1,7 @@
 import { MetadataRoute } from 'next'
+import { ORIGIN } from '@/lib/business'
 
+const ALLOW = ['/', '/api/capabilities/']
 const DISALLOW = ['/admin', '/api']
 
 export default function robots(): MetadataRoute.Robots {
@@ -7,37 +9,37 @@ export default function robots(): MetadataRoute.Robots {
     rules: [
       {
         userAgent: '*',
-        allow: '/',
+        allow: ALLOW,
         disallow: DISALLOW,
       },
       // OpenAI
-      { userAgent: 'GPTBot', allow: '/', disallow: DISALLOW },
-      { userAgent: 'ChatGPT-User', allow: '/', disallow: DISALLOW },
-      { userAgent: 'OAI-SearchBot', allow: '/', disallow: DISALLOW },
+      { userAgent: 'GPTBot', allow: ALLOW, disallow: DISALLOW },
+      { userAgent: 'ChatGPT-User', allow: ALLOW, disallow: DISALLOW },
+      { userAgent: 'OAI-SearchBot', allow: ALLOW, disallow: DISALLOW },
       // Anthropic / Claude
-      { userAgent: 'anthropic-ai', allow: '/', disallow: DISALLOW },
-      { userAgent: 'ClaudeBot', allow: '/', disallow: DISALLOW },
-      { userAgent: 'Claude-Web', allow: '/', disallow: DISALLOW },
+      { userAgent: 'anthropic-ai', allow: ALLOW, disallow: DISALLOW },
+      { userAgent: 'ClaudeBot', allow: ALLOW, disallow: DISALLOW },
+      { userAgent: 'Claude-Web', allow: ALLOW, disallow: DISALLOW },
       // Google
-      { userAgent: 'Google-Extended', allow: '/', disallow: DISALLOW },
-      { userAgent: 'Googlebot', allow: '/', disallow: DISALLOW },
+      { userAgent: 'Google-Extended', allow: ALLOW, disallow: DISALLOW },
+      { userAgent: 'Googlebot', allow: ALLOW, disallow: DISALLOW },
       // Perplexity
-      { userAgent: 'PerplexityBot', allow: '/', disallow: DISALLOW },
+      { userAgent: 'PerplexityBot', allow: ALLOW, disallow: DISALLOW },
       // Meta
-      { userAgent: 'meta-externalagent', allow: '/', disallow: DISALLOW },
-      { userAgent: 'FacebookBot', allow: '/', disallow: DISALLOW },
+      { userAgent: 'meta-externalagent', allow: ALLOW, disallow: DISALLOW },
+      { userAgent: 'FacebookBot', allow: ALLOW, disallow: DISALLOW },
       // Apple
-      { userAgent: 'Applebot', allow: '/', disallow: DISALLOW },
-      { userAgent: 'Applebot-Extended', allow: '/', disallow: DISALLOW },
+      { userAgent: 'Applebot', allow: ALLOW, disallow: DISALLOW },
+      { userAgent: 'Applebot-Extended', allow: ALLOW, disallow: DISALLOW },
       // Amazon
-      { userAgent: 'Amazonbot', allow: '/', disallow: DISALLOW },
+      { userAgent: 'Amazonbot', allow: ALLOW, disallow: DISALLOW },
       // Cohere
-      { userAgent: 'cohere-ai', allow: '/', disallow: DISALLOW },
+      { userAgent: 'cohere-ai', allow: ALLOW, disallow: DISALLOW },
       // You.com
-      { userAgent: 'YouBot', allow: '/', disallow: DISALLOW },
+      { userAgent: 'YouBot', allow: ALLOW, disallow: DISALLOW },
       // Common Crawl (used by many LLM training pipelines)
-      { userAgent: 'CCBot', allow: '/', disallow: DISALLOW },
+      { userAgent: 'CCBot', allow: ALLOW, disallow: DISALLOW },
     ],
-    sitemap: 'https://www.luxewindowworks.com/sitemap.xml',
+    sitemap: `${ORIGIN}/sitemap.xml`,
   }
 }

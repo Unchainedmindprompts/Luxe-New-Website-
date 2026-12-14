@@ -1,6 +1,11 @@
 import { NextResponse } from "next/server";
+import { metric } from "@vercel/functions";
 import { Resend } from "resend";
-import { processProductionConsultation } from "@/lib/consult-handler";
+import {
+  humanProblemResult,
+  processProductionConsultation,
+} from "@/lib/consult-handler";
+import { isAgentIntendedRequest } from "@/lib/consult-validation";
 
 type ResendSendOptions = NonNullable<Parameters<Resend["emails"]["send"]>[1]>;
 
@@ -50,12 +55,38 @@ function logInfraUnavailable(requestId: string, stage: string) {
 }
 
 export async function POST(req: Request) {
+  const startedAt = performance.now();
   let parsed: unknown;
   try {
     parsed = await req.json();
   } catch {
-    return NextResponse.json({ error: "Invalid request body" }, { status: 400 });
+    const problem = humanProblemResult({
+      status: 400,
+      slug: "invalid-json",
+      title: "Invalid JSON Body",
+      detail: "Invalid request body",
+    });
+    metric("consultation.requests", 1, {
+      channel: "unknown",
+      outcome: "invalid_json",
+    });
+    metric("consultation.duration_ms", Math.round(performance.now() - startedAt), {
+      channel: "unknown",
+      outcome: "invalid_json",
+    });
+    return NextResponse.json(problem.body, {
+      status: problem.status,
+      headers: problem.headers,
+    });
   }
+
+  const channel =
+    typeof parsed === "object" &&
+    parsed !== null &&
+    !Array.isArray(parsed) &&
+    isAgentIntendedRequest(parsed as Record<string, unknown>)
+      ? "agent"
+      : "human";
 
   const result = await processProductionConsultation(parsed, {
     request: req,
@@ -78,6 +109,23 @@ export async function POST(req: Request) {
     },
     logFailure,
     logInfraUnavailable,
+  });
+
+  const outcome =
+    result.status === 429
+      ? "rate_limited"
+      : result.status >= 500
+        ? "server_error"
+        : result.status >= 400
+          ? "validation_error"
+          : typeof (result.body as { status?: unknown }).status === "string"
+            ? String((result.body as { status: string }).status)
+            : "accepted";
+
+  metric("consultation.requests", 1, { channel, outcome });
+  metric("consultation.duration_ms", Math.round(performance.now() - startedAt), {
+    channel,
+    outcome,
   });
 
   return NextResponse.json(result.body, {
