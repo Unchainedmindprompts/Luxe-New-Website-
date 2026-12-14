@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
+import { ORIGIN } from "@/lib/business";
 
-const PAGE_URL = "https://www.luxewindowworks.com/free-consultation";
+const PAGE_URL = `${ORIGIN}/free-consultation`;
+const HERO_IMAGE_URL = `${ORIGIN}/images/free-consultation-hero.webp`;
 
 export const metadata: Metadata = {
   title: "Free In-Home Consultation | Luxe Window Works",
@@ -17,7 +19,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "https://www.luxewindowworks.com/images/free-consultation-hero.webp",
+        url: HERO_IMAGE_URL,
         width: 1429,
         height: 855,
         alt: "Living room with layered honeycomb shades",
@@ -29,7 +31,7 @@ export const metadata: Metadata = {
     title: "Free In-Home Consultation | Luxe Window Works",
     description:
       "Custom window treatments, brought to your home. No showroom trip. No guesswork.",
-    images: ["https://www.luxewindowworks.com/images/free-consultation-hero.webp"],
+    images: [HERO_IMAGE_URL],
   },
   robots: {
     index: false,

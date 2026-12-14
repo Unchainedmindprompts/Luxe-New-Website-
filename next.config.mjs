@@ -12,20 +12,10 @@ try {
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  experimental: {
-    // Inline critical CSS and defer non-critical styles to eliminate render-blocking
-    optimizeCss: true,
-  },
-
   images: {
     formats: ["image/webp"],
     minimumCacheTTL: 86400,
     remotePatterns: [
-      {
-        protocol: "https",
-        hostname: "i0.wp.com",
-        pathname: "/luxewindowworks.com/wp-content/uploads/**",
-      },
       {
         protocol: "https",
         hostname: "img.youtube.com",
@@ -58,7 +48,7 @@ const nextConfig = {
           {
             key: "Link",
             value:
-              '<https://www.luxewindowworks.com/llms.txt>; rel="llms-txt", <https://www.luxewindowworks.com/.well-known/agent.json>; rel="service-desc"',
+              '<https://www.luxewindowworks.com/llms.txt>; rel="llms-txt", <https://www.luxewindowworks.com/.well-known/agent.json>; rel="service-desc", <https://www.luxewindowworks.com/api/capabilities/request-in-home-consultation>; rel="describedby"',
           },
         ],
       },

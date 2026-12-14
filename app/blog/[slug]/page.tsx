@@ -17,7 +17,13 @@ import {
 import { NORMAN_BRAND, ALTA_BRAND, HUNTER_DOUGLAS } from "@/lib/brands";
 import { cityRef, kootenaiCountyRef, northIdahoRef } from "@/lib/cities";
 import { BUSINESS_STUB, OWNER_STUB, toPacificIso } from "@/lib/schema";
-import { getPost, getAllSlugs, getReadingTime } from "@/lib/blog";
+import {
+  getPost,
+  getAllSlugs,
+  getReadingTime,
+  readLocalImageDimensions,
+} from "@/lib/blog";
+import { resolveArticleCitations } from "@/lib/blog-citations";
 import { addInternalLinks } from "@/lib/internal-links";
 import type { BlogPost } from "@/lib/blog";
 
@@ -668,6 +674,8 @@ function ArticleSchema({ post }: { post: BlogPost }) {
       }
     : null;
 
+  const articleCitations = resolveArticleCitations(post, extensions?.citation);
+
   const articleNode = {
     "@type": "BlogPosting",
     "@id": `${pageUrl}#article`,
@@ -687,7 +695,7 @@ function ArticleSchema({ post }: { post: BlogPost }) {
     isPartOf: { "@id": `${BUSINESS.url}/blog` },
     about: articleSubject,
     ...(mergedMentions.length > 0 && { mentions: mergedMentions }),
-    ...(extensions?.citation && { citation: extensions.citation }),
+    ...(articleCitations.length > 0 && { citation: articleCitations }),
     ...(extensions?.relatedLink && { relatedLink: extensions.relatedLink }),
     speakable: {
       "@type": "SpeakableSpecification",
@@ -854,7 +862,32 @@ export default async function BlogPostPage({ params }: Props) {
                   source markdown, so the articles themselves stay plain prose
                   and every future article is covered without author effort.
                   See lib/internal-links.ts for why this exists. */}
-              <ReactMarkdown rehypePlugins={[rehypeRaw]} urlTransform={articleUrlTransform}>
+              <ReactMarkdown
+                rehypePlugins={[rehypeRaw]}
+                urlTransform={articleUrlTransform}
+                components={{
+                  img: ({ src, alt }) => {
+                    const imgSrc = typeof src === "string" ? src.trim() : "";
+                    if (!imgSrc) return null;
+                    const cleanPath = imgSrc.split("#")[0].split("?")[0];
+                    const dims = readLocalImageDimensions(cleanPath) ?? {
+                      width: 1200,
+                      height: 800,
+                    };
+                    return (
+                      <Image
+                        src={cleanPath.startsWith("/") ? cleanPath : imgSrc}
+                        alt={alt || post.title}
+                        width={dims.width}
+                        height={dims.height}
+                        sizes="(max-width: 768px) 100vw, 768px"
+                        unoptimized={!cleanPath.startsWith("/")}
+                        className="w-full h-auto rounded-xl mx-auto"
+                      />
+                    );
+                  },
+                }}
+              >
                 {addInternalLinks(post.content, { title: post.title })}
               </ReactMarkdown>
               {pathway?.placement === "after-content" ? (

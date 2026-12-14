@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { BUSINESS } from "@/lib/constants";
+import { buildSmsHref } from "@/lib/sms";
 
 export default function NotFound() {
   return (
@@ -12,10 +14,10 @@ export default function NotFound() {
         </h1>
         <p className="text-warm-gray-600 text-base sm:text-lg leading-relaxed mb-8">
           The page you&apos;re looking for may have moved or no longer exists.
-          Explore our custom window treatment collections, local service areas,
-          or book a free in-home consultation below.
+          Explore our custom window treatment collections, local North Idaho
+          service areas, or reach us directly below.
         </p>
-        <div className="flex flex-wrap items-center justify-center gap-3 mb-8">
+        <div className="flex flex-wrap items-center justify-center gap-3 mb-6">
           <Link
             href="/"
             className="inline-flex items-center justify-center bg-gold hover:bg-gold-dark text-charcoal font-semibold px-6 py-3 rounded-full transition-colors text-sm"
@@ -28,7 +30,23 @@ export default function NotFound() {
           >
             Book Free Consultation
           </Link>
+          <a
+            href={buildSmsHref()}
+            className="inline-flex items-center justify-center border border-charcoal text-charcoal hover:bg-charcoal hover:text-white font-semibold px-6 py-3 rounded-full transition-colors text-sm"
+          >
+            Text a Window Photo
+          </a>
         </div>
+        <p className="text-sm text-warm-gray-700 mb-8">
+          Need immediate help? Call or text{" "}
+          <a
+            href={BUSINESS.phoneHref}
+            className="font-semibold text-charcoal underline underline-offset-4 hover:text-gold-ink"
+          >
+            {BUSINESS.phone}
+          </a>
+          .
+        </p>
         <nav
           aria-label="Helpful destinations"
           className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm font-medium text-charcoal"

@@ -1,5 +1,5 @@
-import { MetadataRoute } from 'next'
-import { ORIGIN } from '@/lib/business'
+import type { MetadataRoute } from 'next'
+import { ORIGIN } from '../lib/business'
 
 const ALLOW = ['/', '/api/capabilities/']
 const DISALLOW = ['/admin', '/api']

@@ -86,7 +86,19 @@ export default function HunterDouglasPage() {
     </div>
     <RelatedDecisionArticles articles={[{ title: "Why We Love Hunter Douglas PowerView Motorized Shades", slug: "why-we-love-hunter-douglas-powerview-motorized-shades" }]} />
     <InlineQuickQuote contextLabel="Hunter Douglas Window Treatments" contextKind="product" market="all" />
-    <section className="container-luxe py-14 md:py-20 max-w-4xl"><h2 className="font-serif text-3xl sm:text-4xl text-charcoal mb-8">A few questions, answered.</h2>{HD_FAQS.map(f => <details key={f.question} className="border-b border-warm-gray-200 py-5"><summary className="cursor-pointer text-charcoal font-semibold text-lg pr-4">{f.question}</summary><p className="mt-4 text-warm-gray-700 leading-relaxed">{f.answer}</p></details>)}</section>
+    <section className="container-luxe py-14 md:py-20 max-w-4xl">
+      <h2 className="font-serif text-3xl sm:text-4xl text-charcoal mb-8">A few questions, answered.</h2>
+      <dl className="divide-y divide-warm-gray-200">
+        {HD_FAQS.map((f) => (
+          <div key={f.question} className="py-5">
+            <dt className="text-charcoal font-semibold text-lg">
+              <h3>{f.question}</h3>
+            </dt>
+            <dd className="mt-3 text-warm-gray-700 leading-relaxed">{f.answer}</dd>
+          </div>
+        ))}
+      </dl>
+    </section>
     <section className="bg-cream py-14 md:py-20 text-center"><div className="container-luxe max-w-3xl"><h2 className="font-serif text-3xl sm:text-4xl text-charcoal">Let’s find your kind of beautiful.</h2><p className="mt-6 text-lg text-warm-gray-700 leading-relaxed">See the fabrics. Compare the options. In your own home.<br />Based in Post Falls · Serving Coeur d’Alene, Hayden, Rathdrum, and Sandpoint.</p><Link href="/book" className="inline-block mt-8 rounded-full bg-charcoal text-white font-semibold px-8 py-4">Schedule a Free In-Home Consultation</Link><p className="mt-5"><a href={BUSINESS.phoneHref} className="text-charcoal underline underline-offset-4">Call {BUSINESS.phone}</a></p><p className="text-xs text-warm-gray-700 mt-10">Collection photography courtesy of Hunter Douglas. Featured Luxe installation identified separately.</p></div></section>
   </>;
 }

@@ -95,7 +95,19 @@ export default function NormanPage() {
     </section>
     <RelatedDecisionArticles articles={[{ title: "Norman Plantation Shutters in Post Falls & Coeur d'Alene: Complete Lineup", slug: "norman-shutters-in-north-idaho-premium-craftsmanship-from-luxe-window-works" }, { title: "How to Choose Plantation Shutters: Composite vs. Wood, Frames & Louver Sizes", slug: "the-ultimate-shutter-guide-for-northern-idaho-homes-choosing-the-right-frame-material-configuration" }, { title: "Woodlore Plus Shutters in North Idaho: Why Composite Beats Wood for Coeur d'Alene Homes", slug: "woodlore-plus-shutters-north-idaho" }, { title: "Shutters for Bi-Fold & Sliding Patio Doors: Norman BiFold 180 Guide", slug: "norman-bifold-180-shutters-for-bi-folding-doors-in-north-idaho" }, { title: "Norman PerfectSheer Shades Review: Soft Light, Daytime Privacy & Value", slug: "norman-perfectsheer-shades-for-luxury-homes-in-north-idaho" }, { title: "Are Plantation Shutters Worth It for North Idaho Homes? Value, Privacy & Resale", slug: "the-hidden-value-of-plantation-shutters-in-northern-idaho-homes" }]} />
     <InlineQuickQuote contextLabel="Norman Shutters & Blinds" contextKind="product" market="north-idaho" />
-    <section className="container-luxe py-14 md:py-20 max-w-4xl"><h2 className="font-serif text-3xl sm:text-4xl text-charcoal mb-8">A few questions, answered.</h2>{NORMAN_FAQS.map(f => <details key={f.question} className="border-b border-warm-gray-200 py-5"><summary className="cursor-pointer text-charcoal font-semibold text-lg pr-4">{f.question}</summary><p className="mt-4 text-warm-gray-700 leading-relaxed">{f.answer}</p></details>)}</section>
+    <section className="container-luxe py-14 md:py-20 max-w-4xl">
+      <h2 className="font-serif text-3xl sm:text-4xl text-charcoal mb-8">A few questions, answered.</h2>
+      <dl className="divide-y divide-warm-gray-200">
+        {NORMAN_FAQS.map((f) => (
+          <div key={f.question} className="py-5">
+            <dt className="text-charcoal font-semibold text-lg">
+              <h3>{f.question}</h3>
+            </dt>
+            <dd className="mt-3 text-warm-gray-700 leading-relaxed">{f.answer}</dd>
+          </div>
+        ))}
+      </dl>
+    </section>
     <section className="bg-cream py-14 md:py-20 text-center"><div className="container-luxe max-w-3xl"><h2 className="font-serif text-3xl sm:text-4xl text-charcoal">Let’s find the right Norman line for your home.</h2><p className="mt-6 text-lg text-warm-gray-700 leading-relaxed">See the finishes. Compare the louver sizes. In your own home.<br />Serving Coeur d’Alene, Post Falls, Hayden, Rathdrum and Sandpoint.</p><Link href="/book" className="inline-block mt-8 rounded-full bg-charcoal text-white font-semibold px-8 py-4">Schedule a Free In-Home Consultation</Link><p className="mt-5"><a href={BUSINESS.phoneHref} className="text-charcoal underline underline-offset-4">Call {BUSINESS.phone}</a></p></div></section>
   </>;
 }

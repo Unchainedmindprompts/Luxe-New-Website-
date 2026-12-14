@@ -31,8 +31,8 @@ const config: Config = {
         },
       },
       fontFamily: {
-        serif: ["'Playfair Display'", "var(--font-playfair)", "Georgia", "serif"],
-        sans: ["'Inter'", "var(--font-inter)", "system-ui", "sans-serif"],
+        serif: ["var(--font-playfair)", "'Playfair Display'", "Georgia", "serif"],
+        sans: ["var(--font-inter)", "'Inter'", "system-ui", "sans-serif"],
       },
       spacing: {
         "18": "4.5rem",

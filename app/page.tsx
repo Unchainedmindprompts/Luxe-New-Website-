@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   description:
     "Based in Post Falls, ID with 24 years of experience. Custom wood & faux-wood blinds, cellular & solar shades, motorized shades, and plantation shutters across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint — quality brands without showroom markup.",
   alternates: {
-    canonical: "https://www.luxewindowworks.com",
+    canonical: BUSINESS.url,
   },
 };
 

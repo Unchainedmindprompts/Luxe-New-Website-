@@ -89,6 +89,12 @@ function convertHtmlTable(tableHtml) {
 
 function htmlToMarkdown(raw) {
   let s = raw;
+  // Unwrap WordPress <figure class="wp-block-table"> wrappers before converting tables,
+  // and drop image-only <figure> blocks cleanly so comparison tables are never lost.
+  s = s.replace(
+    /<figure[^>]*>([\s\S]*?)<\/figure>/gi,
+    (_, inner) => (/<table\b/i.test(inner) ? inner : "")
+  );
   // Convert HTML comparison tables into GitHub-Flavored Markdown pipe tables first
   s = s.replace(/<table[\s\S]*?<\/table>/gi, (tableBlock) =>
     convertHtmlTable(tableBlock)

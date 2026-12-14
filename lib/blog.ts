@@ -104,6 +104,16 @@ function readImageSize(publicPath: string): {
   return {};
 }
 
+export function readLocalImageDimensions(
+  publicPath: string
+): { width: number; height: number } | null {
+  const { featuredImageWidth, featuredImageHeight } = readImageSize(publicPath);
+  if (featuredImageWidth && featuredImageHeight) {
+    return { width: featuredImageWidth, height: featuredImageHeight };
+  }
+  return null;
+}
+
 function parseFrontmatter(raw: string): { data: Record<string, string>; content: string } {
   const normalized = raw.replace(/\r\n/g, "\n").replace(/\r/g, "\n");
   const match = normalized.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);

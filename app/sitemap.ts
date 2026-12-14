@@ -1,5 +1,6 @@
 import { MetadataRoute } from 'next'
 import { getAllSlugs, getPost } from '@/lib/blog'
+import { ORIGIN } from '@/lib/business'
 import { toPacificIso } from '@/lib/schema'
 import { LUXE_VIDEOS, videoUrl } from '@/lib/videos'
 
@@ -9,7 +10,7 @@ export const revalidate = 3600
 const STATIC_LAST_MODIFIED = '2026-11-22T00:00:00-08:00'
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const baseUrl = 'https://www.luxewindowworks.com'
+  const baseUrl = ORIGIN
   const currentDate = STATIC_LAST_MODIFIED
 
   const slugs = await getAllSlugs()
