@@ -4,7 +4,8 @@ seoTitle: "UV Window Shades to Stop Sun Fading on Wood Floors & Homes"
 slug: stop-sun-fading-in-north-idaho-log-homes-with-uv-shades
 date: "2025-10-02T03:30:02.000Z"
 author: Mark Abplanalp
-excerpt: "By Mark Abplanalp If you own a custom log or timber frame home in Coeur d’Alene, Sandpoint, or anywhere in the scenic North Idaho region , you didn’t just buy..."
+excerpt: "Protect hardwood floors, timber beams, leather furniture, and artwork from high-elevation UV fading without blocking your Lake Coeur d'Alene or Sandpoint view."
+metaDescription: "Stop UV sun fading on hardwood floors, rugs & timber homes in Coeur d'Alene and Sandpoint with custom 1%–5% solar shades that keep your mountain view."
 featuredImage: "/images/IMG_3062.jpeg"
 category: Custom Window Coverings
 tags: [energy-efficiency, Home Imrovement, home-decor, interior-design, lifestyle]

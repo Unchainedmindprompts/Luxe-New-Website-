@@ -1,10 +1,11 @@
 ---
 title: "Norman PerfectSheer Shades Review: Soft Light, Daytime Privacy & Value"
-seoTitle: "Norman PerfectSheer Shades: Light Control & Value in Idaho"
+seoTitle: "Norman PerfectSheer Shades Review | Coeur d'Alene & PF, ID"
 slug: norman-perfectsheer-shades-for-luxury-homes-in-north-idaho
 date: "2025-08-23T14:39:56.000Z"
 author: Mark Abplanalp
-excerpt: Why Norman PerfectSheer Shades Are the Ultimate Window Treatment for Luxury Living When you're designing a home in Northern Idaho—whether it's a lake house in...
+excerpt: "Norman PerfectSheer blends soft fabric sheer vanes with daytime view-through and smart value — an approachable sheer-shade option for North Idaho living rooms."
+metaDescription: "Norman PerfectSheer shades review for Coeur d'Alene & Post Falls homes: soft filtered daylight, daytime privacy, cordless/motorized lift & smart value."
 featuredImage: ""
 category: Custom Window Coverings
 tags: [home-decor, interior-design, lifestyle]

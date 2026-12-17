@@ -4,7 +4,8 @@ seoTitle: "Custom Blinds, Shades & Shutters FAQ: North Idaho Guide"
 slug: blinds-shades-and-shutters-in-north-idaho-your-questions-answered
 date: "2026-01-20T16:30:18.000Z"
 author: Mark Abplanalp
-excerpt: "If you’re shopping for window coverings in Coeur d’Alene, Post Falls, Hayden, Rathdrum, or Sandpoint, you probably have the same handful of questions everyone..."
+excerpt: "Straight answers to the questions Coeur d'Alene, Post Falls, Hayden, Rathdrum, and Sandpoint homeowners ask most about custom blinds, shades, and shutters."
+metaDescription: "Answers to the top questions North Idaho homeowners ask about custom blinds, cellular shades, plantation shutters, lead times & in-home consultations."
 featuredImage: /images/blinds-shades-shutters-north-idaho.jpeg
 featuredImageAlt: "Blinds, shades, and shutters installed in a North Idaho home by Luxe Window Works"
 category: Custom Window Coverings

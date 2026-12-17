@@ -1,10 +1,11 @@
 ---
 title: "Shutters for Bi-Fold & Sliding Patio Doors: Norman BiFold 180 Guide"
-seoTitle: "Norman BiFold 180 Shutters for Patio & Bi-Fold Doors | ID"
+seoTitle: "Norman BiFold 180 Shutters for Patio Doors | Coeur d'Alene"
 slug: norman-bifold-180-shutters-for-bi-folding-doors-in-north-idaho
 date: "2025-08-29T22:31:14.000Z"
 author: Mark Abplanalp
-excerpt: "Why the Norman® Shutter BiFold 180 Is the Perfect Solution for Bi-Folding Doors Imagine you've just finished building your dream home in Coeur d'Alene. You..."
+excerpt: "Norman BiFold 180 plantation shutters fold flat 180 degrees against the wall so wide bi-fold and sliding patio doors open completely without blocking your view."
+metaDescription: "Norman BiFold 180 shutters fold completely flat against the wall for bi-fold & sliding patio doors in Coeur d'Alene, Post Falls & Sandpoint lake homes."
 featuredImage: "/images/norman-shutters-living-room.jpeg"
 featuredImageAlt: "Norman plantation shutters installed in a bright North Idaho living room by Luxe Window Works"
 category: Custom Window Coverings

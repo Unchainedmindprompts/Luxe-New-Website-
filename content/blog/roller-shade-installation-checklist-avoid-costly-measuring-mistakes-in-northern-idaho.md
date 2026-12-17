@@ -4,7 +4,8 @@ seoTitle: "Roller Shade Measuring Checklist: Avoid Costly Fit Mistakes"
 slug: roller-shade-installation-checklist-avoid-costly-measuring-mistakes-in-northern-idaho
 date: "2025-10-22T02:16:52.000Z"
 author: Mark Abplanalp
-excerpt: "By Mark Abplanalp, Owner, Luxe Window Works Last year I got a call from a homeowner in Post Falls with a problem that’s way more common than most people..."
+excerpt: "Even a quarter-inch error leaves glaring light gaps on modern roller shades. Use this installer checklist for frame depth, squareness, and cassette clearance."
+metaDescription: "Avoid costly roller shade light gaps and measuring mistakes: check window squareness, inside-mount depth, cassette clearance & fabric deduction gaps."
 featuredImage: "/images/IMG_0069.png"
 category: Custom Window Coverings
 tags: [diy, energy-efficiency, home-decor, interior-design, lifestyle]

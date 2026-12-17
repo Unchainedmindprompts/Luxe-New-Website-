@@ -10,9 +10,9 @@ const BASE = BUSINESS.url;
 const PAGE_URL = `${BASE}/glossary`;
 
 export const metadata: Metadata = {
-  title: "Window Treatment Glossary | Luxe Window Works",
+  title: "Window Treatment Glossary | Blinds, Shades & Shutters Terms",
   description:
-    "Plain-English definitions of window treatment industry terms — cellular shades, TDBU, R-value, SmartPrivacy, plantation shutters, and more — from a 24-year industry expert.",
+    "Plain-English definitions of window treatment terms — cellular shades, R-value, TDBU, openness factor, SmartPrivacy & shutters — from 24 years in the trade.",
   alternates: {
     canonical: PAGE_URL,
   },

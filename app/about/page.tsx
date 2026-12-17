@@ -15,14 +15,14 @@ const PAGE_URL = `${BUSINESS.url}/about`;
 export const metadata: Metadata = {
   title: "About Mark Abplanalp | 24 Years in Window Treatments",
   description:
-    "Luxe Window Works is based in Post Falls, ID and brings 24 years of experience to custom blinds, shades, shutters, and outdoor shading projects across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint.",
+    "Based in Post Falls, ID, Mark Abplanalp brings 24 years of experience to custom blinds, shades, shutters & patio screens across Coeur d'Alene & North Idaho.",
   alternates: {
     canonical: PAGE_URL,
   },
   openGraph: {
     title: "About Mark Abplanalp | 24 Years in Window Treatments",
     description:
-      "Luxe Window Works is based in Post Falls, ID and brings 24 years of experience to custom blinds, shades, shutters, and outdoor shading projects across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint.",
+      "Based in Post Falls, ID, Mark Abplanalp brings 24 years of experience to custom blinds, shades, shutters & patio screens across Coeur d'Alene & North Idaho.",
     url: PAGE_URL,
     images: [
       {

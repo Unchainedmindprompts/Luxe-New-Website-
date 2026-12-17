@@ -1,10 +1,11 @@
 ---
 title: "Lockable Exterior Aluminum Shutters for 4-Season Patios in North Idaho"
-seoTitle: "Weatherwell Elite Exterior Aluminum Patio Shutters | Idaho"
+seoTitle: "Weatherwell Elite Lockable Patio Shutters | Post Falls & CDA"
 slug: lockable-aluminum-shutters-for-4-season-patios-in-north-idaho
 date: "2025-10-04T22:20:38.000Z"
 author: Mark Abplanalp
-excerpt: "By Mark Abplanalp, Owner of Luxe Window Works In Coeur d'Alene and Post Falls, the outdoor living trend is less a trend and more a lifestyle necessity. When..."
+excerpt: "Turn a covered deck or patio in Coeur d'Alene, Post Falls, or Sandpoint into a shaded, private outdoor room with lockable Weatherwell Elite aluminum shutters."
+metaDescription: "Custom Weatherwell Elite powder-coated aluminum patio shutters in Coeur d'Alene & Post Falls: adjustable louvers, lockable panels & covered-deck privacy."
 featuredImage: ""
 category: Custom Window Coverings
 tags: [Exterior-Shutters, home-decor, home-improvement, interior-design, lifestyle, Outdoor-Living]

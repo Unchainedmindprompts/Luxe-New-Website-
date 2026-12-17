@@ -218,6 +218,28 @@ export const ARTICLE_PATHWAYS: Record<string, ArticlePathway> = {
     areaLabel: "Custom blinds & shades in Post Falls",
     placement: "after-content",
   },
+  "smart-shade-motorization-guide-for-northern-idaho-homes": {
+    heading: "Planning motorized shades for a Coeur d'Alene or Post Falls home?",
+    body: "We check your window spans, power access, and smart-home setup in person, compare Hunter Douglas PowerView alongside Alta and Norman motors, and handle programming. The consultation is free.",
+    productHref: "/products/motorization",
+    productLabel: "Explore motorized shades & blinds",
+    bookHref: "/book",
+    bookLabel: "Request a free motorization quote",
+    areaHref: "/areas/coeur-d-alene",
+    areaLabel: "Custom motorized shades in Coeur d'Alene",
+    placement: "after-content",
+  },
+  "how-much-does-battery-operated-motorized-shades-installation-cost-in-post-falls-coeur-dalene-id": {
+    heading: "Want side-by-side cordless and motorized pricing on your windows?",
+    body: "We bring samples to your home, measure your exact openings, and price rechargeable battery or PowerView motorization with professional installation included. The consultation is free.",
+    productHref: "/products/motorization",
+    productLabel: "See motorized shades & blinds",
+    bookHref: "/book",
+    bookLabel: "Request a free in-home quote",
+    areaHref: "/areas/coeur-d-alene",
+    areaLabel: "Custom window treatments in Coeur d'Alene",
+    placement: "after-content",
+  },
 };
 
 export const PRODUCT_DECISION_ARTICLES: Record<
@@ -254,6 +276,10 @@ export const PRODUCT_DECISION_ARTICLES: Record<
     {
       title: "Motorized Shade Costs in Post Falls and Coeur d’Alene",
       slug: "how-much-does-battery-operated-motorized-shades-installation-cost-in-post-falls-coeur-dalene-id",
+    },
+    {
+      title: "Hardwired vs. Battery Motorized Shades: Smart Home Guide for North Idaho",
+      slug: "smart-shade-motorization-guide-for-northern-idaho-homes",
     },
     {
       title: "Why We Love Hunter Douglas PowerView Motorized Shades",

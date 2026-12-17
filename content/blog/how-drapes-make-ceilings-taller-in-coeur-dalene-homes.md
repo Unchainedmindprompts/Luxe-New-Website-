@@ -4,7 +4,8 @@ seoTitle: "How Floor-to-Ceiling Drapes Make Ceilings Look Taller | CDA"
 slug: how-drapes-make-ceilings-taller-in-coeur-dalene-homes
 date: "2025-10-05T16:58:22.000Z"
 author: Mark Abplanalp
-excerpt: "By Mark Abplanalp, Owner of Luxe Window Works In the Mid-to-High End homes of Coeur d'Alene and Post Falls, every design choice contributes to your property's..."
+excerpt: "Mounting custom drapery panels near the ceiling line draws the eye upward, softens acoustics, and makes 8- and 9-foot rooms in Coeur d'Alene feel taller."
+metaDescription: "Learn how high-mounted custom drapes make ceilings look taller, frame views & add warmth in Coeur d'Alene and Post Falls homes — rod height & fullness tips."
 featuredImage: ""
 category: Custom Window Coverings
 tags: [Designer-Drapery, Drapes, energy-efficiency, home-improvement, interior-design, lifestyle]

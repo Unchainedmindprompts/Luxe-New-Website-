@@ -4,7 +4,8 @@ seoTitle: "Custom Window Blinds in Post Falls & Coeur d'Alene | Guide"
 slug: your-complete-guide-to-custom-blinds-installation-in-northern-idaho-with-luxe-window-works
 date: "2025-07-22T14:43:49.000Z"
 author: Mark Abplanalp
-excerpt: "Your Complete Guide to Custom Blinds Installation in Northern Idaho with Luxe Window Works Every day, homeowners in Northern Idaho search \"custom blinds near..."
+excerpt: "What separates a precision custom blind installation from big-box subcontractors — from multi-point laser measuring to room-matched materials and lifetime support."
+metaDescription: "Custom window blinds in Coeur d'Alene & Post Falls: compare wood, faux wood & composite slats, laser measuring & professional in-home installation."
 featuredImage: ""
 category: Custom Window Coverings
 tags: [home, home-decor, home-improvement, interior-design, real-estate]

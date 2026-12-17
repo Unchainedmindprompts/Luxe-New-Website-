@@ -4,7 +4,8 @@ seoTitle: "Why Wide Roller Shades Pucker—and What Actually Fixes It"
 slug: why-big-roller-shades-pucker-and-what-actually-solves-it
 date: "2025-11-15T00:20:03.000Z"
 author: Mark Abplanalp
-excerpt: "By Mark Abplanalp, Owner of Luxe Window Works If you're building or renovating a home in Northern Idaho, you know the value of those stunning wide windows...."
+excerpt: "Wide roller shades pucker and telescope when thin aluminum tubes flex under weight. Learn how heavy-gauge tubes, stable weaves, and laser leveling prevent V-waves."
+metaDescription: "Why wide roller shades pucker or form V-ripples on big picture windows — and how heavy-duty roller tubes, stable fabrics & laser-level brackets fix it."
 featuredImage: "/images/IMG_0668.png"
 category: Custom Window Coverings
 tags: [decor, energy-efficiency, home-decor, interior-design, Roller-Shades, Solar-Shades]

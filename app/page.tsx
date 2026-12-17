@@ -12,9 +12,9 @@ import { buildSmsHref } from "@/lib/sms";
 
 export const metadata: Metadata = {
   title:
-    "Blinds, Shades & Shutters in Post Falls & Coeur d'Alene, ID",
+    "Custom Blinds, Shades & Shutters | Coeur d'Alene & Post Falls",
   description:
-    "Based in Post Falls, ID with 24 years of experience. Custom wood & faux-wood blinds, cellular & solar shades, motorized shades, and plantation shutters across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint — quality brands without showroom markup.",
+    "Custom blinds, shades, plantation shutters & motorization in Coeur d'Alene & Post Falls, ID. 24 yrs experience, 5.0★ rated, no showroom markup. Free quote.",
   alternates: {
     canonical: BUSINESS.url,
   },

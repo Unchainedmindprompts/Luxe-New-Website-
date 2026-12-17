@@ -9,6 +9,7 @@ export interface LuxeVideo {
   title: string;
   shortTitle: string;
   description: string;
+  metaDescription?: string;
   uploadDate: string;
   duration: string;
   durationLabel: string;
@@ -31,6 +32,7 @@ export const LUXE_VIDEOS: readonly LuxeVideo[] = [
     title: "Corradi Louvered Patio Roof & Exterior Shade | Outdoor Living",
     shortTitle: "Corradi Patio Roof & Exterior Shade",
     description: "More control over sun, shade and your time outside. See a Corradi louvered patio roof and exterior shade in action, with adjustable roof louvers overhead and a shade along the side of the patio.",
+    metaDescription: "See a Corradi louvered patio roof and exterior side shade in action — adjustable overhead roof louvers paired with a side patio screen for sun and glare.",
     uploadDate: "2026-10-05T09:06:49-07:00",
     duration: "PT0M49S",
     durationLabel: "49 seconds",
@@ -57,6 +59,7 @@ export const LUXE_VIDEOS: readonly LuxeVideo[] = [
     title: "Large-Scale Commercial Window Shades | Portfolio Highlight",
     shortTitle: "Large-Scale Commercial Window Shades",
     description: "A full wall of glass. A clean, coordinated shade installation. This commercial project highlights how window shades can complement the architecture of a large space.",
+    metaDescription: "See a coordinated commercial window shade installation across a full wall of glass, highlighting clean alignment and scale in a large architectural space.",
     uploadDate: "2026-10-05T08:34:17-07:00",
     // YouTube's public microformat reports 37 seconds (raw media is ~36.1s).
     duration: "PT0M37S",
@@ -84,6 +87,7 @@ export const LUXE_VIDEOS: readonly LuxeVideo[] = [
     title: "Hunter Douglas PowerView Roller Shades for West-Facing Bedroom Windows",
     shortTitle: "PowerView Roller Shades",
     description: "Watch Hunter Douglas PowerView motorized roller shades with 1% openness solar screen fabric in west-facing primary bedroom windows, finished with white fabric-covered cassette headrails.",
+    metaDescription: "Watch Hunter Douglas PowerView motorized roller shades with 1% solar screen fabric and white cassette headrails filter glare in west-facing bedroom windows.",
     uploadDate: "2026-10-03T09:50:27-07:00",
     duration: "PT0M48S",
     durationLabel: "48 seconds",
@@ -113,6 +117,7 @@ export const LUXE_VIDEOS: readonly LuxeVideo[] = [
     title: "Hunter Douglas Vignette Duolite Shades | Light Filtering and Room Darkening",
     shortTitle: "Vignette Duolite Shades",
     description: "Watch Hunter Douglas Vignette Duolite shades combine a light-filtering front shade with a room-darkening rear layer in a coordinated fabric-covered cassette headrail.",
+    metaDescription: "Watch Hunter Douglas Vignette Duolite Roman shades combine a light-filtering front shade with a room-darkening rear layer in one fabric-covered headrail.",
     uploadDate: "2026-10-03T09:58:23-07:00",
     duration: "PT0M58S",
     durationLabel: "58 seconds",

@@ -81,9 +81,9 @@ export const HD_CITY_CONFIGS: Record<HdCitySlug, HdCityPageConfig> = {
     heroImageAlt:
       "Hunter Douglas Vignette Roman Shades installed by Luxe Window Works in a living room with timber beams and a stone fireplace",
     heroImageCaption: "Hunter Douglas Vignette Roman Shades installed by Luxe Window Works",
-    metaTitle: "Hunter Douglas Dealer in Post Falls, ID | PowerView Shades & Shutters",
+    metaTitle: "Hunter Douglas Dealer in Post Falls, ID | PowerView Shades",
     description:
-      "Hunter Douglas in-home consultations in Post Falls with Luxe Window Works. Compare samples, PowerView options, professional measuring and installation.",
+      "Free Hunter Douglas in-home consultations in Post Falls, ID. Compare fabric samples, PowerView automation, shutters, measuring & installation.",
     heroIntro:
       "Compare Hunter Douglas blinds, shades, and shutters in your own Post Falls home, from new subdivisions to established neighborhoods. Luxe Window Works brings samples to you and handles the details from product selection through professional installation.",
     installationsIntro:
@@ -158,9 +158,9 @@ export const HD_CITY_CONFIGS: Record<HdCitySlug, HdCityPageConfig> = {
     heroImageAlt:
       "Hunter Douglas fabric shades along a window wall beside a stone fireplace",
     heroImageCaption: "Hunter Douglas Installations",
-    metaTitle: "Hunter Douglas Dealer in Coeur d'Alene, ID | PowerView Shades & Shutters",
+    metaTitle: "Hunter Douglas Dealer in Coeur d'Alene, ID | PowerView Shades",
     description:
-      "Hunter Douglas in-home consultations in Coeur d’Alene with Luxe Window Works. Compare samples, PowerView options, measuring and installation.",
+      "Free Hunter Douglas in-home consultations in Coeur d’Alene, ID. Compare fabric samples, PowerView motorization, shutters, measuring & installation.",
     heroIntro:
       "Compare Hunter Douglas blinds, shades, and shutters in your own Coeur d’Alene home. Luxe Window Works brings samples to you and handles the details from product selection through professional installation.",
     installationsIntro:
@@ -234,9 +234,9 @@ export const HD_CITY_CONFIGS: Record<HdCitySlug, HdCityPageConfig> = {
     heroImageAlt:
       "Hunter Douglas Vignette Roman Shades installed by Luxe Window Works in a living room with timber beams and a stone fireplace",
     heroImageCaption: "Hunter Douglas Vignette Roman Shades installed by Luxe Window Works",
-    metaTitle: "Hunter Douglas Dealer in Hayden, ID | PowerView Shades & Shutters",
+    metaTitle: "Hunter Douglas Dealer in Hayden, ID | PowerView & Shutters",
     description:
-      "Hunter Douglas in-home consultations in Hayden with Luxe Window Works. Compare samples, PowerView options, professional measuring and installation.",
+      "Free Hunter Douglas in-home consultations in Hayden & Hayden Lake, ID. Compare samples, PowerView automation, shutters, measuring & installation.",
     heroIntro:
       "Compare Hunter Douglas blinds, shades, and shutters in your own Hayden home, from Hayden Lake waterfront to the family neighborhoods along Government Way. Luxe Window Works brings samples to you and handles the details from product selection through professional installation.",
     installationsIntro:
@@ -311,9 +311,9 @@ export const HD_CITY_CONFIGS: Record<HdCitySlug, HdCityPageConfig> = {
     heroImageAlt:
       "Hunter Douglas Vignette Roman Shades installed by Luxe Window Works in a living room with timber beams and a stone fireplace",
     heroImageCaption: "Hunter Douglas Vignette Roman Shades installed by Luxe Window Works",
-    metaTitle: "Hunter Douglas Dealer in Rathdrum, ID | PowerView Shades & Shutters",
+    metaTitle: "Hunter Douglas Dealer in Rathdrum, ID | PowerView & Shutters",
     description:
-      "Hunter Douglas in-home consultations in Rathdrum with Luxe Window Works. Compare samples, PowerView options, professional measuring and installation.",
+      "Free Hunter Douglas in-home consultations in Rathdrum, ID. Compare Duette cellular shades, PowerView automation, shutters, measuring & installation.",
     heroIntro:
       "Compare Hunter Douglas blinds, shades, and shutters in your own Rathdrum home, from new subdivisions to established neighborhoods and rural properties on the prairie. Luxe Window Works brings samples to you and handles the details from product selection through professional installation.",
     installationsIntro:
@@ -388,9 +388,9 @@ export const HD_CITY_CONFIGS: Record<HdCitySlug, HdCityPageConfig> = {
     heroImageAlt:
       "Hunter Douglas Vignette Roman Shades installed by Luxe Window Works in a living room with timber beams and a stone fireplace",
     heroImageCaption: "Hunter Douglas Vignette Roman Shades installed by Luxe Window Works",
-    metaTitle: "Hunter Douglas Dealer in Sandpoint, ID | PowerView Shades & Shutters",
+    metaTitle: "Hunter Douglas Dealer in Sandpoint, ID | PowerView & Shutters",
     description:
-      "Hunter Douglas in-home consultations in Sandpoint with Luxe Window Works. Compare samples, PowerView options, professional measuring and installation.",
+      "Free Hunter Douglas in-home consultations in Sandpoint & Lake Pend Oreille, ID. Compare samples, PowerView automation, measuring & installation.",
     heroIntro:
       "Compare Hunter Douglas blinds, shades, and shutters in your own Sandpoint home, from Lake Pend Oreille waterfront to mountain homes near Schweitzer. Luxe Window Works brings samples to you and handles the details from product selection through professional installation.",
     installationsIntro:

@@ -1,12 +1,12 @@
 ---
 title: "How Much Do Motorized Shades Cost in Post Falls and Coeur d’Alene?"
 slug: how-much-does-battery-operated-motorized-shades-installation-cost-in-post-falls-coeur-dalene-id
-seoTitle: "Motorized Shade Costs in Post Falls & Coeur d’Alene | Luxe"
+seoTitle: "Motorized Shades Cost in Coeur d'Alene & Post Falls, ID"
 date: "2025-11-18T19:00:29.000Z"
 dateModified: "2026-09-30T17:00:00-07:00"
 author: Mark Abplanalp
 excerpt: "Compare current motorized shade estimates, see what installation includes, and understand which products need a separate quote for your North Idaho home."
-metaDescription: "Plan motorized shade costs in Post Falls and Coeur d’Alene. See current estimates with installation and learn what changes the price. Hunter Douglas quoted separately."
+metaDescription: "Compare installed motorized shade costs in Coeur d'Alene & Post Falls, ID: rechargeable battery vs. PowerView pricing, hubs & free in-home quotes."
 featuredImage: "/images/IMG_2400.webp"
 featuredImageAlt: "Battery-operated motorized shades installed by Luxe Window Works"
 category: Custom Window Coverings

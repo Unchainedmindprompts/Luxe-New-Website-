@@ -6,7 +6,7 @@ date: "2026-11-02T06:30:00-08:00"
 dateModified: "2026-11-02T06:30:00-08:00"
 author: "Mark Abplanalp"
 excerpt: "Not in the US. Costco's custom program is Graber, run through local dealers, even though Hunter Douglas was once sold through Costco and still is in Canada. Here is the history, how the Costco model actually works, and what it cannot sell you."
-metaDescription: "Costco does not sell Hunter Douglas in the US. Its custom program is Graber through local dealers; its DIY line is Bali. The history, the Canada exception, and where to buy Hunter Douglas instead."
+metaDescription: "No — Costco does not sell Hunter Douglas in the US (its custom program is Graber; DIY is Bali). Here is the history, Canada exception & how lines compare."
 featuredImage: "/images/luxe-completed-installation.webp"
 featuredImageAlt: "Hunter Douglas Vignette Roman Shades installed by Luxe Window Works in a living room with timber beams and a stone fireplace"
 category: Custom Window Coverings

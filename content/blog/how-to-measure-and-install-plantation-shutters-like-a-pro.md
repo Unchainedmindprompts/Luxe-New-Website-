@@ -4,7 +4,8 @@ seoTitle: "How to Measure and Install Plantation Shutters Like a Pro"
 slug: how-to-measure-and-install-plantation-shutters-like-a-pro
 date: "2025-08-27T15:15:47.000Z"
 author: Mark Abplanalp
-excerpt: "How to Measure and Install Plantation Shutters Like a Pro When you see a home with plantation shutters, you know it's a home that's been thoughtfully designed...."
+excerpt: "Why out-of-square window frames ruin DIY shutter orders — and the exact multi-point laser checks, L-frame vs. Z-frame choices, and shimming steps pros use."
+metaDescription: "How pros measure and install plantation shutters on out-of-square windows: 3-point width/height checks, Z-frame vs. L-frame selection & level hinging."
 featuredImage: ""
 category: Custom Window Coverings
 tags: [home-decor, interior-design, lifestyle]

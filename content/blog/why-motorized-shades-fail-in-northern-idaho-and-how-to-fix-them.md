@@ -4,7 +4,8 @@ seoTitle: "Why Motorized Shades Stop Responding (And How to Fix Them)"
 slug: why-motorized-shades-fail-in-northern-idaho-and-how-to-fix-them
 date: "2025-10-18T20:45:44.000Z"
 author: Mark Abplanalp
-excerpt: "By Mark Abplanalp, Owner, Luxe Window Works Okay, all your motorized shades are installed. They're programmed into the app. The Bond Bridge is talking to your..."
+excerpt: "Motorized shades dropping off your app or ignoring remote commands? Here are the real causes of RF interference, Bond Bridge hiccups, and battery issues."
+metaDescription: "Motorized shades not responding to your remote, Bond Bridge, or Alexa? Learn what causes RF signal dropouts, dead battery tubes & hub glitches — and the fix."
 featuredImage: "/images/IMG_0944.jpeg"
 category: Custom Window Coverings
 tags: [energy-efficiency, home-decor, interior-design, lifestyle, Motorized-shades, Smart-Shades]

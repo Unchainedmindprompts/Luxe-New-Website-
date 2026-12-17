@@ -11,8 +11,8 @@ import { cityRef } from "@/lib/cities";
 import { CUSTOM_WINDOW_TREATMENTS } from "@/lib/schema";
 import { TWO_RANGES as ranges, TWO_URL as url, twoProductRef, twoImage, COLOURVUE_IMAGE } from "@/lib/two";
 export const metadata: Metadata = {
-  title: "TWO Shutters, Shades & Patio Screens in Post Falls & CDA, ID",
-  description: "Explore the TWO collection with Luxe Window Works: interior shutters, roller shades, Weatherwell aluminum shutters, outdoor shades and automation. Free in-home consultation.",
+  title: "TWO Shutters, Shades & Patio Screens | Post Falls & CDA, ID",
+  description: "TWO interior shutters, Colourvue roller shades, Weatherwell Elite aluminum shutters & Shadesol patio screens in Post Falls & Coeur d'Alene. Free quote.",
   alternates: { canonical: url },
   openGraph: {
     title: "The TWO Collection | Luxe Window Works",

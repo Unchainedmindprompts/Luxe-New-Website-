@@ -4,7 +4,8 @@ seoTitle: "Insulating Shades for Cold, Drafty Windows in Coeur d'Alene"
 slug: why-craftsman-homes-feel-cold-in-coeur-dalene-fixed
 date: "2025-10-08T13:36:01.000Z"
 author: Mark Abplanalp
-excerpt: "By Mark Abplanalp, Luxe Window Works Founder Here in North Idaho, we cherish our classic homes. They tell a story—from the sturdy Craftsman bungalows lining..."
+excerpt: "Historic Craftsman and older Coeur d'Alene homes lose winter heat right through original glass. Double-cell honeycomb shades add insulation without hiding wood trim."
+metaDescription: "Stop cold window drafts in older & Craftsman Coeur d'Alene homes without replacing historic trim — how custom double-cell honeycomb shades trap heat."
 featuredImage: "/images/IMG_0813.jpeg"
 category: Custom Window Coverings
 tags: [energy-efficiency, home-decor, interior-design, lifestyle]

@@ -25,12 +25,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const video = LUXE_VIDEOS.find((item) => item.slug === slug);
   if (!video) return {};
   const title = `${video.shortTitle} Video | ${BUSINESS.name}`;
+  const description = video.metaDescription ?? video.description;
   return {
     title,
-    description: video.description,
+    description,
     alternates: { canonical: videoUrl(video) },
-    openGraph: { title, description: video.description, url: videoUrl(video), type: "video.other", images: [{ url: videoThumbnail(video), alt: video.shortTitle }], videos: [{ url: videoEmbedUrl(video), width: 1280, height: 720 }] },
-    twitter: { card: "summary_large_image", title, description: video.description, images: [videoThumbnail(video)] },
+    openGraph: { title, description, url: videoUrl(video), type: "video.other", images: [{ url: videoThumbnail(video), alt: video.shortTitle }], videos: [{ url: videoEmbedUrl(video), width: 1280, height: 720 }] },
+    twitter: { card: "summary_large_image", title, description, images: [videoThumbnail(video)] },
   };
 }
 

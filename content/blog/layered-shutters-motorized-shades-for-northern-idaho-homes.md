@@ -4,7 +4,8 @@ seoTitle: "Layering Plantation Shutters With Motorized Blackout Shades"
 slug: layered-shutters-motorized-shades-for-northern-idaho-homes
 date: "2025-10-16T14:36:46.000Z"
 author: Mark Abplanalp
-excerpt: "For homeowners in Coeur d'Alene and Post Falls who refuse to choose between architectural beauty and flawless performance You can have shutters that stay open..."
+excerpt: "How to pair architectural plantation shutters or drapery with slim motorized blackout shades when bedrooms and media rooms need both style and total darkness."
+metaDescription: "Can you layer plantation shutters with blackout or motorized shades? Frame depth requirements, dual-layer mounting & bedroom blackout tips for North Idaho."
 featuredImage: "/images/IMG_0873.jpeg"
 category: Custom Window Coverings
 tags: [energy-efficiency, home-decor, interior-design, Plantation-shutters, Shutters]

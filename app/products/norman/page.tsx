@@ -14,8 +14,8 @@ import { NORMAN_BRAND, NORMAN_CATEGORIES, NORMAN_FAQS, NORMAN_URL } from "@/lib/
 const NORMAN_PAGE = `${BUSINESS.url}/products/norman`;
 
 export const metadata: Metadata = {
-  title: "Norman Woodlore & Hardwood Shutters in Post Falls & CDA, ID",
-  description: "Explore Norman shutters and SmartPrivacy blinds with Luxe Window Works, a Norman dealer since 2009. Normandy hardwood, Woodlore and Woodlore Plus composite, InvisibleTilt, and door shutters, with free in-home consultations, custom measurements, and installation in North Idaho, including Coeur d'Alene, Post Falls, Hayden, Rathdrum, and Sandpoint.",
+  title: "Norman Woodlore & Hardwood Shutters | Coeur d'Alene & PF, ID",
+  description: "Norman shutters & SmartPrivacy blinds in Coeur d'Alene, Post Falls, Hayden & Sandpoint. Woodlore Plus & Normandy dealer since 2009. Free in-home quote.",
   alternates: { canonical: NORMAN_URL },
   openGraph: { title: "Discover Norman | Luxe Window Works", description: "Premium craftsmanship. Personal service. Explore Norman shutters and blinds with your Norman dealer since 2009.", url: NORMAN_URL, images: [{ url: `${BUSINESS.url}/images/norman-shutters-living-room.jpeg`, width: 1100, height: 1100, alt: "Norman shutters installed in a bright North Idaho living room by Luxe Window Works" }] },
 };

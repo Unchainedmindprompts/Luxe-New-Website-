@@ -6,7 +6,7 @@ date: "2026-01-23T17:30:27.000Z"
 dateModified: "2026-02-23"
 author: Mark Abplanalp
 excerpt: "At Luxe Window Works, we've been specifying and installing Norman shutters since 2009. Here's why — and what makes Normandy, Woodlore, and Woodlore Plus the right choice for North Idaho homes."
-metaDescription: "Luxe Window Works has been a Norman shutter partner since 2009. Normandy hardwood, Woodlore Plus composite, InvisibleTilt design — installed precisely in Coeur d'Alene, Post Falls, Hayden, and Sandpoint."
+metaDescription: "Compare Norman Normandy hardwood, Woodlore & Woodlore Plus composite shutters with InvisibleTilt — installed in Coeur d'Alene & Post Falls since 2009."
 featuredImage: /images/norman-shutters-living-room.jpeg
 featuredImageAlt: "Norman shutters installed in a bright North Idaho living room by Luxe Window Works"
 category: Shutters

@@ -8,9 +8,9 @@ import { areaPages } from "@/lib/area-data";
 import { cityRef, kootenaiCountyNode, northIdahoNode } from "@/lib/cities";
 
 export const metadata: Metadata = {
-  title: "North Idaho Service Areas: Post Falls, CDA, Hayden & Beyond",
+  title: "North Idaho Service Areas: Post Falls, CDA, Hayden & Sandpoint",
   description:
-    "Based in Post Falls, ID: custom blinds, window shades, plantation shutters, and motorization with free in-home consultations and professional installation across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint.",
+    "Custom blinds, shades, plantation shutters & motorization across Post Falls, Coeur d'Alene, Hayden, Rathdrum & Sandpoint, ID. Free in-home consultation.",
   alternates: {
     canonical: `${BUSINESS.url}/areas`,
   },

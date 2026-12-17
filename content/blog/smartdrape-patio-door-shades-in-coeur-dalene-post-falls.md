@@ -1,10 +1,11 @@
 ---
 title: "Norman SmartDrape Shades for Sliding Patio Doors in Post Falls & Coeur d'Alene"
-seoTitle: "Norman SmartDrape Sliding Patio Door Shades | Post Falls ID"
+seoTitle: "Norman SmartDrape Patio Door Shades | Coeur d'Alene & PF"
 slug: smartdrape-patio-door-shades-in-coeur-dalene-post-falls
 date: "2025-10-21T05:22:38.000Z"
 author: Mark Abplanalp
-excerpt: "The Patio Door Paradox: Why Standard Treatments Fail Northern Idaho Homeowners If you've invested in a home with stunning lake views or mountain vistas, your..."
+excerpt: "Norman SmartDrape replaces clunky vertical blinds with soft, walk-through sheer-and-privacy fabric panels built for sliding patio doors in North Idaho homes."
+metaDescription: "Walk-through sheer & privacy panels for sliding patio doors in Coeur d'Alene & Post Falls. Compare Norman SmartDrape light control, washable vanes & fit."
 featuredImage: ""
 category: Custom Window Coverings
 tags: [energy-efficiency, home-decor, interior-design, lifestyle]

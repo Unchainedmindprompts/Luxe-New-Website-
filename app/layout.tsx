@@ -33,11 +33,11 @@ const playfairDisplay = localFont({
 export const metadata: Metadata = {
   metadataBase: new URL(BUSINESS.url),
   title: {
-    default: "Luxe Window Works | Custom Blinds, Shades & Shutters in Post Falls & Coeur d'Alene, ID",
+    default: "Custom Blinds, Shades & Shutters | Coeur d'Alene & Post Falls",
     template: "%s",
   },
   description:
-    "Custom blinds, window shades, plantation shutters, and motorization based in Post Falls, ID — backed by 24 years in window treatments and serving Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint.",
+    "Custom blinds, shades, plantation shutters & motorization in Post Falls, Coeur d'Alene, Hayden, Rathdrum & Sandpoint, ID. 24 yrs experience. Free quote.",
   openGraph: {
     type: "website",
     locale: "en_US",

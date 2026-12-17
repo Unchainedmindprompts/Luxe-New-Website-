@@ -4,7 +4,8 @@ seoTitle: "Dark Solar Shades for Views & Glare: Mermet KoolBlack Guide"
 slug: mermet-koolblack-solar-screens-for-coeur-dalene-homes
 date: "2025-10-03T13:39:40.000Z"
 author: Mark Abplanalp
-excerpt: "In Coeur d'Alene and Post Falls , the view is everything. From the shimmering lake to the majestic pines, your windows are carefully framed canvases to..."
+excerpt: "Dark solar shade fabrics preserve crystal-clear lake views better than white screens — and Mermet KoolBlack reflects infrared heat like a light-colored shade."
+metaDescription: "Why dark solar shades give clearer lake views than white — and how Mermet KoolBlack fabric cuts heat gain and glare for Coeur d'Alene & Sandpoint homes."
 featuredImage: "/images/IMG_2272.jpeg"
 category: Custom Window Coverings
 tags: [energy-efficiency, home-improvement, interior-design, lifestyle]

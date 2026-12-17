@@ -88,6 +88,14 @@ export const areaPages: Record<string, AreaPageData> = {
     ],
     relatedPosts: [
       {
+        title: "How Much Do Motorized Shades Cost in Post Falls and Coeur d’Alene?",
+        slug: "how-much-does-battery-operated-motorized-shades-installation-cost-in-post-falls-coeur-dalene-id",
+      },
+      {
+        title: "Hardwired vs. Battery Motorized Shades: Smart Home Guide for North Idaho",
+        slug: "smart-shade-motorization-guide-for-northern-idaho-homes",
+      },
+      {
         title: "What Drives Plantation Shutter Cost in Post Falls & Coeur d'Alene? (Composite vs. Wood)",
         slug: "how-much-do-plantation-shutters-cost-post-falls-coeur-dalene",
       },
@@ -116,7 +124,7 @@ export const areaPages: Record<string, AreaPageData> = {
       "Lake views and big south-facing glass make solar shades and motorized shades the two we install most often in Coeur d'Alene. Plantation shutters are common in the older homes near downtown, and cellular shades handle the bedrooms in almost every project.",
     localCTA: "Ready to find the right window treatments for your Coeur d'Alene home? We offer free in-home consultations throughout the Coeur d'Alene area — from lakefront properties to downtown neighborhoods.",
     metaTitle: "Custom Blinds, Shades & Shutters in Coeur d'Alene, ID | Luxe",
-    metaDescription: "Custom blinds, shades, shutters, and motorized treatments for Coeur d'Alene homes — lakefront, historic, and new construction. Free in-home consultation with Luxe Window Works.",
+    metaDescription: "Custom motorized shades, blinds & plantation shutters for Coeur d'Alene homes — lakefront, historic & new builds. 24 yrs experience. Free in-home quote.",
   },
   "post-falls": {
     slug: "post-falls",
@@ -177,7 +185,7 @@ export const areaPages: Record<string, AreaPageData> = {
       "Post Falls homes usually start with cellular shades, because the temperature swings here are sharper without the lake to moderate them. Motorized shades follow close behind — new construction favors tall windows and wide spans that are awkward to reach. Plantation shutters and roman shades round out most whole-home projects.",
     localCTA: "We know these Post Falls neighborhoods well. Schedule a free in-home consultation — we can usually reach Post Falls homes quickly.",
     metaTitle: "Custom Blinds, Shades & Shutters in Post Falls, ID | Luxe",
-    metaDescription: "Luxe Window Works brings samples to your Post Falls home, measures every window, and installs custom blinds, shades, and shutters. Free in-home consultation.",
+    metaDescription: "Custom blinds, cellular shades, plantation shutters & motorization measured and installed in Post Falls, ID. 24 yrs experience. Free in-home consultation.",
   },
   "hayden": {
     slug: "hayden",
@@ -211,12 +219,16 @@ export const areaPages: Record<string, AreaPageData> = {
     ],
     relatedPosts: [
       {
-        title: "What Drives Plantation Shutter Cost in Post Falls & Coeur d'Alene? (Composite vs. Wood)",
-        slug: "how-much-do-plantation-shutters-cost-post-falls-coeur-dalene",
+        title: "How Much Do Motorized Shades Cost in Post Falls and Coeur d’Alene?",
+        slug: "how-much-does-battery-operated-motorized-shades-installation-cost-in-post-falls-coeur-dalene-id",
       },
       {
         title: "Hardwired vs. Battery Motorized Shades: Smart Home Guide for North Idaho",
         slug: "smart-shade-motorization-guide-for-northern-idaho-homes",
+      },
+      {
+        title: "What Drives Plantation Shutter Cost in Post Falls & Coeur d'Alene? (Composite vs. Wood)",
+        slug: "how-much-do-plantation-shutters-cost-post-falls-coeur-dalene",
       },
       {
         title: "Can You Layer Plantation Shutters With Blackout or Motorized Shades?",
@@ -235,7 +247,7 @@ export const areaPages: Record<string, AreaPageData> = {
       "Hayden splits two ways. Lake properties need solar shades for glare and heat off the water, while the family homes along Government Way are mostly cellular shades and wood blinds. Plantation shutters show up in the newer builds on the north end.",
     localCTA: "Whether you're on Hayden Lake or in one of the family neighborhoods, we provide free in-home consultations throughout the Hayden area. Let's find the right solution for your space.",
     metaTitle: "Custom Blinds, Shades & Shutters in Hayden, ID | Luxe",
-    metaDescription: "Custom window treatments for Hayden, ID homes — including Hayden Lake properties. Free in-home consultation. 24 years consulting, designing, and installing window treatments.",
+    metaDescription: "Custom solar shades, blinds, plantation shutters & motorization for Hayden & Hayden Lake homes. 24 yrs experience, no showroom markup. Free quote.",
   },
   "rathdrum": {
     slug: "rathdrum",
@@ -292,7 +304,7 @@ export const areaPages: Record<string, AreaPageData> = {
       "Rathdrum's new subdivisions mean a lot of bare windows at once, so cellular shades and roller shades cover a whole house without the budget getting away from you. Motorized shades are worth it on anything above a stairwell or out of easy reach.",
     localCTA: "Rathdrum is growing fast, and we're growing with it. Whether you're in a brand-new subdivision or one of the established neighborhoods, we offer free in-home consultations throughout the Rathdrum area.",
     metaTitle: "Custom Blinds, Shades & Shutters in Rathdrum, ID | Luxe",
-    metaDescription: "Custom window treatments for Rathdrum, ID homes — new construction and growing neighborhoods. Free in-home consultation. 24 years consulting, designing, and installing window treatments.",
+    metaDescription: "Custom cellular shades, roller shades, blinds & motorization for Rathdrum new construction and prairie homes. 24 yrs experience. Free in-home quote.",
   },
   "sandpoint": {
     slug: "sandpoint",
@@ -349,6 +361,6 @@ export const areaPages: Record<string, AreaPageData> = {
       "Sandpoint homes lean toward big glass and long views, so solar shades and motorized shades lead here — you want the view preserved and the glare gone. Plantation shutters suit the architecture on the older streets above the lake, and cellular shades earn their keep through a Sandpoint winter.",
     localCTA: "We serve the greater Sandpoint area including lakefront properties, downtown homes, and the Schweitzer corridor. Schedule a free in-home consultation — the drive to Sandpoint is one of our favorites.",
     metaTitle: "Custom Blinds, Shades & Shutters in Sandpoint, ID | Luxe",
-    metaDescription: "Luxury window treatments for Sandpoint, ID — Lake Pend Oreille waterfront and mountain homes. Free consultation. 24 years consulting, designing, and installing window treatments.",
+    metaDescription: "Custom solar shades, motorized shades & plantation shutters for Sandpoint, Lake Pend Oreille & Schweitzer homes. 24 yrs experience. Free consultation.",
   },
 };

@@ -4,7 +4,8 @@ seoTitle: "Lafayette Allure Transitional & Banded Shades in North Idaho"
 slug: lafayette-allure-transitional-shades-for-coeur-dalene-homes
 date: "2025-09-27T22:27:49.000Z"
 author: Mark Abplanalp
-excerpt: "Elevate Your Northern Idaho Home with Lafayette Allure® Transitional Shades: Style, Versatility, and American Craftsmanship The sun rises over the stunning..."
+excerpt: "Shift smoothly from filtered lake views to full privacy with Lafayette Allure transitional banded shades — fabric alignment, cassette hardware, and motorization."
+metaDescription: "Lafayette Allure transitional (banded) shades for Coeur d'Alene & Post Falls homes: shift from sheer daylight to full privacy with tensioned fabric bands."
 featuredImage: "/images/IMG_0800.jpeg"
 category: Custom Window Coverings
 tags: [home-improvement, interior-design]

@@ -5,7 +5,7 @@ slug: moisture-proof-window-treatments-kitchens-bathrooms-lake-homes
 date: "2026-01-26T00:00:00.000Z"
 author: Mark Abplanalp
 excerpt: "Steam from your morning shower. Splashes from washing dishes. The constant humidity rolling off Lake Coeur d'Alene. Here's exactly which moisture-resistant window treatments hold up — and which ones fail fast."
-metaDescription: "Steam, splashes, lake humidity — learn which moisture-resistant window treatments actually hold up in Northern Idaho kitchens, bathrooms, and waterfront homes. Expert advice from Luxe Window Works."
+metaDescription: "Best moisture-proof blinds, shades & composite shutters for steamy bathrooms, kitchen sinks & Lake Coeur d'Alene waterfront humidity — and what warps fast."
 featuredImage: /images/plantation-shutters-bathtub.jpeg
 featuredImageAlt: "Moisture-proof vinyl plantation shutters over a soaking tub in a Northern Idaho bathroom"
 category: Custom Window Coverings

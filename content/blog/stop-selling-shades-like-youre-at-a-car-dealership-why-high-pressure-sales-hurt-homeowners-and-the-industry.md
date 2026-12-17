@@ -5,6 +5,7 @@ slug: stop-selling-shades-like-youre-at-a-car-dealership-why-high-pressure-sales
 date: "2025-10-29T16:27:29.000Z"
 author: Mark Abplanalp
 excerpt: "After 24 years in the window treatment industry, we've seen high-pressure sales tactics damage trust and lead homeowners to decisions they regret. Here's how to spot them — and what a real consultation looks like."
+metaDescription: "Fake 50%-off coupons and sign-today pressure hurt homeowners. Learn how to spot inflated window treatment quotes and what transparent pricing looks like."
 featuredImage: "/images/IMG_3452.jpeg"
 category: Custom Window Coverings
 tags: [decor, home-decor, home-improvement, interior-design]

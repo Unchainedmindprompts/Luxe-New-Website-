@@ -44,8 +44,8 @@ const contactGraph = {
 };
 
 export const metadata: Metadata = {
-  title: "Contact Luxe Window Works in Post Falls, ID | Free Quote",
-  description: `Contact ${BUSINESS.name} in Post Falls for a free in-home consultation. Call ${BUSINESS.phone} or fill out our form. Serving Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint.`,
+  title: "Contact Luxe Window Works | Coeur d'Alene & Post Falls, ID",
+  description: `Contact ${BUSINESS.name} in Post Falls for a free in-home quote. Call ${BUSINESS.phone} or book online across Post Falls, Coeur d'Alene, Hayden & Sandpoint.`,
   alternates: {
     canonical: PAGE_URL,
   },

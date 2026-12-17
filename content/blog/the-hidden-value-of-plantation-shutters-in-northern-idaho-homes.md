@@ -4,7 +4,8 @@ seoTitle: "Are Plantation Shutters Worth It for North Idaho Homes?"
 slug: the-hidden-value-of-plantation-shutters-in-northern-idaho-homes
 date: "2025-09-12T23:21:20.000Z"
 author: Mark Abplanalp
-excerpt: "The Hidden Value of Plantation Shutters: Why They’re the Smartest Upgrade for Luxury Homes in Northern Idaho When homeowners in places like Coeur d'Alene, Post..."
+excerpt: "Unlike shades that wear out in a decade, custom plantation shutters bolt permanently into the window frame — adding insulation, privacy, and resale appeal."
+metaDescription: "Are plantation shutters worth it in Coeur d'Alene & Post Falls? Compare resale value, winter window insulation, child safety & 20-year durability."
 featuredImage: ""
 category: Custom Window Coverings
 tags: [energy-efficiency, home-decor, home-improvement, interior-design]

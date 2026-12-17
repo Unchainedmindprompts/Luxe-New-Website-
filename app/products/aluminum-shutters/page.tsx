@@ -20,8 +20,8 @@ const faqs = [
   { q: "Where does Luxe Window Works install them?", a: "We provide consultations, measurements and installation across North Idaho — Post Falls, Coeur d’Alene, Hayden, Rathdrum and Sandpoint. Our lifetime installation workmanship guarantee covers our installation; manufacturer product warranty terms are separate." },
 ];
 export const metadata: Metadata = {
-  title: "Exterior Aluminum Patio Shutters in Post Falls & Coeur d'Alene",
-  description: "Custom Weatherwell Elite aluminum shutters for patios, covered decks and interiors. Photos and free in-home consultations from Luxe Window Works.",
+  title: "Weatherwell Elite Aluminum Patio Shutters | Post Falls & CDA",
+  description: "Custom Weatherwell Elite lockable aluminum shutters for patios, covered decks & interiors across Post Falls, Coeur d'Alene & Sandpoint. Free consultation.",
   alternates: { canonical: url },
   openGraph: {
     title: "Weatherwell Elite | Luxe Window Works",

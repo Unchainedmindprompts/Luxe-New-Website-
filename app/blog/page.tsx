@@ -11,7 +11,7 @@ import { BUSINESS } from "@/lib/constants";
 import { getAllPosts, getReadingTime } from "@/lib/blog";
 
 const PAGE_URL = `${BUSINESS.url}/blog`;
-const DESCRIPTION = `Expert window treatment advice from ${BUSINESS.name}. Buying guides, product comparisons, and installation insights for homes in Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint, ID.`;
+const DESCRIPTION = `Blinds, shades, shutters & motorization buying guides from ${BUSINESS.name} — real pricing, brand comparisons & install tips for Coeur d'Alene & Post Falls.`;
 
 export const metadata: Metadata = {
   title: "Window Blinds, Shades & Shutters Buying Guides | North Idaho",

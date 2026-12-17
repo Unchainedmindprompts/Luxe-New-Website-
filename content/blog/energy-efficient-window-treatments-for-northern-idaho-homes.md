@@ -4,7 +4,8 @@ seoTitle: "Best Energy-Efficient Window Treatments for Northern Idaho"
 slug: energy-efficient-window-treatments-for-northern-idaho-homes
 date: "2025-10-06T15:00:49.000Z"
 author: Mark Abplanalp
-excerpt: "By Mark Abplanalp, Owner of Luxe Window Works If you own a home in Coeur d'Alene, Post Falls, or anywhere in Northern Idaho, you know our climate is demanding...."
+excerpt: "Which window coverings actually insulate through single-digit winters and 95-degree summers across Coeur d'Alene, Post Falls, Hayden, Rathdrum, and Sandpoint."
+metaDescription: "Compare the best energy-efficient window treatments for North Idaho winters & summers: double-cell honeycomb shades, composite shutters & solar screens."
 featuredImage: ""
 category: Custom Window Coverings
 tags: [energy-efficiency, home-decor, interior-design]

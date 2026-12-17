@@ -6,7 +6,7 @@ date: "2026-10-19T11:20:00-07:00"
 dateModified: "2026-10-21T10:46:00-07:00"
 author: "Mark Abplanalp"
 excerpt: "Hunter Douglas does not publish prices, so every honest answer is a range. Here are the per-window ranges dealers and pricing guides publish, product by product, and the five things that move a quote the most."
-metaDescription: "Hunter Douglas does not publish prices. Here are the per-window ranges dealers publish for Duette, Silhouette, Pirouette, shutters, and PowerView motorization, and what moves a quote. Free in-home consultations in Post Falls, Coeur d'Alene & North Idaho."
+metaDescription: "Real per-window Hunter Douglas price ranges for Duette, Silhouette, Pirouette, shutters & PowerView motorization — plus the 5 factors that move a quote."
 featuredImage: "/images/luxe-completed-installation.webp"
 featuredImageAlt: "Hunter Douglas Vignette Roman Shades installed by Luxe Window Works in a living room with timber beams and a stone fireplace"
 category: Custom Window Coverings

@@ -16,8 +16,8 @@ import { videoRef, videosForService } from "@/lib/videos";
 const HD_PAGE = `${BUSINESS.url}/products/hunter-douglas`;
 
 export const metadata: Metadata = {
-  title: "Hunter Douglas Blinds, Shades & PowerView in Post Falls, ID",
-  description: "Explore Hunter Douglas shades, blinds, shutters, drapery and PowerView automation with Luxe Window Works. Free in-home consultations, custom measurements and installation across Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint, ID.",
+  title: "Hunter Douglas Shades & PowerView | Coeur d'Alene & Post Falls",
+  description: "Authorized Hunter Douglas dealer for Coeur d'Alene, Post Falls, Hayden, Rathdrum & Sandpoint. Compare samples & PowerView in your home. Free consultation.",
   alternates: { canonical: HD_URL },
   openGraph: { title: "Discover Hunter Douglas | Luxe Window Works", description: "Beautiful light. Personal service. Explore Hunter Douglas with your Hunter Douglas dealer.", url: HD_URL, images: [{ url: `${BUSINESS.url}/images/luxe-completed-installation.webp`, width: 2048, height: 1152, alt: "Hunter Douglas Vignette Roman Shades installed by Luxe Window Works" }] },
 };

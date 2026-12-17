@@ -4,7 +4,8 @@ seoTitle: "Inside vs. Outside Mount Woven Wood Shades: Avoid This Error"
 slug: why-you-should-never-inside-mount-corded-woven-wood-shades
 date: "2025-08-29T22:17:50.000Z"
 author: Mark Abplanalp
-excerpt: "Design Tip: Why You Should Never Inside-Mount a Waterfall Woven Wood Shade with Cords Design Tip: Why You Should Never Inside-Mount a Waterfall Woven Wood..."
+excerpt: "Inside-mounting a waterfall woven wood shade exposes lift cords and leaves wide edge light gaps. See why standard fold or outside mount looks far cleaner."
+metaDescription: "Why inside-mounting a waterfall corded woven wood shade creates ugly light gaps and binding — and when outside mount or standard fold is the right call."
 featuredImage: "/images/IMG_0070.png"
 category: Custom Window Coverings
 tags: [energy-efficiency, home-decor, interior-design, lifestyle]

@@ -1,10 +1,11 @@
 ---
 title: "How to Restring Blinds: The Complete DIY Guide from a Pro"
-seoTitle: "How to Restring Blinds: The Complete DIY Guide from a Pro"
+seoTitle: "How to Restring Blinds Step by Step (Pro Installer Guide)"
 slug: how-to-restring-blinds-like-a-pro-step-by-step-guide
 date: "2025-10-01T03:45:56.000Z"
 author: Mark Abplanalp
-excerpt: "How to Restring Blinds: The Complete DIY Guide from a Pro Learning how to restring blinds is a surprisingly common and manageable home repair. A frayed,..."
+excerpt: "Fix a frayed or broken lift cord on horizontal wood, faux wood, or mini blinds with this step-by-step restringing walkthrough and repair-vs-replace checklist."
+metaDescription: "Fix a broken or frayed lift cord without replacing the blind. Step-by-step restringing instructions, cord sizing, tools & when replacement makes more sense."
 featuredImage: ""
 category: Custom Window Coverings
 tags: [home-decor, home-improvement, interior-design, lifestyle]

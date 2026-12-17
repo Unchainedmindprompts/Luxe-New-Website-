@@ -5,7 +5,8 @@ slug: cordless-blinds-law-for-coeur-dalene-post-falls-rentals
 date: "2025-10-03T13:07:40.000Z"
 dateModified: "2026-08-04T00:00:00.000Z"
 author: Mark Abplanalp
-excerpt: "There is no federal law requiring cordless blinds in your Coeur d'Alene or Post Falls rentals. The rule that would have created one was struck down in 2023. Here is what actually applies, and why I still replace every accessible cord I find in a rental."
+excerpt: "There is no federal law requiring cordless blinds in existing Coeur d'Alene or Post Falls rentals — here is what the 2024 manufacturing standard actually requires."
+metaDescription: "Are corded blinds illegal in Idaho rental properties? What the 2024 CPSC standard actually requires for landlords in Coeur d'Alene & Post Falls, ID."
 featuredImage: "/images/IMG_0806.jpeg"
 featuredImageAlt: "Cordless window blinds installed in a Coeur d'Alene rental property"
 category: Custom Window Coverings

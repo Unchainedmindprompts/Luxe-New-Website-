@@ -1,10 +1,11 @@
 ---
 title: "Hardwired vs. Battery Motorized Shades: Smart Home Guide for North Idaho"
-seoTitle: "Hardwired vs. Battery Motorized Shades: North Idaho Guide"
+seoTitle: "Motorized Window Shades Guide: Coeur d'Alene & Post Falls"
 slug: smart-shade-motorization-guide-for-northern-idaho-homes
 date: "2025-10-18T15:34:53.000Z"
 author: Mark Abplanalp
-excerpt: "By Mark Abplanalp, Owner, Luxe Window Works I'll never forget the call I got from a homeowner in Post Falls last spring. She and her husband had just broken..."
+excerpt: "Planning motorized window shades in Coeur d'Alene, Post Falls, or Sandpoint? Compare pre-wiring vs. rechargeable batteries, smart hubs, and tall-window motors."
+metaDescription: "Hardwired vs. rechargeable battery motorized shades for Coeur d'Alene & Post Falls homes: smart-home hubs, tall great-room glass & real planning tips."
 featuredImage: "/images/IMG_0664.png"
 category: Custom Window Coverings
 tags: [energy-efficiency, home-decor, interior-design, lifestyle, Motorized-shades]

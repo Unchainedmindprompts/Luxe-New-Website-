@@ -4,16 +4,16 @@ import { BUSINESS } from "@/lib/constants";
 
 const PAGE_URL = `${BUSINESS.url}/book`;
 const DESCRIPTION =
-  "Schedule your free in-home window treatment consultation in Post Falls, Coeur d'Alene, Hayden, Rathdrum, or Sandpoint, ID. 24 years consulting, designing, and installing — no showroom markup, no pressure.";
+  "Schedule a free in-home blinds, shades & shutters consultation in Coeur d'Alene, Post Falls, Hayden, Rathdrum or Sandpoint. 24 yrs experience, no pressure.";
 
 export const metadata: Metadata = {
-  title: "Free In-Home Blinds & Shades Quote in Post Falls & CDA | Luxe",
+  title: "Book a Free In-Home Blinds & Shades Quote | Post Falls & CDA",
   description: DESCRIPTION,
   alternates: {
     canonical: PAGE_URL,
   },
   openGraph: {
-    title: "Free In-Home Blinds & Shades Quote in Post Falls & CDA | Luxe",
+    title: "Book a Free In-Home Blinds & Shades Quote | Post Falls & CDA",
     description:
       "Schedule your free in-home window treatment consultation in Post Falls, Coeur d'Alene, Hayden, Rathdrum, or Sandpoint, ID — 24 years of hands-on expertise.",
     url: PAGE_URL,

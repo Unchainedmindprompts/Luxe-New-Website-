@@ -4,7 +4,8 @@ seoTitle: "Buying Custom Window Treatments: 5 Common Questions Answered"
 slug: 5-biggest-window-treatment-fears-in-coeur-dalene-solved
 date: "2025-10-12T16:14:04.000Z"
 author: Mark Abplanalp
-excerpt: "I'll never forget the phone call from a homeowner in Hayden who'd just ordered window treatments online. She was standing in her living room, staring at twelve..."
+excerpt: "Worried about wrong measurements, pushy quotes, or picking the wrong fabric? Here is how we answer the 5 biggest concerns when buying custom window treatments."
+metaDescription: "Buying custom blinds, shades, or shutters in Coeur d'Alene or Post Falls? Get straight answers on pricing, measuring mistakes, timelines & warranties."
 featuredImage: "/images/IMG_0803.jpeg"
 category: Custom Window Coverings
 tags: [home-decor, home-improvement, interior-design, lifestyle]

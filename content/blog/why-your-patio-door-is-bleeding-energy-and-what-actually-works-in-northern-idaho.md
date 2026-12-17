@@ -4,7 +4,8 @@ seoTitle: "Best Insulating Shades & Shutters for Cold Sliding Glass Doors"
 slug: why-your-patio-door-is-bleeding-energy-and-what-actually-works-in-northern-idaho
 date: "2025-12-05T17:51:22.000Z"
 author: Mark Abplanalp
-excerpt: "From an installer's perspective with 24 years installing window treatments, I've walked through hundreds of homes where the patio slider was the single..."
+excerpt: "Sliding glass patio doors are the biggest winter heat leak in most North Idaho living rooms. Compare vertical cellular shades, SmartDrape, and bypass shutters."
+metaDescription: "Stop winter drafts at sliding glass patio doors: compare vertical cellular honeycomb shades, bypass shutters & insulated drapery for North Idaho homes."
 featuredImage: /images/patio-door-energy-north-idaho.jpeg
 featuredImageAlt: "Patio door with custom window treatment installed by Luxe Window Works in Northern Idaho"
 category: Custom Window Coverings

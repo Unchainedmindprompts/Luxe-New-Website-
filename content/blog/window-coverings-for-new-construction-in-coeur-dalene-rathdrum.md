@@ -5,7 +5,8 @@ slug: window-coverings-for-new-construction-in-coeur-dalene-rathdrum
 date: "2025-09-01T14:31:50.000Z"
 dateModified: "2026-03-15"
 author: Mark Abplanalp
-excerpt: "Making a New House a Home: Your Guide to Window Coverings for New Construction in Coeur d'Alene & Rathdrum There's nothing quite like the feeling of stepping..."
+excerpt: "Moving into a new build in Post Falls, Rathdrum, or Coeur d'Alene? Learn how to phase bedrooms and great-room glass, pre-wire motors, and stay on budget."
+metaDescription: "New construction window treatments in Post Falls, Rathdrum & Coeur d'Alene: when to measure, room-by-room phasing, motor pre-wiring & lead times."
 featuredImage: ""
 category: Custom Window Coverings
 tags: [energy-efficiency, home, home-decor, interior-design]

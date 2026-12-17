@@ -6,7 +6,7 @@ date: "2026-04-13T00:00:00.000Z"
 dateModified: "2026-04-13"
 author: Mark Abplanalp
 excerpt: "Roman shades are fabric window coverings that stack into clean horizontal folds when raised and lie flat when lowered. They're the most design-forward window treatment in most homes — softer than shutters, more tailored than drapes, and more elegant than a roller shade. Here's everything you need to know before you buy."
-metaDescription: "Complete buyer's guide to roman shades for Northern Idaho homes. Learn about the 5 types of roman shades, fabric options, mounting, motorization, and real pricing from a local expert."
+metaDescription: "Complete custom Roman shades buyer's guide for North Idaho homes: flat-fold vs. hobbled styles, blackout linings, motorization & real pricing factors."
 featuredImage: /images/IMG_2469.jpeg
 featuredImageAlt: "Relaxed roman shade with bold horizontal stripes in a kitchen with white subway tile backsplash and brass pendant light"
 category: Custom Window Coverings
