@@ -6,7 +6,9 @@ import rehypeRaw from "rehype-raw";
 import { ArticlePathway } from "@/components/ArticlePathway";
 import { BlogQuickCta } from "@/components/BlogQuickCta";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import { InlineQuickQuote } from "@/components/InlineQuickQuote";
 import { JsonLd } from "@/components/JsonLd";
+import { SourcesVerification } from "@/components/SourcesVerification";
 import { resolveArticlePathway } from "@/lib/article-pathways";
 import {
   BUSINESS,
@@ -23,7 +25,10 @@ import {
   getReadingTime,
   readLocalImageDimensions,
 } from "@/lib/blog";
-import { resolveArticleCitations } from "@/lib/blog-citations";
+import {
+  resolveArticleCitations,
+  resolveArticleKnowledgeMentions,
+} from "@/lib/blog-citations";
 import { addInternalLinks } from "@/lib/internal-links";
 import type { BlogPost } from "@/lib/blog";
 
@@ -410,7 +415,7 @@ const SLUG_ARTICLE_EXTENSIONS: Record<string, {
       { "@type": "WebPage", url: "https://www.hunterdouglas.com/stories/buyers-guides/insulating-shades", name: "Hunter Douglas insulating shades guide: AERC ratings, Architella median U-factor 0.24 vs 0.36 standard honeycomb" },
       { "@type": "WebPage", url: "https://www.hunterdouglas.com/faqs/duette-vs-applause", name: "Hunter Douglas FAQ: the difference between Duette and Applause shades" },
       { "@type": "WebPage", url: "https://www.hunterdouglas.com/stories/buyers-guides/home-theater-window-treatments", name: "Hunter Douglas home theater window treatments guide: Duette sound absorption up to 70 percent" },
-      { "@type": "WebPage", url: "https://www.energy.gov/energysaver/energy-efficient-window-coverings", name: "U.S. Department of Energy, Energy Saver: energy efficient window coverings" },
+      { "@type": "WebPage", url: "https://www.energy.gov/sites/default/files/2021-12/bto-cellular-shades-factsheet-112221.pdf", name: "U.S. Department of Energy Building Technologies Office: cellular shades thermal performance fact sheet" },
       { "@type": "WebPage", url: "https://www.hunterdouglas.com/powerview", name: "Hunter Douglas PowerView automation" },
     ],
   },
@@ -626,13 +631,21 @@ function ArticleSchema({ post }: { post: BlogPost }) {
     }
   }
 
-  const seenMentionIds = new Set<string>();
+  const seenMentionKeys = new Set<string>();
   const mergedMentions: object[] = [];
-  for (const item of [...dynamicPlaceMentions, ...(extensions?.mentions ?? [])]) {
+  for (const item of [
+    ...dynamicPlaceMentions,
+    ...resolveArticleKnowledgeMentions(post),
+    ...(extensions?.mentions ?? []),
+  ]) {
     const id = (item as { "@id"?: string })["@id"];
-    if (id) {
-      if (seenMentionIds.has(id)) continue;
-      seenMentionIds.add(id);
+    const nameKey = !id
+      ? `${(item as { "@type"?: string })["@type"] ?? ""}:${(item as { name?: string }).name ?? ""}`
+      : "";
+    const dedupeKey = id || nameKey;
+    if (dedupeKey) {
+      if (seenMentionKeys.has(dedupeKey)) continue;
+      seenMentionKeys.add(dedupeKey);
     }
     mergedMentions.push(item);
   }
@@ -779,6 +792,10 @@ export default async function BlogPostPage({ params }: Props) {
   const post = await getPost(slug);
   if (!post) notFound();
   const pathway = resolveArticlePathway(post);
+  const articleCitations = resolveArticleCitations(
+    post,
+    SLUG_ARTICLE_EXTENSIONS[post.slug]?.citation
+  );
 
   return (
     <>
@@ -944,13 +961,20 @@ export default async function BlogPostPage({ params }: Props) {
           </section>
         )}
 
+        <SourcesVerification sources={articleCitations} />
+
         {pathway.placement === "bottom-only" ? (
-          <section className="py-16 bg-cream">
+          <section className="py-12 bg-cream">
             <div className="container-luxe max-w-3xl">
               <ArticlePathway pathway={pathway} />
             </div>
           </section>
         ) : null}
+
+        <InlineQuickQuote
+          contextLabel="Your North Idaho Windows"
+          market="north-idaho"
+        />
       </article>
     </>
   );

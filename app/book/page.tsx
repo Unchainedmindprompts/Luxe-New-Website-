@@ -14,6 +14,15 @@ import { buildSmsHref } from "@/lib/sms";
 import { CalendlyScheduleTracker } from "./CalendlyScheduleTracker";
 import { CalendlyEmbed } from "./CalendlyEmbed";
 
+const BOOK_TOPICS = [
+  "Blinds",
+  "Cellular / Roller Shades",
+  "Plantation Shutters",
+  "Motorized Shades",
+  "Patio / Exterior",
+  "Just Want a Ballpark",
+] as const;
+
 export default function BookPage() {
   const pathname = usePathname() ?? "/book";
   const [form, setForm] = useState({
@@ -24,6 +33,7 @@ export default function BookPage() {
     contactMethod: "Phone call",
     message: "",
   });
+  const [topics, setTopics] = useState<string[]>([]);
   const [showDetails, setShowDetails] = useState(false);
   const [viaAgent, setViaAgent] = useState(false);
   const startedAt = useRef(Date.now());
@@ -86,6 +96,9 @@ export default function BookPage() {
           city: form.city,
           contactMethod: form.contactMethod,
           message: form.message,
+          ...(topics.length > 0
+            ? { problem: topics.join(", ").slice(0, 100) }
+            : {}),
           source: "book",
           originatingPath: readOriginatingPath(pathname),
           _hp: hp,
@@ -330,6 +343,41 @@ export default function BookPage() {
               </p>
 
               <div>
+                <p className="text-xs font-medium text-charcoal mb-2">
+                  What are you looking at?{" "}
+                  <span className="text-warm-gray-600 font-normal">
+                    (optional — tap any)
+                  </span>
+                </p>
+                <div className="flex flex-wrap gap-1.5">
+                  {BOOK_TOPICS.map((topic) => {
+                    const active = topics.includes(topic);
+                    return (
+                      <button
+                        key={topic}
+                        type="button"
+                        aria-pressed={active}
+                        onClick={() =>
+                          setTopics((prev) =>
+                            prev.includes(topic)
+                              ? prev.filter((t) => t !== topic)
+                              : [...prev, topic]
+                          )
+                        }
+                        className={`rounded-full border px-3 py-1.5 text-xs font-medium transition-colors ${
+                          active
+                            ? "border-charcoal bg-charcoal text-white"
+                            : "border-warm-gray-200 bg-cream/70 text-charcoal hover:border-gold"
+                        }`}
+                      >
+                        {active ? `✓ ${topic}` : topic}
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+
+              <div>
                 <button
                   type="button"
                   aria-expanded={showDetails}
@@ -424,7 +472,7 @@ export default function BookPage() {
               </button>
 
               <p className="text-center text-xs text-warm-gray-600">
-                No obligation &middot; Response within 24 hours &middot; Or{" "}
+                No obligation &middot; Usually same-day local reply (always within 24 hours) &middot; Or{" "}
                 <a
                   href="#schedule"
                   className="font-semibold text-charcoal underline underline-offset-2 hover:text-gold-ink"

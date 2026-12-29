@@ -6,6 +6,10 @@
 import blogManifest from "./blog-markdown-index.json";
 import { BUSINESS, ORIGIN, PRODUCTS, SERVICE_AREAS } from "./business";
 import { areaPages } from "./area-data";
+import {
+  resolveArticleCitations,
+  resolveProductCorroboration,
+} from "./blog-citations";
 import { productPages } from "./product-data";
 import { HD_CATEGORIES, HD_COLLECTIONS, HD_FAQS } from "./hunter-douglas";
 import { NORMAN_CATEGORIES, NORMAN_FAQS } from "./norman";
@@ -516,6 +520,7 @@ export function renderMarkdownForPath(rawPathname: string): MarkdownRenderResult
     const slug = pathname.slice("/products/".length);
     const product = productPages[slug];
     if (product) {
+      const { citations: productCitations } = resolveProductCorroboration(slug);
       return {
         status: 200,
         body: frontmatter(
@@ -555,6 +560,13 @@ export function renderMarkdownForPath(rawPathname: string): MarkdownRenderResult
               : []),
             "## Frequently Asked Questions",
             ...product.faqs.flatMap((f) => [`### ${f.question}`, "", f.answer, ""]),
+            ...(productCitations.length > 0
+              ? [
+                  "## Sources & Technical Standards",
+                  ...productCitations.map((c) => `- [${c.name}](${c.url})`),
+                  "",
+                ]
+              : []),
             nextStepFooter(),
           ].join("\n")
         ),
@@ -742,6 +754,11 @@ export function renderMarkdownForPath(rawPathname: string): MarkdownRenderResult
     const slug = pathname.slice("/blog/".length);
     const post = BLOG_BY_SLUG.get(slug);
     if (post) {
+      const postCitations = resolveArticleCitations({
+        slug: post.slug,
+        title: post.title,
+        category: post.category,
+      });
       return {
         status: 200,
         body: frontmatter(
@@ -770,6 +787,13 @@ export function renderMarkdownForPath(rawPathname: string): MarkdownRenderResult
                     f.answer,
                     "",
                   ]),
+                ]
+              : []),
+            ...(postCitations.length > 0
+              ? [
+                  "",
+                  "## Sources & Technical Standards",
+                  ...postCitations.map((c) => `- [${c.name}](${c.url})`),
                 ]
               : []),
             "",

@@ -86,11 +86,11 @@ export function BlogQuickCta({
 
         <div className="mt-4 flex flex-col sm:flex-row sm:flex-wrap gap-2.5">
           <TrackedCta
-            href="/book#callback"
+            href="#quick-quote"
             event={CONVERSION_EVENTS.ConsultCtaClick}
             className="inline-flex items-center justify-center rounded-full bg-gold hover:bg-gold-dark px-5 py-2.5 text-xs sm:text-sm font-semibold text-charcoal transition-colors"
           >
-            Get a 30-Second Quote
+            Get a 15-Second Ballpark ↓
           </TrackedCta>
           <TrackedCta
             href={smsHref}
@@ -107,6 +107,16 @@ export function BlogQuickCta({
             Call {BUSINESS.phone}
           </TrackedCta>
         </div>
+        <p className="mt-3 text-xs text-warm-gray-600">
+          Single window to whole home &middot; Ready to pick a time?{" "}
+          <TrackedCta
+            href="/book#schedule"
+            event={CONVERSION_EVENTS.ConsultCtaClick}
+            className="font-semibold text-charcoal underline underline-offset-2 hover:text-gold-ink"
+          >
+            Open our North Idaho calendar →
+          </TrackedCta>
+        </p>
       </div>
     </aside>
   );

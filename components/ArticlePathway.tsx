@@ -25,10 +25,16 @@ export function ArticlePathway({
         {pathway.body}
       </p>
       <div className="mt-6 flex flex-col sm:flex-row sm:flex-wrap gap-3">
+        <a
+          href="#quick-quote"
+          className="inline-flex items-center justify-center bg-gold hover:bg-gold-dark text-charcoal font-semibold px-6 py-3 rounded-full text-sm transition-colors"
+        >
+          Get a Quick Ballpark Below ↓
+        </a>
         <TrackedCta
           href={pathway.productHref}
           event={CONVERSION_EVENTS.ProductCtaClick}
-          className="inline-flex items-center justify-center bg-gold hover:bg-gold-dark text-charcoal font-semibold px-6 py-3 rounded-full text-sm transition-colors"
+          className="inline-flex items-center justify-center bg-charcoal hover:bg-black text-white font-semibold px-6 py-3 rounded-full text-sm transition-colors"
         >
           {pathway.productLabel}
         </TrackedCta>

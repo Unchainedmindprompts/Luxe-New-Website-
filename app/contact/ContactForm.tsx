@@ -15,6 +15,15 @@ import {
 import { readOriginatingPath } from "@/lib/originating-path";
 import { validateHumanInquiry } from "@/lib/inquiry-validation";
 
+const CONTACT_TOPICS = [
+  "Blinds",
+  "Cellular / Roller Shades",
+  "Plantation Shutters",
+  "Motorized Shades",
+  "Patio / Exterior",
+  "Just Want a Ballpark",
+] as const;
+
 export default function ContactForm({ compact = false }: { compact?: boolean }) {
   const pathname = usePathname() ?? "/contact";
   const [name, setName] = useState("");
@@ -22,6 +31,7 @@ export default function ContactForm({ compact = false }: { compact?: boolean }) 
   const [email, setEmail] = useState("");
   const [city, setCity] = useState("");
   const [needs, setNeeds] = useState("");
+  const [topics, setTopics] = useState<string[]>([]);
   const [contactMethod, setContactMethod] =
     useState<PreferredReplyMethod>("Phone call");
   const [showDetails, setShowDetails] = useState(false);
@@ -58,6 +68,9 @@ export default function ContactForm({ compact = false }: { compact?: boolean }) 
       email: (formData.get("email") as string) || "",
       city: (formData.get("city") as string) || "",
       needs: (formData.get("needs") as string) || "",
+      ...(topics.length > 0
+        ? { problem: topics.join(", ").slice(0, 100) }
+        : {}),
       contactMethod: (formData.get("contactMethod") as string) || "",
       source: "contact",
       originatingPath: readOriginatingPath(pathname),
@@ -244,6 +257,42 @@ export default function ContactForm({ compact = false }: { compact?: boolean }) 
         </p>
       </div>
 
+      {/* 1-Tap Project Topic Chips */}
+      <div>
+        <p className="text-xs font-medium text-charcoal mb-2">
+          What are you looking at?{" "}
+          <span className="text-warm-gray-600 font-normal">
+            (optional — tap any)
+          </span>
+        </p>
+        <div className="flex flex-wrap gap-1.5">
+          {CONTACT_TOPICS.map((topic) => {
+            const active = topics.includes(topic);
+            return (
+              <button
+                key={topic}
+                type="button"
+                aria-pressed={active}
+                onClick={() =>
+                  setTopics((prev) =>
+                    prev.includes(topic)
+                      ? prev.filter((t) => t !== topic)
+                      : [...prev, topic]
+                  )
+                }
+                className={`rounded-full border px-3 py-1.5 text-xs font-medium transition-colors ${
+                  active
+                    ? "border-charcoal bg-charcoal text-white"
+                    : "border-warm-gray-200 bg-cream/70 text-charcoal hover:border-gold"
+                }`}
+              >
+                {active ? `✓ ${topic}` : topic}
+              </button>
+            );
+          })}
+        </div>
+      </div>
+
       {/* Progressive Disclosure Toggle */}
       <div>
         <button
@@ -337,8 +386,7 @@ export default function ContactForm({ compact = false }: { compact?: boolean }) 
       </button>
 
       <p className="text-xs text-warm-gray-600 text-center">
-        No obligation &middot; Response within 24 hours &middot; Your details
-        are used solely to reply to your inquiry.
+        No obligation &middot; Usually same-day local reply (always within 24 hours) &middot; Single window to whole home.
       </p>
     </form>
   );

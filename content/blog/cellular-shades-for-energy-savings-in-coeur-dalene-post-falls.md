@@ -208,7 +208,7 @@ wordCount: 6320
 <p><strong>Contact Luxe Window Works:</strong> ? 208-660-8643 ? Free in-home consultation and energy assessment ? Lifetime Installation Guarantee on every cellular shade system</p>
 <hr /><p><em>Proudly serving Northern Idaho homeowners in Coeur d'Alene, Post Falls, Hayden, Hayden Lake, Rathdrum, Sandpoint, and throughout Kootenai County with custom cellular shades, motorized solutions, and expert window treatment installations.</em></p>
 <hr /><p><strong>Additional Resources:</strong></p>
-<ul><li><a href="https://www.energy.gov/energysaver/energy-efficient-window-coverings">U.S. Department of Energy: Energy Efficient Window Coverings</a> - Federal guidelines on window treatment R-values and thermal performance</li>
+<ul><li><a href="https://www.energy.gov/sites/default/files/2021-12/bto-cellular-shades-factsheet-112221.pdf">U.S. Department of Energy: Energy Efficient Window Coverings</a> - Federal guidelines on window treatment R-values and thermal performance</li>
 <li><a href="https://www.normanusa.com/">Norman Window Fashions: Smartprivacy Collection</a> - Technical documentation on advanced cellular shade systems</li>
 </ul>
 <p><a href="https://www.energy.gov/energysaver/passive-solar-home-design">Energy.gov: Passive Solar Window Strategies</a> - How window treatments integrate with whole-home energy management</p>

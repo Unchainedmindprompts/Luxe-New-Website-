@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { JsonLd } from "@/components/JsonLd";
+import { InlineQuickQuote } from "@/components/InlineQuickQuote";
 import { RelatedVideos } from "@/components/RelatedVideos";
 import { TrackedCta } from "@/components/TrackedCta";
 import { BUSINESS } from "@/lib/constants";
@@ -379,6 +380,11 @@ export default function GalleryPage() {
         <GallerySection id="outdoor" eyebrow="Patios · Porches · Pergolas" title="Outdoor Shade Solutions" intro="Exterior screens and shutters make exposed outdoor spaces more comfortable by adding shade, privacy, weather protection, and architectural character." projects={outdoor} />
 
         <RelatedVideos videos={LUXE_VIDEOS} />
+
+        <InlineQuickQuote
+          contextLabel="Your Window Project"
+          market="north-idaho"
+        />
 
         <section className="bg-charcoal text-white py-16 md:py-20">
           <div className="container-luxe max-w-4xl text-center">

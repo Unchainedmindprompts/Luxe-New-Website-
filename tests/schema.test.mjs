@@ -11,8 +11,14 @@ import {
   serializeJsonLd,
   toPacificIso,
 } from "../lib/schema.ts";
-import { CARRIED_BRANDS } from "../lib/brands.ts";
+import { CARRIED_BRANDS, HUNTER_DOUGLAS } from "../lib/brands.ts";
 import { ORIGIN } from "../lib/business.ts";
+import {
+  CITATIONS,
+  resolveArticleCitations,
+  resolveArticleKnowledgeMentions,
+  resolveProductCorroboration,
+} from "../lib/blog-citations.ts";
 
 const ROOT = process.cwd();
 
@@ -111,4 +117,50 @@ test("buildPageGraph injects core entities once and deduplicates repeated @id no
 test("toPacificIso produces explicit Pacific timezone offset", () => {
   assert.match(toPacificIso("2026-07-15"), /^2026-07-15T\d{2}:\d{2}:\d{2}-07:00$/);
   assert.match(toPacificIso("2026-01-15"), /^2026-01-15T\d{2}:\d{2}:\d{2}-08:00$/);
+});
+
+test("primary citations contain zero dead 404/expired-SSL URLs and Hunter Douglas includes Wikipedia + Wikidata sameAs", () => {
+  assert.ok(
+    HUNTER_DOUGLAS.sameAs.includes("https://en.wikipedia.org/wiki/Hunter_Douglas"),
+    "Hunter Douglas brand must link Wikipedia sameAs"
+  );
+  assert.ok(
+    HUNTER_DOUGLAS.sameAs.includes("https://www.wikidata.org/wiki/Q692228"),
+    "Hunter Douglas brand must link Wikidata sameAs"
+  );
+
+  const deadUrls = new Set([
+    "https://www.energy.gov/energysaver/energy-efficient-window-coverings",
+    "https://aercenergyrating.org/window-attachments/cellular-shades/",
+    "https://wcmanet.com/ansi-wcma-standard/",
+    "https://www.corradiusa.com/products/exterior-screens",
+    "https://www.skincancer.org/skin-cancer-prevention/sun-protection/uv-radiation-and-your-eyes/",
+  ]);
+  for (const c of Object.values(CITATIONS)) {
+    assert.ok(c.url.startsWith("https://"), `${c.url} must use HTTPS`);
+    assert.equal(deadUrls.has(c.url), false, `dead citation URL must not return: ${c.url}`);
+  }
+
+  const sampleCitations = resolveArticleCitations({
+    slug: "how-much-do-hunter-douglas-window-treatments-cost",
+    title: "How Much Do Hunter Douglas Window Treatments Cost?",
+    category: "Custom Window Coverings",
+  });
+  assert.ok(sampleCitations.length >= 2);
+
+  const sampleMentions = resolveArticleKnowledgeMentions({
+    slug: "smart-shade-motorization-guide-for-northern-idaho-homes",
+    title: "Hardwired vs. Battery Motorized Shades",
+    category: "Motorization",
+    excerpt: "Matter, Z-Wave, and PowerView Gen 3 smart shades.",
+  });
+  assert.ok(sampleMentions.length >= 3);
+  for (const m of sampleMentions) {
+    assert.notEqual(m["@type"], "Organization", "third-party mention must not use @type Organization");
+  }
+
+  const prod = resolveProductCorroboration("shutters");
+  assert.ok(prod.citations.length >= 2);
+  assert.ok(prod.mentions.length >= 1);
+  assert.ok(prod.brandRefs.length >= 2);
 });

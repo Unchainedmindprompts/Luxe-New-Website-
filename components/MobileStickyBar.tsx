@@ -9,11 +9,14 @@ import { buildSmsHref } from "@/lib/sms";
 function hasInlineQuickQuote(pathname: string): boolean {
   return (
     pathname === "/" ||
+    pathname === "/about" ||
+    pathname === "/gallery" ||
     pathname === "/products" ||
     pathname === "/areas" ||
     pathname.startsWith("/areas/") ||
     pathname.startsWith("/products/") ||
-    pathname.startsWith("/hunter-douglas-")
+    pathname.startsWith("/hunter-douglas-") ||
+    pathname.startsWith("/blog/")
   );
 }
 

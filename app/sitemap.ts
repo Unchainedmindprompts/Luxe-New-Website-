@@ -6,26 +6,38 @@ import { LUXE_VIDEOS, videoUrl } from '@/lib/videos'
 
 export const revalidate = 3600
 
-// Deterministic baseline timestamp for static routes rather than new Date() on every crawl.
-const STATIC_LAST_MODIFIED = '2026-11-22T00:00:00-08:00'
+// Baseline catalog & North Idaho authority update timestamp (dynamically advances
+// whenever any newer article modification timestamp is published).
+const CATALOG_LAST_MODIFIED = '2026-12-29T10:30:00-08:00'
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = ORIGIN
-  const currentDate = STATIC_LAST_MODIFIED
 
   const slugs = await getAllSlugs()
   const posts = await Promise.all(slugs.map((s) => getPost(s)))
 
+  let latestPostMs = new Date(CATALOG_LAST_MODIFIED).getTime()
+  let latestDynamicIso = CATALOG_LAST_MODIFIED
+
   const blogPosts: MetadataRoute.Sitemap = slugs.map((slug, i) => {
     const post = posts[i]
     const rawDate = post?.dateModified || post?.date
+    const iso = rawDate ? toPacificIso(rawDate) : CATALOG_LAST_MODIFIED
+    const ms = new Date(iso).getTime()
+    if (Number.isFinite(ms) && ms > latestPostMs) {
+      latestPostMs = ms
+      latestDynamicIso = iso
+    }
     return {
       url: `${baseUrl}/blog/${slug}`,
-      lastModified: rawDate ? toPacificIso(rawDate) : currentDate,
+      lastModified: iso,
       changeFrequency: 'monthly',
       priority: 0.6,
     }
   })
+
+  const currentDate = latestDynamicIso
+
   return [
     // Core pages
     {

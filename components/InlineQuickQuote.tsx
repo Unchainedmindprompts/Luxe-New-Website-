@@ -48,6 +48,15 @@ const MARKET_COPY: Record<
   },
 };
 
+const PROJECT_TOPICS = [
+  "Blinds",
+  "Cellular / Roller Shades",
+  "Plantation Shutters",
+  "Motorized Shades",
+  "Patio / Exterior",
+  "Just Want a Ballpark",
+] as const;
+
 export function InlineQuickQuote({
   defaultCity = "",
   contextLabel,
@@ -64,6 +73,7 @@ export function InlineQuickQuote({
     contactMethod: "Text message",
     message: "",
   });
+  const [topics, setTopics] = useState<string[]>([]);
   const [showDetails, setShowDetails] = useState(false);
   const [viaAgent, setViaAgent] = useState(false);
   const startedAt = useRef(Date.now());
@@ -137,6 +147,9 @@ export function InlineQuickQuote({
           city: form.city,
           contactMethod: form.contactMethod,
           message: form.message,
+          ...(topics.length > 0
+            ? { problem: topics.join(", ").slice(0, 100) }
+            : {}),
           source: "inline-quick-quote",
           originatingPath: readOriginatingPath(pathname),
           _hp: hp,
@@ -272,8 +285,9 @@ export function InlineQuickQuote({
                   Request Received
                 </h3>
                 <p className="text-warm-gray-700 leading-relaxed mb-5">
-                  Thank you—we&apos;ll reach out within <strong>24 hours</strong>{" "}
-                  by your preferred method. No appointment is booked yet.
+                  Thank you—we usually reply the <strong>same business day</strong>{" "}
+                  (always within 24 hours) by your preferred method. No appointment
+                  is booked yet.
                 </p>
                 <div className="flex flex-wrap justify-center gap-3">
                   <Link
@@ -434,6 +448,41 @@ export function InlineQuickQuote({
                 </p>
 
                 <div>
+                  <p className="text-xs font-medium text-charcoal mb-2">
+                    What are you looking at?{" "}
+                    <span className="text-warm-gray-600 font-normal">
+                      (optional — tap any)
+                    </span>
+                  </p>
+                  <div className="flex flex-wrap gap-1.5">
+                    {PROJECT_TOPICS.map((topic) => {
+                      const active = topics.includes(topic);
+                      return (
+                        <button
+                          key={topic}
+                          type="button"
+                          aria-pressed={active}
+                          onClick={() =>
+                            setTopics((prev) =>
+                              prev.includes(topic)
+                                ? prev.filter((t) => t !== topic)
+                                : [...prev, topic]
+                            )
+                          }
+                          className={`rounded-full border px-3 py-1.5 text-xs font-medium transition-colors ${
+                            active
+                              ? "border-charcoal bg-charcoal text-white"
+                              : "border-warm-gray-200 bg-cream/70 text-charcoal hover:border-gold"
+                          }`}
+                        >
+                          {active ? `✓ ${topic}` : topic}
+                        </button>
+                      );
+                    })}
+                  </div>
+                </div>
+
+                <div>
                   <button
                     type="button"
                     aria-expanded={showDetails}
@@ -528,7 +577,8 @@ export function InlineQuickQuote({
                 </button>
 
                 <p className="text-center text-xs text-warm-gray-600">
-                  Free &middot; No obligation &middot; Or{" "}
+                  Single window to whole home &middot; Usually same-day local reply
+                  (within 24 hrs) &middot; Or{" "}
                   <Link
                     href="/book#schedule"
                     className="font-semibold text-charcoal underline underline-offset-2 hover:text-gold-ink"

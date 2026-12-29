@@ -110,3 +110,18 @@ test("llms.txt and llms-full.txt publish When to use and When NOT to use agent i
     );
   }
 });
+
+test("product and blog Markdown mirrors render Sources & Technical Standards parity", () => {
+  const shutterMd = renderMarkdownForPath("/products/shutters");
+  assert.equal(shutterMd.status, 200);
+  assert.ok(shutterMd.body.includes("## Sources & Technical Standards"));
+
+  const postMd = renderMarkdownForPath("/blog/how-much-do-hunter-douglas-window-treatments-cost");
+  assert.equal(postMd.status, 200);
+  assert.ok(postMd.body.includes("## Sources & Technical Standards"));
+
+  const proxySrc = fs.readFileSync(path.join(ROOT, "proxy.ts"), "utf8");
+  assert.ok(proxySrc.includes('"/hunter-douglas-renton"'));
+  assert.ok(proxySrc.includes('"/blog/sheer-roman-and-motorized-shades-for-salt-lake-east-bench-holladay-and-south-jordan"'));
+  assert.ok(proxySrc.includes("status: 410"));
+});

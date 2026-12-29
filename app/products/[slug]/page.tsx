@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import Image from "next/image";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { JsonLd } from "@/components/JsonLd";
+import { SourcesVerification } from "@/components/SourcesVerification";
 import { ConsultationExpect } from "@/components/ConsultationExpect";
 import { InlineQuickQuote } from "@/components/InlineQuickQuote";
 import { RelatedDecisionArticles } from "@/components/RelatedDecisionArticles";
@@ -16,6 +17,7 @@ import { TrackedCta } from "@/components/TrackedCta";
 import { CONVERSION_EVENTS } from "@/lib/conversion-events";
 import { PRODUCT_DECISION_ARTICLES } from "@/lib/article-pathways";
 import { BUSINESS, SERVICE_AREAS } from "@/lib/constants";
+import { resolveProductCorroboration } from "@/lib/blog-citations";
 import { buildProductSmsHref } from "@/lib/sms";
 import { cityRef } from "@/lib/cities";
 import { CUSTOM_WINDOW_TREATMENTS } from "@/lib/schema";
@@ -96,6 +98,7 @@ function buildVideoNode(pageUrl: string, video: ProductVideo) {
 
 function ProductGraphSchema({ product, slug }: { product: ProductPageData; slug: string }) {
   const pageUrl = `${BUSINESS.url}/products/${slug}`;
+  const { citations, mentions, brandRefs } = resolveProductCorroboration(slug);
   const ogImageUrl = product.image
     ? `${BUSINESS.url}${product.image}`
     : product.video
@@ -118,6 +121,8 @@ function ProductGraphSchema({ product, slug }: { product: ProductPageData; slug:
     about: { "@id": `${BUSINESS.url}/#business` },
     mainEntity: { "@id": `${pageUrl}#service` },
     breadcrumb: { "@id": `${pageUrl}#breadcrumb` },
+    ...(mentions.length > 0 ? { mentions } : {}),
+    ...(citations.length > 0 ? { citation: citations } : {}),
     primaryImageOfPage: {
       "@type": "ImageObject",
       url: ogImageUrl,
@@ -140,7 +145,9 @@ function ProductGraphSchema({ product, slug }: { product: ProductPageData; slug:
     "@id": `${pageUrl}#service`,
     name: `Custom ${product.name} Service`,
     serviceType: CUSTOM_WINDOW_TREATMENTS,
+    brand: brandRefs,
     provider: { "@id": `${BUSINESS.url}/#business` },
+    offers: { "@id": `${BUSINESS.url}/#free-consultation-offer` },
     ...(allSubjectVideos.length ? { subjectOf: allSubjectVideos } : {}),
     areaServed: SERVICE_AREAS.filter((area) => area.state === "ID").map((area) => cityRef(area.name)),
     description:
@@ -481,6 +488,10 @@ export default async function ProductPage({ params }: Props) {
           </div>
         </div>
       </section>
+
+      <SourcesVerification
+        sources={resolveProductCorroboration(slug).citations}
+      />
 
       {northIdahoHd?.placement === "before-cta" && (
         <NorthIdahoHdBlock data={northIdahoHd} />

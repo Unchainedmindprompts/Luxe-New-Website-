@@ -36,16 +36,19 @@ export const LAFAYETTE_BRAND = {
   "@id": "https://www.lafayetteinteriorfashions.com/#brand",
   name: "Lafayette",
   alternateName: "Lafayette Interior Fashions",
-  url: "https://www.lafayetteinteriorfashions.com",
-  sameAs: ["https://www.lafayetteinteriorfashions.com"],
+  url: "https://www.lafvb.com",
+  sameAs: [
+    "https://www.lafvb.com",
+    "https://www.lafayetteinteriorfashions.com",
+  ],
 } as const;
 
 export const CORRADI_USA = {
   "@type": "Brand",
   "@id": "https://www.corradiusa.com/#organization",
   name: "Corradi USA",
-  url: "https://www.corradiusa.com",
-  sameAs: ["https://www.corradiusa.com"],
+  url: "https://www.corradi.eu/us",
+  sameAs: ["https://www.corradi.eu/us"],
 } as const;
 
 export const THE_WINDOW_OUTFITTERS = {
@@ -62,7 +65,11 @@ export const HUNTER_DOUGLAS = {
   "@id": "https://www.hunterdouglas.com/#brand",
   name: "Hunter Douglas",
   url: "https://www.hunterdouglas.com",
-  sameAs: ["https://www.hunterdouglas.com"],
+  sameAs: [
+    "https://www.hunterdouglas.com",
+    "https://en.wikipedia.org/wiki/Hunter_Douglas",
+    "https://www.wikidata.org/wiki/Q692228",
+  ],
 } as const;
 
 export const CARRIED_BRANDS = [

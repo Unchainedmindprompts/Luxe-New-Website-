@@ -38,7 +38,7 @@ const nextConfig = {
       {
         // Ensure prerendered HTML routes always advertise Vary: Accept + Link discovery headers at CDN edge
         source:
-          "/((?!api|_next/static|_next/image|images|favicon\\.ico|icon\\.png|apple-icon\\.png|logo\\.png|robots\\.txt|sitemap\\.xml|llms\\.txt|llms-full\\.txt|agent\\.json|agents\\.json).*)",
+          "/((?!api|_next/static|_next/image|images|favicon\\.ico|icon\\.png|apple-icon\\.png|logo\\.png|robots\\.txt|sitemap\\.xml|llms\\.txt|llms-full\\.txt|agent\\.json|agents\\.json|8f4e2b91a6c34d7e90b51f28c4e73a9d\\.txt).*)",
         headers: [
           {
             key: "Vary",
@@ -257,25 +257,10 @@ const nextConfig = {
         destination: '/',
         permanent: true,
       },
-      // Retired Utah & Seattle Eastside expansion routes — consolidated 100% into North Idaho
-      ...['/utah', '/eastside',
-        '/areas/bellevue', '/areas/kirkland', '/areas/sammamish', '/areas/issaquah', '/areas/renton', '/areas/maple-valley',
-        '/areas/salt-lake-city', '/areas/millcreek', '/areas/holladay', '/areas/draper', '/areas/south-jordan', '/areas/park-city', '/areas/heber-city', '/areas/midway',
-      ].map((source) => ({ source, destination: '/areas', permanent: true })),
-      ...[
-        '/hunter-douglas-bellevue', '/hunter-douglas-kirkland', '/hunter-douglas-sammamish', '/hunter-douglas-issaquah', '/hunter-douglas-renton', '/hunter-douglas-maple-valley',
-        '/hunter-douglas-salt-lake-city', '/hunter-douglas-millcreek', '/hunter-douglas-holladay', '/hunter-douglas-draper', '/hunter-douglas-south-jordan', '/hunter-douglas-park-city', '/hunter-douglas-heber-city', '/hunter-douglas-midway',
-      ].map((source) => ({ source, destination: '/products/hunter-douglas', permanent: true })),
-      {
-        source: '/blog/motorized-shades-park-city-deer-valley-wasatch-back-second-homes',
-        destination: '/blog/smart-shade-motorization-guide-for-northern-idaho-homes',
-        permanent: true,
-      },
-      {
-        source: '/blog/sheer-roman-and-motorized-shades-for-salt-lake-east-bench-holladay-and-south-jordan',
-        destination: '/blog/alta-vs-hunter-douglas',
-        permanent: true,
-      },
+      // Note: Retired Utah & Seattle Eastside expansion routes are served as
+      // authoritative HTTP 410 Gone (with X-Robots-Tag: noindex) in proxy.ts so
+      // search engines purge out-of-state URLs rapidly rather than merging WA/UT
+      // geographic signals into North Idaho commercial hubs via 308 redirects.
     ];
 
     return [

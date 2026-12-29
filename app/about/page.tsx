@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { JsonLd } from "@/components/JsonLd";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import { InlineQuickQuote } from "@/components/InlineQuickQuote";
 import { TrackedCta } from "@/components/TrackedCta";
 import Link from "next/link";
 import { BUSINESS } from "@/lib/constants";
@@ -114,11 +115,11 @@ export default function AboutPage() {
               </p>
               <div className="flex flex-wrap gap-3">
                 <TrackedCta
-                  href="/book"
+                  href="#quick-quote"
                   event={CONVERSION_EVENTS.ConsultCtaClick}
                   className="inline-flex items-center justify-center bg-gold text-charcoal px-8 py-4 rounded-full font-semibold hover:bg-gold-dark transition-colors"
                 >
-                  Book a Free Consultation
+                  Get a Free Quote or Ballpark
                 </TrackedCta>
                 <TrackedCta
                   href={buildSmsHref()}
@@ -260,6 +261,11 @@ export default function AboutPage() {
             </div>
           </div>
         </section>
+
+        <InlineQuickQuote
+          contextLabel="Your North Idaho Home"
+          market="north-idaho"
+        />
 
         {/* Get a quote */}
         <section className="py-16 px-6">

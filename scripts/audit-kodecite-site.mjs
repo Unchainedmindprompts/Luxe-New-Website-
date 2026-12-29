@@ -375,13 +375,13 @@ function extractMetaContent(html, attrName, attrVal) {
     'i',
   )
   const m1 = html.match(re1)
-  if (m1) return m1[1]
+  if (m1) return m1[1].replace(/&amp;/g, '&')
   const re2 = new RegExp(
     `<meta[^>]+content=["']([^"']+)["'][^>]+${attrName}=["']${escaped}["']`,
     'i',
   )
   const m2 = html.match(re2)
-  return m2 ? m2[1] : null
+  return m2 ? m2[1].replace(/&amp;/g, '&') : null
 }
 
 function extractCanonical(html) {

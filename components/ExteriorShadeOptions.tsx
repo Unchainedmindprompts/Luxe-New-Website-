@@ -14,7 +14,7 @@ export function ExteriorShadeOptions() {
           <article className="rounded-2xl border border-warm-gray-200 bg-warm-white p-6 sm:p-8">
             <h3 className="font-serif text-2xl text-charcoal">Corradi USA exterior screens</h3>
             <p className="mt-4 text-warm-gray-600 leading-relaxed">Retractable screens with cassette or open-roll configurations and system-specific side guides. Compatible models offer manual operation or Somfy motorization. We confirm the fabric, mounting, power, controls, and any sensor options for your opening.</p>
-            <a href="https://www.corradiusa.com/products/exterior-screens" target="_blank" rel="noopener noreferrer" className="inline-block mt-6 font-medium text-charcoal underline underline-offset-4 decoration-gold">Corradi manufacturer details ↗</a>
+            <a href="https://www.corradi.eu/en/magazine/Side-closures" target="_blank" rel="noopener noreferrer" className="inline-block mt-6 font-medium text-charcoal underline underline-offset-4 decoration-gold">Corradi manufacturer details ↗</a>
           </article>
           <article className="rounded-2xl border border-warm-gray-200 bg-warm-white p-6 sm:p-8">
             <h3 className="font-serif text-2xl text-charcoal">TWO Shadesol outdoor shades</h3>

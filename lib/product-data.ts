@@ -89,8 +89,8 @@ export const productPages: Record<string, ProductPageData> = {
     buyingGuide: {
       "heading": "How much do custom blinds cost with installation?",
       "paragraphs": [
-        "Custom blind pricing depends on the window size, material, finish, and operating system. We confirm those details against your windows during a free in-home consultation, then prepare a written quote for the exact blinds you choose, from standard white faux wood blinds supplied through Premier Blinds & Shades to real wood, other finishes, and Hunter Douglas, Alta, or Norman products.",
-        "We bring samples to your home in Coeur d’Alene, Post Falls, Hayden, Rathdrum, or Sandpoint, help you compare the options, and take the final measurements before ordering. Your quote includes professional installation backed by our lifetime installation guarantee."
+        "Custom blind pricing depends on your window dimensions, material tier (moisture-proof faux wood, heat-stable composite, or kiln-dried hardwood), slat width (2-inch vs. 2.5-inch), and lift controls. Because we operate out of Post Falls without retail storefront rent, our smart-value Alta, Norman SmartPrivacy®, and Lafayette lines typically save North Idaho homeowners 25–35% in bedrooms and everyday rooms compared to single-brand retail gallery quotes.",
+        "We bring samples of both smart-value lines and flagship Hunter Douglas Parkland® and EverWood® blinds directly to your home in Coeur d’Alene, Post Falls, Hayden, Rathdrum, or Sandpoint. Your written quote includes consultation, precision laser measuring, and professional installation backed by our Lifetime Installation Guarantee."
       ],
       "links": [
         {
@@ -105,7 +105,8 @@ export const productPages: Record<string, ProductPageData> = {
     },
     faqs: [
       {"question": "Do you offer custom blinds and installation in Coeur d’Alene and Post Falls?", "answer": "Yes. Luxe brings samples to your home, helps you choose the material and controls, takes final measurements, and installs your custom blinds. We serve Coeur d’Alene, Post Falls, Hayden, Rathdrum, and Sandpoint. The in-home consultation is free."},
-      {"question": "How do I get pricing for custom blinds?", "answer": "Book a free in-home consultation. We bring samples to your home, confirm the material, finish, and operating system against your windows, take final measurements, and prepare a written quote with professional installation included. Sales tax and any applicable shipping or tariff surcharges are additional."},
+      {"question": "How do I get pricing for custom blinds?", "answer": "Request a quick ballpark or free in-home consultation. We bring smart-value Alta and Norman samples alongside Hunter Douglas to your home, confirm the material, slat size, and cordless or motorized controls against your windows, and prepare one clear written quote with laser measuring and professional installation included."},
+      {"question": "What blinds are best for blocking heat in a sunroom or west-facing North Idaho room?", "answer": "Engineered composite blinds (such as Norman SmartPrivacy® composite) outperform standard PVC faux wood in sunrooms and hot west-facing windows because the wood-fiber polymer core resists softening and bowing when summer glass temperatures climb past 120°F. If keeping your outward view while cutting solar heat is the top priority, pairing or substituting a 3%–5% solar shade or insulating cellular shade blocks far more radiant heat than tilted horizontal slats."},
 
       {
         question: "Faux wood vs. composite blinds — which holds up better in North Idaho?",
@@ -163,8 +164,8 @@ export const productPages: Record<string, ProductPageData> = {
     buyingGuide: {
       "heading": "How much do cellular shades cost?",
       "paragraphs": [
-        "Window size, fabric, light control, and operation determine the price. We price select ¾-inch smooth cellular shades supplied through Premier Blinds & Shades after confirming your windows in your home, including cordless, top-down/bottom-up, and available rechargeable motorized options.",
-        "Your quote includes consultation, final measurements, and installation. Sales tax and any applicable shipping or tariff surcharges are additional. Hunter Douglas Duette, Alta, and Norman products are quoted the same way during your free consultation, where you can compare samples in your own light."
+        "Window dimensions, cell architecture (single vs. 3/4-inch double cell), opacity (light-filtering vs. blackout), and lift system (cordless, top-down/bottom-up, or motorized) drive cellular shade pricing. In published dealer benchmarks, flagship Hunter Douglas Duette® and Architella® honeycomb shades commonly span roughly $300 to $800 per standard window before motorization, while smart-value lines from Alta, Norman Portrait™, and Lafayette let you insulate bedrooms and secondary rooms for meaningfully less.",
+        "Most of our North Idaho clients mix tiers—putting flagship fabrics on main living glass and smart-value honeycomb shades in bedrooms to save 25–35% overall without showroom markup. Every written quote includes consultation, laser measurements, and guaranteed installation."
       ],
       "links": [
         {
@@ -182,7 +183,7 @@ export const productPages: Record<string, ProductPageData> = {
       ]
     },
     faqs: [
-      {"question": "How do I get pricing for cellular shades?", "answer": "Book a free in-home consultation. We confirm your window dimensions, compare fabric and operating options in your own light, and prepare a written quote with consultation, measurements, and installation included. Sales tax and any applicable shipping or tariff surcharges are additional. Hunter Douglas Duette, Alta, and Norman are quoted the same way."},
+      {"question": "How do I get pricing for cellular shades?", "answer": "Text a quick window photo for rough budget guidance or book a free in-home consultation. We compare smart-value Alta and Norman cellular fabrics right alongside Hunter Douglas Duette in your own daylight, measure every opening, and prepare one clear written quote with professional installation included."},
 
       {
         question: "Are cellular shades really worth the investment for Northern Idaho homes?",
@@ -248,8 +249,8 @@ export const productPages: Record<string, ProductPageData> = {
     buyingGuide: {
       "heading": "How much do solar shades cost?",
       "paragraphs": [
-        "Window size, openness factor, fabric color, and operation determine the price. A 3% or 5% openness fabric for a sun-hammered west-facing window is a different product from a 10% fabric on a shaded north window, so we confirm the exposure and the view you want to keep during a free in-home consultation, then prepare a written quote for your windows.",
-        "Your quote includes professional consultation, measurements, and installation. Sales tax and any applicable shipping or tariff surcharges are additional. Motorized operation for hard-to-reach windows is priced into the same quote once we confirm the power and control options."
+        "Window dimensions, openness factor (1%, 3%, 5%, or 10%), performance weave (such as Mermet KoolBlack® heat-reflective dark fabrics vs. standard screen weaves), and cordless vs. motorized controls shape your quote. Flagship Hunter Douglas Designer Solar Shades start around $300+ per standard window in published dealer guides, while our smart-value Norman Soluna™ and Alta solar lines give you crisp view-through without retail showroom overhead.",
+        "During a free in-home visit across Coeur d’Alene, Post Falls, Hayden, Rathdrum, or Sandpoint, you hold real fabrics up against your actual lake or mountain view at peak sun, and receive one written quote with laser measuring and professional installation included."
       ],
       "links": [
         {
@@ -315,8 +316,8 @@ export const productPages: Record<string, ProductPageData> = {
     buyingGuide: {
       "heading": "What determines the cost of custom roller shades?",
       "paragraphs": [
-        "Start with your window dimensions, fabric, and the way you want to operate the shade. We price select roller shades supplied through Premier Blinds & Shades, with light-filtering or room-darkening fabric, a round cassette, and cordless or rechargeable motorized operation, after confirming your windows during a free consultation.",
-        "Professional consultation, measurements, and installation are included. Sales tax and any applicable shipping or tariff surcharges are additional. Hunter Douglas, Alta, and Norman products, other fabrics, and specialty applications are quoted separately."
+        "Window width and height, fabric opacity (sheer, light-filtering linen weaves, or blackout with light-blocking cassettes), and cordless vs. motorized lift determine roller shade pricing. Flagship Hunter Douglas Designer Roller Shades start around $300+ per standard window in published guides, while smart-value lines like TWO Colourvue, Alta, and Norman Soluna™ let you outfit whole-home new builds in Post Falls and Rathdrum cleanly on budget.",
+        "We price cordless and rechargeable motorized options side-by-side on your actual windows during a free in-home consultation—with laser measurements, cassette hardware, and professional installation included in one honest written figure."
       ],
       "links": [
         {
@@ -338,7 +339,7 @@ export const productPages: Record<string, ProductPageData> = {
       ]
     },
     faqs: [
-      {"question": "How do I get pricing for roller shades with installation?", "answer": "Book a free in-home consultation. We confirm your fabric and operation choices against your windows and prepare a written quote with consultation, measurements, and installation included. Sales tax and any applicable shipping or tariff surcharges are additional. Hunter Douglas, Alta, and Norman products are quoted the same way."},
+      {"question": "How do I get pricing for roller shades with installation?", "answer": "Request a quick ballpark below or book a free in-home consultation. We compare smart-value TWO Colourvue, Alta, and Norman roller fabrics alongside Hunter Douglas in your own rooms, laser-measure every opening, and give you one written quote with installation included."},
 
       {
         question: "What is the difference between light-filtering and blackout roller shades?",
@@ -392,8 +393,8 @@ export const productPages: Record<string, ProductPageData> = {
     buyingGuide: {
       "heading": "How much do banded shades cost?",
       "paragraphs": [
-        "Window size, fabric, and operation determine the price, and brand quality matters more with banded shades than with almost any other product we carry: the tension systems that keep the sheer and solid bands aligned are where premium brands separate themselves. We confirm your windows and fabric during a free in-home consultation, then prepare a written quote.",
-        "Your quote includes professional consultation, measurements, and installation. Sales tax and any applicable shipping or tariff surcharges are additional. Motorization is priced into the same quote once we confirm the control options."
+        "Window size, dual-layer fabric weave, cassette header style, and cordless vs. motorized alignment controls determine banded shade pricing. Because precision band-alignment tension hardware separates long-lasting shades from sagging bargain imports, we carry proven lines from Lafayette Allure®, Norman, Alta, and Hunter Douglas Designer Banded Shades.",
+        "Operating from Post Falls without retail gallery rent lets us quote genuine custom banded shades with consultation, laser measuring, and guaranteed installation included—and motorized preset alignment priced right alongside cordless."
       ],
       "links": [
         {
@@ -459,8 +460,8 @@ export const productPages: Record<string, ProductPageData> = {
     buyingGuide: {
       "heading": "How much do Roman shades cost?",
       "paragraphs": [
-        "Fabric is the biggest driver of Roman shade pricing, followed by window size, fold style, lining, and operation. A flat fold in a straightforward linen prices very differently from a patterned premium fabric with a blackout lining. We review fabric samples in your room, in your light, during a free in-home consultation, then prepare a written quote for the exact shade.",
-        "Your quote includes professional consultation, measurements, and installation. Sales tax and any applicable shipping or tariff surcharges are additional. Cordless and motorized operation are priced into the same quote once we confirm the lift system."
+        "Textile selection is the primary driver of custom Roman shade pricing, followed by opening dimensions, flat-fold vs. cascading construction, blackout lining, and cordless or motorized lift. We bring smart-value Alta, Lafayette, and Norman fabric books right alongside flagship Hunter Douglas Vignette® Modern Roman Shades so you can see how each weave reads in your actual morning and afternoon light.",
+        "Many North Idaho clients choose flagship Roman fabrics for their main great room or dining room and pair smart-value shades in bedrooms—getting a cohesive custom look with laser measuring and professional installation included."
       ],
       "links": [
         {
@@ -530,8 +531,8 @@ export const productPages: Record<string, ProductPageData> = {
     buyingGuide: {
       "heading": "What affects plantation shutter cost?",
       "paragraphs": [
-        "Plantation shutters are made for the opening, so a useful quote starts with the dimensions, material, frame, and panel layout. Specialty shapes, door applications, and the way the panels need to open can change the price. We compare those details in your home before preparing your quote.",
-        "Professional measurements and installation are included in your Luxe shutter quote. Book a free consultation for pricing on your actual windows, whether you are considering one room or the whole home."
+        "Custom plantation shutters are built to the sixteenth of an inch and priced by total window square footage, material tier, frame profile (Z-frame vs. L-frame), and panel engineering. Engineered composite shutters like Norman Woodlore® Plus cost meaningfully less than custom-stained solid hardwood (Norman Normandy® or Hunter Douglas Heritance®) while resisting bathroom, kitchen, and lakefront moisture.",
+        "To hit a comfortable whole-home budget without paying retail showroom markup, many Post Falls and Coeur d’Alene homeowners install Woodlore Plus shutters in street-facing main living spaces and pair color-matched 2.5-inch composite blinds in upstairs bedrooms. Every written quote includes laser measuring and our Lifetime Installation Guarantee."
       ],
       "links": [
         {
@@ -708,9 +709,8 @@ export const productPages: Record<string, ProductPageData> = {
     buyingGuide: {
       "heading": "How much do motorized shades cost in North Idaho?",
       "paragraphs": [
-        "The price depends on the shade, window dimensions, motor, and controls. For select products supplied through Premier Blinds & Shades, we price the same windows with cordless and motorized operation during your consultation, so you can see exactly what motorization adds to your project.",
-        "Your quote includes professional consultation, measurements, and installation, with the battery and remote details confirmed for your windows. Sales tax and any applicable shipping or tariff surcharges are additional. App or voice control may need extra equipment; we confirm compatibility and quote that separately.",
-        "Looking at Hunter Douglas PowerView? We help you compare the collection, controls, and power options during a free in-home consultation. Hunter Douglas, Alta, and Norman are quoted separately."
+        "Motorized shade pricing depends on window span, fabric, and motor platform. In published dealer benchmarks, flagship Hunter Douglas PowerView® Gen 3 automation typically adds roughly $300 to $600 per window over manual operation (with standard motorized shades often landing around $500 to $1,200+ per window depending on size and fabric), while smart-value rechargeable battery platforms from Alta BLISS™, Norman, and TWO Whispertech let you automate high or daily-use glass at a noticeably lower entry point.",
+        "During your free in-home consultation, we price the exact same windows in both cordless and motorized operation so you see clearly where motorization earns its cost—and we handle complete installation, hub setup, and scene programming."
       ],
       "links": [
         {
@@ -728,7 +728,9 @@ export const productPages: Record<string, ProductPageData> = {
       ]
     },
     faqs: [
-      {"question": "How much do motorized blinds and shades cost with installation?", "answer": "The total depends on your window sizes, shade style, motor, and controls. During your free consultation we compare select products supplied through Premier Blinds & Shades with cordless or motorized operation. Consultation, measurements, and installation are included; sales tax and any applicable shipping or tariff surcharges are additional. Hunter Douglas, Alta, and Norman are quoted separately."},
+      {"question": "How much do motorized blinds and shades cost with installation?", "answer": "The total depends on your window dimensions, shade style, and motor tier. Flagship Hunter Douglas PowerView® Gen 3 typically adds roughly $300–$600 per window over manual shades in published benchmarks, while smart-value rechargeable battery lines from Alta, Norman, and TWO offer a lower-cost path with no electrician required. During a free consultation we price cordless and motorized options side-by-side with professional installation and programming included."},
+      {"question": "Should motorized shades be hardwired or rechargeable battery-powered in a North Idaho home?", "answer": "For finished homes across Coeur d'Alene and Post Falls, concealed USB-C or magnetic rechargeable battery motors are usually the smartest choice—they install cleanly with zero drywall cuts or electrician expense and typically need charging only once or twice a year. For new construction or major remodels with walls open—especially on two-story great-room glass where reaching a battery with a ladder is impractical—pre-wiring low-voltage hardwired power to each window header eliminates battery maintenance permanently."},
+      {"question": "How do motorized shades communicate, and why would one shade in a group scene fail to close on schedule?", "answer": "Modern motorized shades communicate via Bluetooth Low Energy / Matter-over-Thread (Hunter Douglas PowerView Gen 3), sub-gigahertz radio frequency (433 MHz RF on Somfy, Alta BLISS, and Bond Bridge Pro), or Z-Wave. When three shades in a four-shade scheduled scene respond and one stays open, the culprit is almost always one of three things: low battery voltage dropping the motor out of scheduled listening mode, RF/Bluetooth range attenuation when the hub sits behind masonry or metal ductwork, or a missed group-channel sync on that single motor—all of which we test and balance during installation."},
       {"question": "Do you offer Hunter Douglas PowerView motorized shades?", "answer": "Yes. Luxe Window Works is a Hunter Douglas dealer serving Post Falls, Coeur d'Alene, Hayden, Rathdrum, and Sandpoint. We help you choose compatible shades, power options, and controls, then handle professional measurements and installation. PowerView products and any required accessories receive a separate quote during your free consultation."},
 
       {
